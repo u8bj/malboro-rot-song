@@ -60,3 +60,10 @@ npm run render:test                        # 1080×1920, 60 fps, H.264 CRF 16, A
 - Szenen sind TRANSPARENT; der Master malt einen gemeinsamen Hintergrund → Übergänge überlappen echt (nie einen deckenden Hintergrund pro Szene einbauen).
 - Lyrics im Referenz-Stil: `feuer/ui/Lyrics.tsx` (Wort erscheint beim Singen, grau → schwarz/Akzent, Akzente kursiv Serif, Adlibs grau kursiv).
 - Export: `COMP=Feuer TOTAL=2406 AUDIO=audio/feuer.mp3 OUT=output/feuer_chunks FINAL=output/apple_ios_lyrics_video_16x9.mp4 bash scripts/render_chunks.sh`
+
+## Regel: Namen in Songtexten
+- Personen-/Markennamen im Text IMMER online recherchieren (wer/was, wofür bekannt) und die Stelle passend dazu gestalten – sachlich, ohne Personen/Logos abzubilden.
+
+## Projekt 4: „sadiq“ (`sadiq/`)
+- 1920×1080, 60 fps, Referenz-Stil: Lyrics IN iOS-Oberflächen (grau → schwarz beim Singen, Tipp-Cursor), nur Musik, @visualx.mp4 unten links.
+- Audio `audio/sadiq.mp3`, Text `sadiq/lyrics/source.txt`, Korrekturen `sadiq/lyrics/manual_times.json`. Render: `npx remotion render src/index.ts Sadiq output/sadiq_lyrics_video_1920x1080_60fps.mp4 --concurrency=4`
