@@ -285,7 +285,6 @@ const S4: React.FC<{ t: number }> = ({ t }) => {
 };
 const C4: CK[] = [[10.1, 1.08, 900, 540], [11.2, 1.04, 960, 540], [12.2, 1.1, 1000, 540], [12.9, 1.12, 1010, 540]];
 
-// 6 · „Mit Metall in Jeans in den G-Klassen-Jeeps“ → wallet: a brushed-metal card, a denim card, then the car key (generic SUV, no logo)
 const Suv: React.FC = () => (
   <svg width={360} height={170} viewBox="0 0 360 170">
     <path d="M28 118 L28 66 Q28 56 38 54 L78 50 L96 18 Q100 12 108 12 L268 12 Q278 12 280 20 L290 52 L322 56 Q334 58 334 70 L334 118 Z" fill="none" stroke="#fff" strokeWidth={6} strokeLinejoin="round" />
@@ -294,46 +293,62 @@ const Suv: React.FC = () => (
     {[96, 270].map((x) => <g key={x}><circle cx={x} cy={124} r={30} fill="#000" stroke="#fff" strokeWidth={6} /><circle cx={x} cy={124} r={11} fill="#fff" /></g>)}
   </svg>
 );
+// 6 · „Mit Metall in Jeans in den G-Klassen-Jeeps“ (Rap-Slang: Metall in Jeans = Waffe im Hosenbund)
+//     → security scanner: X-ray of a pair of jeans, the scan line finds a pistol in the waistband on „Metall“,
+//       then the car key (generic boxy SUV, no logo) slides in on „G-Klassen-Jeeps“ and unlocks.
+const JEANS = "M70 40 H330 L352 520 Q352 540 332 540 H232 Q214 540 212 522 L200 210 L188 522 Q186 540 168 540 H68 Q48 540 48 520 Z";
 const S5: React.FC<{ t: number }> = ({ t }) => {
-  const ts = [WS(5, 1), WS(5, 3), WS(5, 6)]; const unlock = eo(pr(t, WS(5, 6) + 0.35, WS(5, 6) + 0.6));
-  const cards = [
-    { bg: `linear-gradient(115deg,#7d8186,#e9ebee ${25 + Math.sin(t * 2) * 8}%,#9ea2a8 45%,#f6f7f8 ${62 + Math.sin(t * 2) * 8}%,#7d8186)`, label: "Metall", ink: "#1c1c1e" },
-    { bg: "repeating-linear-gradient(45deg,#2f4f7f 0 3px,#3a5d92 3px 6px), #34588c", label: "Denim", ink: "#fff", denim: true },
-    { bg: "linear-gradient(160deg,#1c1c1e,#000)", label: "Autoschlüssel", ink: "#fff", key: true },
-  ];
+  const tM = WS(5, 1), tJ = WS(5, 3), tK = WS(5, 6);
+  const scanY = lerp(-20, 560, pr(t, tM - 0.25, tM + 0.75)); const found = eo(pr(t, tM - 0.02, tM + 0.2));
+  const denim = eo(pr(t, tJ - 0.1, tJ + 0.3)); const kc = spring(t, tK - 0.12, 0.55); const unlock = eo(pr(t, tK + 0.35, tK + 0.6));
+  const blink = 0.55 + 0.45 * Math.sin(t * 14);
   return (<>
     <div style={{ position: "absolute", left: 140, top: 200, width: 760, fontFamily: SANS, color: L.ink }}>
-      <div style={{ fontSize: 60, fontWeight: 800, letterSpacing: "-0.03em" }}>Wallet</div>
-      <Lbl style={{ marginTop: 26 }}>Zuletzt hinzugefügt</Lbl>
-      <Words t={t} i={5} size={74} style={{ marginTop: 14 }} acc={{ metall: { italic: true }, jeans: { italic: true, color: "#34588c" }, "g-klassen-jeeps": { weight: 800 } as Acc }} />
-      <div style={{ marginTop: 40, display: "flex", alignItems: "center", gap: 16, fontSize: 28, fontWeight: 700, color: unlock > 0.5 ? L.green : L.grey, opacity: pr(t, WS(5, 6), WS(5, 6) + 0.2) }}>
-        <div style={{ width: 44, height: 44, borderRadius: 22, background: unlock > 0.5 ? L.green : L.sep, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <svg width={24} height={24} viewBox="0 0 24 24">{unlock > 0.5 ? <path d="M5 12l5 5 9-10" stroke="#fff" strokeWidth={3} fill="none" strokeLinecap="round" /> : <path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12v11H6z" stroke="#fff" strokeWidth={2.4} fill="none" />}</svg>
+      <div style={{ fontSize: 60, fontWeight: 800, letterSpacing: "-0.03em" }}>Scanner</div>
+      <Lbl style={{ marginTop: 26 }}>Kontrolle · Live</Lbl>
+      <Words t={t} i={5} size={74} style={{ marginTop: 14 }} acc={{ metall: { italic: true, color: L.red }, jeans: { italic: true, color: "#34588c" } }} />
+      <div style={{ marginTop: 40, display: "flex", alignItems: "center", gap: 16, fontSize: 28, fontWeight: 700, color: unlock > 0.5 ? L.green : L.red, opacity: found }}>
+        <div style={{ width: 44, height: 44, borderRadius: 22, background: unlock > 0.5 ? L.green : L.red, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <svg width={24} height={24} viewBox="0 0 24 24">{unlock > 0.5 ? <path d="M5 12l5 5 9-10" stroke="#fff" strokeWidth={3} fill="none" strokeLinecap="round" /> : <path d="M12 6v8M12 18v.5" stroke="#fff" strokeWidth={3.2} strokeLinecap="round" />}</svg>
         </div>
-        {unlock > 0.5 ? "Entriegelt" : "Halte das Gerät an die Tür"}
+        {unlock > 0.5 ? "Fahrzeug entriegelt" : "Metall erkannt · Hosenbund"}
       </div>
     </div>
-    {cards.map((c, i) => {
-      const k = spring(t, ts[i] - 0.12, 0.55); if (k <= 0) return null;
-      const above = ts.filter((x, j) => j > i && t > x - 0.12).length;
-      const y = 300 + (1 - cl(k)) * 700 - above * 78 + i * 20;
-      return (
-        <div key={i} style={{ position: "absolute", left: 1040, top: y, width: 700, height: 440, borderRadius: 32, background: c.bg, boxShadow: "0 30px 70px rgba(0,0,0,0.22)", overflow: "hidden", color: c.ink, fontFamily: SANS, opacity: cl(k * 2) }}>
-          {c.denim && <div style={{ position: "absolute", inset: 14, borderRadius: 22, border: "3px dashed #e2b35a", opacity: 0.85 }} />}
-          <div style={{ position: "absolute", left: 40, top: 30, fontSize: 30, fontWeight: 800 }}>{c.label}</div>
-          {c.key && <>
-            <div style={{ position: "absolute", left: 40, top: 72, fontSize: 22, color: "rgba(255,255,255,0.55)", fontWeight: 600 }}>Geländewagen · Schwarz</div>
-            <div style={{ position: "absolute", left: 170, top: 160 }}><Suv /></div>
-            {unlock > 0 && <div style={{ position: "absolute", left: 350 - 300 * unlock, top: 230 - 300 * unlock, width: 600 * unlock, height: 600 * unlock, borderRadius: "50%", border: "4px solid rgba(48,209,88,0.8)", opacity: 1 - unlock }} />}
-          </>}
-          {!c.key && <div style={{ position: "absolute", right: 40, bottom: 34, fontSize: 24, fontWeight: 700, opacity: 0.6, letterSpacing: "0.2em" }}>•••• 0{i + 4}{i + 2}</div>}
-          {i === 0 && <div style={{ position: "absolute", top: 0, bottom: 0, width: 140, left: lerp(-200, 900, pr(t, ts[0], ts[0] + 0.7)), background: "linear-gradient(90deg,transparent,rgba(255,255,255,0.8),transparent)", transform: "skewX(-18deg)" }} />}
-        </div>
-      );
-    })}
+    <div style={{ position: "absolute", left: 1040, top: 110, width: 700, height: 820, borderRadius: 40, overflow: "hidden", background: "linear-gradient(180deg,#0b1a2b,#06101c)", boxShadow: "0 30px 80px rgba(0,0,0,0.25)", fontFamily: SANS }}>
+      <div style={{ position: "absolute", inset: 0, backgroundImage: "linear-gradient(rgba(100,210,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(100,210,255,0.07) 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
+      <div style={{ position: "absolute", left: 34, top: 28, fontSize: 22, fontWeight: 700, letterSpacing: "0.14em", color: "rgba(100,210,255,0.8)" }}>RÖNTGEN · DURCHLEUCHTUNG</div>
+      <svg width={400} height={560} viewBox="0 0 400 560" style={{ position: "absolute", left: 150, top: 150 }}>
+        <defs><pattern id="dn" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#34588c" /><rect width="4" height="8" fill="#2c4b78" /></pattern></defs>
+        <path d={JEANS} fill="rgba(100,210,255,0.10)" stroke="rgba(100,210,255,0.75)" strokeWidth={3} />
+        <path d={JEANS} fill="url(#dn)" opacity={denim} />
+        <path d={JEANS} fill="none" stroke="#e2b35a" strokeWidth={2.5} strokeDasharray="7 6" opacity={denim * 0.9} transform="translate(200 290) scale(0.95) translate(-200 -290)" />
+        <path d="M70 40 H330 V78 H70 Z" fill="none" stroke={denim > 0.5 ? "#e2b35a" : "rgba(100,210,255,0.75)"} strokeWidth={2.5} />
+        {[110, 170, 230, 290].map((x) => <rect key={x} x={x} y={34} width={10} height={50} rx={3} fill="none" stroke="rgba(100,210,255,0.6)" strokeWidth={2} />)}
+        <path d="M200 78 V200" stroke="rgba(100,210,255,0.6)" strokeWidth={2.5} />
+        {/* pistol tucked in the right side of the waistband: grip above the belt, barrel down */}
+        <g transform="translate(312 100) rotate(80) translate(-40 -40)" opacity={0.35 + 0.65 * found}>
+          {(() => { const c = found > 0.5 ? L.red : "rgba(220,240,255,0.9)", f = found > 0.5 ? "rgba(255,59,48,0.35)" : "rgba(220,240,255,0.45)"; return <>
+            <rect x={0} y={0} width={150} height={28} rx={5} fill={f} stroke={c} strokeWidth={3} />
+            <path d="M8 28 H42 L36 108 Q35 114 28 114 H6 Q0 114 1 108 Z" fill={f} stroke={c} strokeWidth={3} strokeLinejoin="round" />
+            <path d="M42 34 Q44 60 70 58 Q78 56 76 28" fill="none" stroke={c} strokeWidth={3} />
+            <path d="M52 30 L56 46" stroke={c} strokeWidth={3} strokeLinecap="round" />
+            {[12, 20, 28].map((x) => <path key={x} d={`M${x + 100} 4 V24`} stroke={c} strokeWidth={2} opacity={0.6} />)}
+          </>; })()}
+        </g>
+        {found > 0 && <rect x={226} y={10} width={130} height={170} rx={14} fill="none" stroke={L.red} strokeWidth={4} strokeDasharray="22 12" opacity={found * blink} transform={`translate(291 95) scale(${lerp(1.5, 1, found)}) translate(-291 -95)`} />}
+      </svg>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 150 + scanY, height: 4, background: "rgba(100,210,255,0.95)", boxShadow: "0 0 30px 8px rgba(100,210,255,0.45)", opacity: scanY < 560 ? 1 : 0 }} />
+      {found > 0 && <div style={{ position: "absolute", right: 30, top: 80, padding: "10px 20px", borderRadius: 16, background: L.red, color: "#fff", fontSize: 24, fontWeight: 800, letterSpacing: "0.08em", opacity: found, transform: `scale(${lerp(1.3, 1, found)})` }}>METALL</div>}
+    </div>
+    {kc > 0 && <div style={{ position: "absolute", left: 1080, top: lerp(1150, 560, cl(kc)), width: 620, height: 390, borderRadius: 32, background: "linear-gradient(160deg,#1c1c1e,#000)", boxShadow: "0 30px 80px rgba(0,0,0,0.4)", overflow: "hidden", color: "#fff", fontFamily: SANS }}>
+      <div style={{ position: "absolute", left: 36, top: 28, fontSize: 30, fontWeight: 800 }}>Autoschlüssel</div>
+      <div style={{ position: "absolute", left: 36, top: 70, fontSize: 22, color: "rgba(255,255,255,0.55)", fontWeight: 600 }}>Geländewagen · Schwarz</div>
+      <div style={{ position: "absolute", left: 130, top: 170 }}><Suv /></div>
+      {unlock > 0 && <div style={{ position: "absolute", left: 310 - 300 * unlock, top: 220 - 300 * unlock, width: 600 * unlock, height: 600 * unlock, borderRadius: "50%", border: "4px solid rgba(48,209,88,0.8)", opacity: 1 - unlock }} />}
+    </div>}
   </>);
 };
-const C5: CK[] = [[12.5, 1.3, 600, 420], [13.3, 1.12, 780, 460], [14.0, 1.0, 960, 520], [14.9, 1.04, 980, 530]];
+const C5: CK[] = [[12.5, 1.3, 600, 420], [12.95, 1.25, 1340, 380], [13.6, 1.0, 960, 520], [14.1, 1.0, 960, 540], [14.9, 1.04, 980, 560]];
 
 // 7 · „Eine Frage der Zeit, bis der Täter dich sieht“ → messages typed & sent in two bubbles, „Gelesen“ on „sieht“
 const S6: React.FC<{ t: number }> = ({ t }) => {

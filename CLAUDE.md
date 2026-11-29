@@ -63,6 +63,9 @@ npm run render:test                        # 1080×1920, 60 fps, H.264 CRF 16, A
 
 ## Regel: Namen in Songtexten
 - Personen-/Markennamen im Text IMMER online recherchieren (wer/was, wofür bekannt) und die Stelle passend dazu gestalten – sachlich, ohne Personen/Logos abzubilden.
+- Rap-Slang NICHT wörtlich nehmen: jede Zeile auf die gemeinte Bedeutung prüfen (bei Unsicherheit recherchieren) und das Motiv danach bauen.
+  Glossar (wird erweitert): „Metall in Jeans/am Hosenbund“ = Waffe im Hosenbund · „Nur“ (arab. نور) = Licht/Ausstrahlung · „fall'n“ (im Krieg) = im Kampf sterben ·
+  „Sadiq/Sadik“ = Freund · „bedeckt laufen“ = unerkannt/verdeckt (Sonnenbrille) · „Verräter“/„Ratte“ = Verräter, Polizeispitzel
 
 ## Projekt 4: „sadiq“ (`sadiq/`)
 - 1920×1080, 60 fps, Referenz-Stil: Lyrics IN iOS-Oberflächen (grau → schwarz beim Singen, Tipp-Cursor), nur Musik, @visualx.mp4 unten links.
