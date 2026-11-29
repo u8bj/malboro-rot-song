@@ -1,0 +1,577 @@
+[
+ {
+  "line": 0,
+  "text": "Verlor mein Nur in den Augen durch Last, die ich trag'",
+  "start": 0.07,
+  "end": 2.64,
+  "words": [
+   {
+    "w": "Verlor",
+    "s": 0.07,
+    "e": 0.4,
+    "p": 0.723,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 0.395,
+    "e": 0.54,
+    "p": 0.818,
+    "check": false
+   },
+   {
+    "w": "Nur",
+    "s": 0.56,
+    "e": 0.8,
+    "p": 0.104,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 0.8,
+    "e": 0.98,
+    "p": 0.839,
+    "check": false
+   },
+   {
+    "w": "den",
+    "s": 1.022,
+    "e": 1.14,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "Augen",
+    "s": 1.161,
+    "e": 1.5,
+    "p": 0.979,
+    "check": false
+   },
+   {
+    "w": "durch",
+    "s": 1.49,
+    "e": 1.82,
+    "p": 0.001,
+    "check": false
+   },
+   {
+    "w": "Last,",
+    "s": 1.765,
+    "e": 2.02,
+    "p": 0.53,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 2.113,
+    "e": 2.22,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 2.229,
+    "e": 2.38,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "trag'",
+    "s": 2.415,
+    "e": 2.64,
+    "p": 0.765,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Deshalb lauf' ich bedeckt mit der Jacques Marie Mage",
+  "start": 2.717,
+  "end": 5.1,
+  "words": [
+   {
+    "w": "Deshalb",
+    "s": 2.717,
+    "e": 2.92,
+    "p": 0.889,
+    "check": false
+   },
+   {
+    "w": "lauf'",
+    "s": 2.856,
+    "e": 3.36,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 3.32,
+    "e": 3.46,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "bedeckt",
+    "s": 3.46,
+    "e": 3.94,
+    "p": 0.951,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 3.947,
+    "e": 4.06,
+    "p": 0.968,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 4.063,
+    "e": 4.22,
+    "p": 0.932,
+    "check": false
+   },
+   {
+    "w": "Jacques",
+    "s": 4.25,
+    "e": 4.5,
+    "p": 0.114,
+    "check": false
+   },
+   {
+    "w": "Marie",
+    "s": 4.55,
+    "e": 4.76,
+    "p": 0.012,
+    "check": false
+   },
+   {
+    "w": "Mage",
+    "s": 4.71,
+    "e": 5.1,
+    "p": 0.002,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Fick auf dein'n Deal, ich wollt nie Rapper sein",
+  "start": 5.155,
+  "end": 7.58,
+  "words": [
+   {
+    "w": "Fick",
+    "s": 5.155,
+    "e": 5.84,
+    "p": 0.893,
+    "check": false
+   },
+   {
+    "w": "auf",
+    "s": 5.84,
+    "e": 5.96,
+    "p": 0.574,
+    "check": false
+   },
+   {
+    "w": "dein'n",
+    "s": 5.921,
+    "e": 6.14,
+    "p": 0.909,
+    "check": false
+   },
+   {
+    "w": "Deal,",
+    "s": 6.246,
+    "e": 6.4,
+    "p": 0.926,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 6.46,
+    "e": 6.6,
+    "p": 0.986,
+    "check": false
+   },
+   {
+    "w": "wollt",
+    "s": 6.548,
+    "e": 6.74,
+    "p": 0.965,
+    "check": false
+   },
+   {
+    "w": "nie",
+    "s": 6.73,
+    "e": 6.92,
+    "p": 0.059,
+    "check": false
+   },
+   {
+    "w": "Rapper",
+    "s": 6.873,
+    "e": 7.28,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "sein",
+    "s": 7.314,
+    "e": 7.58,
+    "p": 0.995,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Denn mein Traum war, zu fall'n in Bergen Afghanistans",
+  "start": 7.639,
+  "end": 10.28,
+  "words": [
+   {
+    "w": "Denn",
+    "s": 7.639,
+    "e": 7.78,
+    "p": 0.823,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 7.779,
+    "e": 7.92,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Traum",
+    "s": 7.941,
+    "e": 8.26,
+    "p": 0.918,
+    "check": false
+   },
+   {
+    "w": "war,",
+    "s": 8.243,
+    "e": 8.38,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 8.382,
+    "e": 8.52,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "fall'n",
+    "s": 8.54,
+    "e": 8.74,
+    "p": 0.146,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 8.72,
+    "e": 8.9,
+    "p": 0.127,
+    "check": false
+   },
+   {
+    "w": "Bergen",
+    "s": 8.87,
+    "e": 9.2,
+    "p": 0.646,
+    "check": false
+   },
+   {
+    "w": "Afghanistans",
+    "s": 9.195,
+    "e": 10.28,
+    "p": 0.619,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Wir sind auf Jagd, mit Verrätern im Krieg",
+  "start": 10.356,
+  "end": 12.72,
+  "words": [
+   {
+    "w": "Wir",
+    "s": 10.356,
+    "e": 10.6,
+    "p": 0.901,
+    "check": false
+   },
+   {
+    "w": "sind",
+    "s": 10.542,
+    "e": 10.86,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "auf",
+    "s": 10.867,
+    "e": 11.04,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "Jagd,",
+    "s": 11.006,
+    "e": 11.46,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 11.471,
+    "e": 11.54,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "Verrätern",
+    "s": 11.471,
+    "e": 12.06,
+    "p": 0.984,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 12.074,
+    "e": 12.28,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "Krieg",
+    "s": 12.26,
+    "e": 12.72,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Mit Metall in Jeans in den G-Klassen-Jeeps",
+  "start": 12.701,
+  "end": 14.72,
+  "words": [
+   {
+    "w": "Mit",
+    "s": 12.701,
+    "e": 12.88,
+    "p": 0.961,
+    "check": false
+   },
+   {
+    "w": "Metall",
+    "s": 12.86,
+    "e": 13.26,
+    "p": 0.089,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 13.282,
+    "e": 13.48,
+    "p": 0.894,
+    "check": false
+   },
+   {
+    "w": "Jeans",
+    "s": 13.468,
+    "e": 13.82,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 13.79,
+    "e": 13.98,
+    "p": 0.283,
+    "check": false
+   },
+   {
+    "w": "den",
+    "s": 13.932,
+    "e": 14.1,
+    "p": 0.912,
+    "check": false
+   },
+   {
+    "w": "G-Klassen-Jeeps",
+    "s": 14.26,
+    "e": 14.72,
+    "p": 0.642,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Eine Frage der Zeit, bis der Täter dich sieht",
+  "start": 15.023,
+  "end": 17.42,
+  "words": [
+   {
+    "w": "Eine",
+    "s": 15.023,
+    "e": 15.2,
+    "p": 0.961,
+    "check": false
+   },
+   {
+    "w": "Frage",
+    "s": 15.209,
+    "e": 15.6,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 15.65,
+    "e": 15.88,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Zeit,",
+    "s": 15.906,
+    "e": 16.2,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "bis",
+    "s": 16.254,
+    "e": 16.44,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 16.393,
+    "e": 16.58,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Täter",
+    "s": 16.602,
+    "e": 17.0,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "dich",
+    "s": 16.997,
+    "e": 17.16,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "sieht",
+    "s": 17.16,
+    "e": 17.42,
+    "p": 0.99,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Und du auf der Straße stirbst so wie Peter de Vries",
+  "start": 17.485,
+  "end": 20.0,
+  "words": [
+   {
+    "w": "Und",
+    "s": 17.485,
+    "e": 17.64,
+    "p": 0.973,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 17.624,
+    "e": 17.78,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "auf",
+    "s": 17.786,
+    "e": 17.9,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 17.926,
+    "e": 18.04,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "Straße",
+    "s": 18.065,
+    "e": 18.34,
+    "p": 0.954,
+    "check": false
+   },
+   {
+    "w": "stirbst",
+    "s": 18.39,
+    "e": 18.78,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "so",
+    "s": 18.74,
+    "e": 18.9,
+    "p": 0.309,
+    "check": false
+   },
+   {
+    "w": "wie",
+    "s": 18.855,
+    "e": 19.04,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "Peter",
+    "s": 19.017,
+    "e": 19.36,
+    "p": 0.911,
+    "check": false
+   },
+   {
+    "w": "de",
+    "s": 19.36,
+    "e": 19.58,
+    "p": 0.65,
+    "check": false
+   },
+   {
+    "w": "Vries",
+    "s": 19.621,
+    "e": 20.0,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ }
+]
