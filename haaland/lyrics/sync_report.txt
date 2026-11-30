@@ -1,0 +1,12 @@
+ 0   0.51-  2.78  ok
+ 1   2.90-  4.90  CHECK: ['bin', 'bist', 'du']
+ 2   4.98-  7.08  ok
+ 3   7.01-  8.88  ok
+ 4   8.92- 12.48  CHECK: ['Canim,', 'von']
+ 5  12.70- 15.86  CHECK: ['„Akha“', 'Sprachanruf-Snapchat)']
+ 6  16.70- 19.94  ok
+ 7  20.43- 23.56  CHECK: ['Performance,']
+ 8  23.54- 26.30  ok
+ 9  26.31- 28.72  ok
+10  28.79- 30.26  CHECK: ['Apple', 'Navi']
+11  30.40- 32.02  CHECK: ['Route']

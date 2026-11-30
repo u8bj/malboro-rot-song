@@ -1,0 +1,742 @@
+[
+ {
+  "line": 0,
+  "text": "Immer hinter mir Virgil van Dijk",
+  "start": 0.511,
+  "end": 2.78,
+  "words": [
+   {
+    "w": "Immer",
+    "s": 0.511,
+    "e": 0.98,
+    "p": 0.83,
+    "check": false
+   },
+   {
+    "w": "hinter",
+    "s": 0.952,
+    "e": 1.26,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 1.254,
+    "e": 1.56,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "Virgil",
+    "s": 1.579,
+    "e": 2.02,
+    "p": 0.707,
+    "check": false
+   },
+   {
+    "w": "van",
+    "s": 2.02,
+    "e": 2.24,
+    "p": 0.956,
+    "check": false
+   },
+   {
+    "w": "Dijk",
+    "s": 2.252,
+    "e": 2.78,
+    "p": 0.857,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Ich bin wie Erling und bist du sauer",
+  "start": 2.902,
+  "end": 4.9,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 2.902,
+    "e": 3.2,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "bin",
+    "s": 3.204,
+    "e": 3.28,
+    "p": 0.124,
+    "check": true
+   },
+   {
+    "w": "wie",
+    "s": 3.3,
+    "e": 3.52,
+    "p": 0.799,
+    "check": false
+   },
+   {
+    "w": "Erling",
+    "s": 3.529,
+    "e": 4.04,
+    "p": 0.728,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 4.04,
+    "e": 4.22,
+    "p": 0.82,
+    "check": false
+   },
+   {
+    "w": "bist",
+    "s": 4.203,
+    "e": 4.32,
+    "p": 0.13,
+    "check": true
+   },
+   {
+    "w": "du",
+    "s": 4.32,
+    "e": 4.365,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "sauer",
+    "s": 4.365,
+    "e": 4.9,
+    "p": 0.982,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "So wie mein Churchill kauf' ich dir Burberry",
+  "start": 4.98,
+  "end": 7.08,
+  "words": [
+   {
+    "w": "So",
+    "s": 4.98,
+    "e": 5.18,
+    "p": 0.958,
+    "check": false
+   },
+   {
+    "w": "wie",
+    "s": 5.178,
+    "e": 5.28,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 5.341,
+    "e": 5.5,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "Churchill",
+    "s": 5.503,
+    "e": 5.92,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "kauf'",
+    "s": 5.991,
+    "e": 6.32,
+    "p": 0.584,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 6.339,
+    "e": 6.4,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "dir",
+    "s": 6.409,
+    "e": 6.54,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "Burberry",
+    "s": 6.548,
+    "e": 7.08,
+    "p": 0.993,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Und Birkin sandweiß",
+  "start": 7.012,
+  "end": 8.88,
+  "words": [
+   {
+    "w": "Und",
+    "s": 7.012,
+    "e": 7.48,
+    "p": 0.941,
+    "check": false
+   },
+   {
+    "w": "Birkin",
+    "s": 7.48,
+    "e": 7.96,
+    "p": 0.686,
+    "check": false
+   },
+   {
+    "w": "sandweiß",
+    "s": 7.988,
+    "e": 8.88,
+    "p": 0.543,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Canim, ich hör' im Stadtteil nur krachende Kassen von Semtex",
+  "start": 8.92,
+  "end": 12.48,
+  "words": [
+   {
+    "w": "Canim,",
+    "s": 8.92,
+    "e": 9.3,
+    "p": 0.003,
+    "check": true
+   },
+   {
+    "w": "ich",
+    "s": 9.288,
+    "e": 9.48,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "hör'",
+    "s": 9.451,
+    "e": 9.72,
+    "p": 0.617,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 9.72,
+    "e": 9.88,
+    "p": 0.957,
+    "check": false
+   },
+   {
+    "w": "Stadtteil",
+    "s": 9.88,
+    "e": 10.5,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "nur",
+    "s": 10.72,
+    "e": 10.92,
+    "p": 0.955,
+    "check": false
+   },
+   {
+    "w": "krachende",
+    "s": 10.937,
+    "e": 11.38,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "Kassen",
+    "s": 11.424,
+    "e": 11.76,
+    "p": 0.969,
+    "check": false
+   },
+   {
+    "w": "von",
+    "s": 11.703,
+    "e": 11.86,
+    "p": 0.134,
+    "check": true
+   },
+   {
+    "w": "Semtex",
+    "s": 11.889,
+    "e": 12.48,
+    "p": 0.853,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Immer nur „Akha“ und „Renn weg“ (Und Kunden mit Sprachanruf-Snapchat)",
+  "start": 12.701,
+  "end": 15.86,
+  "words": [
+   {
+    "w": "Immer",
+    "s": 12.701,
+    "e": 13.1,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "nur",
+    "s": 13.05,
+    "e": 13.34,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "„Akha“",
+    "s": 13.375,
+    "e": 13.68,
+    "p": 0.248,
+    "check": true
+   },
+   {
+    "w": "und",
+    "s": 13.653,
+    "e": 13.86,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "„Renn",
+    "s": 13.86,
+    "e": 14.16,
+    "p": 0.67,
+    "check": false
+   },
+   {
+    "w": "weg“",
+    "s": 14.164,
+    "e": 14.36,
+    "p": 0.876,
+    "check": false
+   },
+   {
+    "w": "(Und",
+    "s": 14.698,
+    "e": 14.84,
+    "p": 0.943,
+    "check": false
+   },
+   {
+    "w": "Kunden",
+    "s": 14.884,
+    "e": 15.14,
+    "p": 0.86,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 15.209,
+    "e": 15.32,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "Sprachanruf-Snapchat)",
+    "s": 15.348,
+    "e": 15.86,
+    "p": 0.771,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Zu viele Plakkas gepresst, zu viele ihr Lächeln verloren",
+  "start": 16.695,
+  "end": 19.94,
+  "words": [
+   {
+    "w": "Zu",
+    "s": 16.695,
+    "e": 16.94,
+    "p": 0.969,
+    "check": false
+   },
+   {
+    "w": "viele",
+    "s": 16.974,
+    "e": 17.22,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "Plakkas",
+    "s": 17.183,
+    "e": 17.66,
+    "p": 0.536,
+    "check": false
+   },
+   {
+    "w": "gepresst,",
+    "s": 17.647,
+    "e": 18.36,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 18.38,
+    "e": 18.78,
+    "p": 0.979,
+    "check": false
+   },
+   {
+    "w": "viele",
+    "s": 18.808,
+    "e": 19.1,
+    "p": 0.853,
+    "check": false
+   },
+   {
+    "w": "ihr",
+    "s": 18.98,
+    "e": 19.11,
+    "p": 0,
+    "check": false
+   },
+   {
+    "w": "Lächeln",
+    "s": 19.14,
+    "e": 19.62,
+    "p": 0.695,
+    "check": false
+   },
+   {
+    "w": "verloren",
+    "s": 19.574,
+    "e": 19.94,
+    "p": 0.997,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Was bringt der RS Performance, wenn du in Hölle brennst",
+  "start": 20.434,
+  "end": 23.56,
+  "words": [
+   {
+    "w": "Was",
+    "s": 20.434,
+    "e": 20.92,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "bringt",
+    "s": 20.921,
+    "e": 21.16,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 21.13,
+    "e": 21.3,
+    "p": 0.927,
+    "check": false
+   },
+   {
+    "w": "RS",
+    "s": 21.293,
+    "e": 21.56,
+    "p": 0.672,
+    "check": false
+   },
+   {
+    "w": "Performance,",
+    "s": 21.56,
+    "e": 21.9,
+    "p": 0.271,
+    "check": true
+   },
+   {
+    "w": "wenn",
+    "s": 22.268,
+    "e": 22.5,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 22.5,
+    "e": 22.64,
+    "p": 0.973,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 22.663,
+    "e": 22.8,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "Hölle",
+    "s": 22.8,
+    "e": 23.04,
+    "p": 0.58,
+    "check": false
+   },
+   {
+    "w": "brennst",
+    "s": 22.965,
+    "e": 23.56,
+    "p": 0.842,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Mon bébé, mon bébé, ich weiß, es tut weh, tut weh",
+  "start": 23.54,
+  "end": 26.3,
+  "words": [
+   {
+    "w": "Mon",
+    "s": 23.54,
+    "e": 23.56,
+    "p": 0,
+    "check": false
+   },
+   {
+    "w": "bébé,",
+    "s": 23.72,
+    "e": 23.56,
+    "p": 0,
+    "check": false
+   },
+   {
+    "w": "mon",
+    "s": 23.9,
+    "e": 23.56,
+    "p": 0.849,
+    "check": false
+   },
+   {
+    "w": "bébé,",
+    "s": 24.08,
+    "e": 23.98,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 24.358,
+    "e": 24.86,
+    "p": 0.965,
+    "check": false
+   },
+   {
+    "w": "weiß,",
+    "s": 24.845,
+    "e": 25.1,
+    "p": 0.967,
+    "check": false
+   },
+   {
+    "w": "es",
+    "s": 25.031,
+    "e": 25.22,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "tut",
+    "s": 25.22,
+    "e": 25.36,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "weh,",
+    "s": 25.356,
+    "e": 25.64,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "tut",
+    "s": 25.68,
+    "e": 25.82,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "weh",
+    "s": 25.844,
+    "e": 26.3,
+    "p": 1.0,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "Lass mich in Ruhe, du fehlst",
+  "start": 26.308,
+  "end": 28.72,
+  "words": [
+   {
+    "w": "Lass",
+    "s": 26.308,
+    "e": 26.88,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 26.819,
+    "e": 26.98,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 26.982,
+    "e": 27.18,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "Ruhe,",
+    "s": 27.18,
+    "e": 27.56,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 27.516,
+    "e": 27.82,
+    "p": 0.949,
+    "check": false
+   },
+   {
+    "w": "fehlst",
+    "s": 27.82,
+    "e": 28.72,
+    "p": 0.755,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "text": "Apple CarPlay Karten, Navi war",
+  "start": 28.793,
+  "end": 30.26,
+  "words": [
+   {
+    "w": "Apple",
+    "s": 28.793,
+    "e": 28.96,
+    "p": 0.386,
+    "check": true
+   },
+   {
+    "w": "CarPlay",
+    "s": 28.979,
+    "e": 29.28,
+    "p": 0.509,
+    "check": false
+   },
+   {
+    "w": "Karten,",
+    "s": 29.28,
+    "e": 29.66,
+    "p": 0.513,
+    "check": false
+   },
+   {
+    "w": "Navi",
+    "s": 29.675,
+    "e": 30.02,
+    "p": 0.322,
+    "check": true
+   },
+   {
+    "w": "war",
+    "s": 29.977,
+    "e": 30.26,
+    "p": 0.521,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "text": "Dein'n Name als Route im Coupé",
+  "start": 30.4,
+  "end": 32.02,
+  "words": [
+   {
+    "w": "Dein'n",
+    "s": 30.4,
+    "e": 30.72,
+    "p": 0.7,
+    "check": false
+   },
+   {
+    "w": "Name",
+    "s": 30.766,
+    "e": 30.86,
+    "p": 0.88,
+    "check": false
+   },
+   {
+    "w": "als",
+    "s": 30.86,
+    "e": 31.1,
+    "p": 0.839,
+    "check": false
+   },
+   {
+    "w": "Route",
+    "s": 31.1,
+    "e": 31.46,
+    "p": 0.535,
+    "check": true
+   },
+   {
+    "w": "im",
+    "s": 31.463,
+    "e": 31.58,
+    "p": 0.893,
+    "check": false
+   },
+   {
+    "w": "Coupé",
+    "s": 31.579,
+    "e": 32.02,
+    "p": 0.927,
+    "check": false
+   }
+  ]
+ }
+]
