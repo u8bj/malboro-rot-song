@@ -1,0 +1,689 @@
+[
+ {
+  "line": 0,
+  "text": "Nordafrique, Maghreb, warmes Blut, mein Cho aus Niger haut dich tot",
+  "start": 3.506,
+  "end": 6.64,
+  "words": [
+   {
+    "w": "Nordafrique,",
+    "s": 3.506,
+    "e": 3.96,
+    "p": 0.413,
+    "check": true
+   },
+   {
+    "w": "Maghreb,",
+    "s": 4.11,
+    "e": 4.36,
+    "p": 0.657,
+    "check": false
+   },
+   {
+    "w": "warmes",
+    "s": 4.44,
+    "e": 4.8,
+    "p": 0.533,
+    "check": false
+   },
+   {
+    "w": "Blut,",
+    "s": 4.83,
+    "e": 5.06,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 5.08,
+    "e": 5.2,
+    "p": 0.947,
+    "check": false
+   },
+   {
+    "w": "Cho",
+    "s": 5.178,
+    "e": 5.4,
+    "p": 0.0,
+    "check": true
+   },
+   {
+    "w": "aus",
+    "s": 5.387,
+    "e": 5.6,
+    "p": 0.0,
+    "check": true
+   },
+   {
+    "w": "Niger",
+    "s": 5.6,
+    "e": 5.88,
+    "p": 0.935,
+    "check": false
+   },
+   {
+    "w": "haut",
+    "s": 6.014,
+    "e": 6.24,
+    "p": 0.793,
+    "check": false
+   },
+   {
+    "w": "dich",
+    "s": 6.177,
+    "e": 6.42,
+    "p": 0.88,
+    "check": false
+   },
+   {
+    "w": "tot",
+    "s": 6.409,
+    "e": 6.64,
+    "p": 0.975,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Jag' durch dein'n Kopf ein Katana, Knarre aus Kandahar",
+  "start": 6.76,
+  "end": 10.04,
+  "words": [
+   {
+    "w": "Jag'",
+    "s": 6.76,
+    "e": 6.96,
+    "p": 0.832,
+    "check": false
+   },
+   {
+    "w": "durch",
+    "s": 6.96,
+    "e": 7.1,
+    "p": 0.882,
+    "check": false
+   },
+   {
+    "w": "dein'n",
+    "s": 7.059,
+    "e": 7.3,
+    "p": 0.868,
+    "check": false
+   },
+   {
+    "w": "Kopf",
+    "s": 7.268,
+    "e": 7.54,
+    "p": 0.774,
+    "check": false
+   },
+   {
+    "w": "ein",
+    "s": 7.62,
+    "e": 7.74,
+    "p": 0.668,
+    "check": false
+   },
+   {
+    "w": "Katana,",
+    "s": 7.732,
+    "e": 8.26,
+    "p": 0.977,
+    "check": false
+   },
+   {
+    "w": "Knarre",
+    "s": 8.44,
+    "e": 8.84,
+    "p": 0.01,
+    "check": false
+   },
+   {
+    "w": "aus",
+    "s": 9.38,
+    "e": 9.48,
+    "p": 0.579,
+    "check": false
+   },
+   {
+    "w": "Kandahar",
+    "s": 9.497,
+    "e": 10.04,
+    "p": 0.758,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Tasche LV und die Hose Supreme (Ha), ja, ich hab' mich verliebt",
+  "start": 10.18,
+  "end": 13.58,
+  "words": [
+   {
+    "w": "Tasche",
+    "s": 10.18,
+    "e": 10.54,
+    "p": 0.434,
+    "check": true
+   },
+   {
+    "w": "LV",
+    "s": 10.54,
+    "e": 10.76,
+    "p": 0.88,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 10.76,
+    "e": 10.98,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 10.98,
+    "e": 11.1,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "Hose",
+    "s": 11.146,
+    "e": 11.32,
+    "p": 0.868,
+    "check": false
+   },
+   {
+    "w": "Supreme",
+    "s": 11.285,
+    "e": 11.64,
+    "p": 0.885,
+    "check": false
+   },
+   {
+    "w": "(Ha),",
+    "s": 11.64,
+    "e": 12.3,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "ja,",
+    "s": 12.3,
+    "e": 12.7,
+    "p": 0.953,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 12.725,
+    "e": 12.86,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "hab'",
+    "s": 12.86,
+    "e": 13.02,
+    "p": 0.939,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 13.026,
+    "e": 13.12,
+    "p": 0.896,
+    "check": false
+   },
+   {
+    "w": "verliebt",
+    "s": 13.142,
+    "e": 13.58,
+    "p": 0.997,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Mosquito und Kouba sind Jungs aus der Wüste und mein Bro sitzt in Haps wegen Haram-E's",
+  "start": 13.677,
+  "end": 16.64,
+  "words": [
+   {
+    "w": "Mosquito",
+    "s": 13.677,
+    "e": 13.94,
+    "p": 0.365,
+    "check": true
+   },
+   {
+    "w": "und",
+    "s": 13.886,
+    "e": 14.12,
+    "p": 0.941,
+    "check": false
+   },
+   {
+    "w": "Kouba",
+    "s": 14.12,
+    "e": 14.34,
+    "p": 0.089,
+    "check": true
+   },
+   {
+    "w": "sind",
+    "s": 14.34,
+    "e": 14.56,
+    "p": 0.884,
+    "check": false
+   },
+   {
+    "w": "Jungs",
+    "s": 14.582,
+    "e": 14.78,
+    "p": 0.949,
+    "check": false
+   },
+   {
+    "w": "aus",
+    "s": 14.78,
+    "e": 14.88,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 14.88,
+    "e": 14.96,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "Wüste",
+    "s": 14.96,
+    "e": 15.24,
+    "p": 0.52,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 15.22,
+    "e": 15.302,
+    "p": 0,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 15.302,
+    "e": 15.38,
+    "p": 0.971,
+    "check": false
+   },
+   {
+    "w": "Bro",
+    "s": 15.38,
+    "e": 15.508,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "sitzt",
+    "s": 15.508,
+    "e": 15.72,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "in",
+    "s": 15.72,
+    "e": 15.86,
+    "p": 0.758,
+    "check": false
+   },
+   {
+    "w": "Haps",
+    "s": 15.859,
+    "e": 16.0,
+    "p": 0.184,
+    "check": true
+   },
+   {
+    "w": "wegen",
+    "s": 15.952,
+    "e": 16.18,
+    "p": 0.732,
+    "check": false
+   },
+   {
+    "w": "Haram-E's",
+    "s": 16.161,
+    "e": 16.64,
+    "p": 0.915,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Zwei Junior-Suites im Adina Frankfurt, nur fürs Team 'ne Party im Penthouse",
+  "start": 17.02,
+  "end": 20.42,
+  "words": [
+   {
+    "w": "Zwei",
+    "s": 17.02,
+    "e": 17.08,
+    "p": 0.073,
+    "check": true
+   },
+   {
+    "w": "Junior-Suites",
+    "s": 17.12,
+    "e": 17.78,
+    "p": 0.724,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 17.76,
+    "e": 17.86,
+    "p": 0.029,
+    "check": false
+   },
+   {
+    "w": "Adina",
+    "s": 17.86,
+    "e": 18.14,
+    "p": 0.502,
+    "check": false
+   },
+   {
+    "w": "Frankfurt,",
+    "s": 18.065,
+    "e": 18.5,
+    "p": 0.304,
+    "check": true
+   },
+   {
+    "w": "nur",
+    "s": 18.785,
+    "e": 18.92,
+    "p": 0.962,
+    "check": false
+   },
+   {
+    "w": "fürs",
+    "s": 18.901,
+    "e": 19.18,
+    "p": 0.956,
+    "check": false
+   },
+   {
+    "w": "Team",
+    "s": 19.11,
+    "e": 19.38,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "'ne",
+    "s": 19.42,
+    "e": 19.56,
+    "p": 0.756,
+    "check": false
+   },
+   {
+    "w": "Party",
+    "s": 19.574,
+    "e": 19.82,
+    "p": 0.967,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 19.82,
+    "e": 20.02,
+    "p": 0.928,
+    "check": false
+   },
+   {
+    "w": "Penthouse",
+    "s": 19.946,
+    "e": 20.42,
+    "p": 0.901,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Schlaf' ein, schlaf' aus, wach' auf, Rotterdam, Studio-Session im nhow",
+  "start": 20.48,
+  "end": 23.36,
+  "words": [
+   {
+    "w": "Schlaf'",
+    "s": 20.48,
+    "e": 20.66,
+    "p": 0.939,
+    "check": false
+   },
+   {
+    "w": "ein,",
+    "s": 20.643,
+    "e": 20.82,
+    "p": 0.877,
+    "check": false
+   },
+   {
+    "w": "schlaf'",
+    "s": 20.944,
+    "e": 21.1,
+    "p": 0.779,
+    "check": false
+   },
+   {
+    "w": "aus,",
+    "s": 21.1,
+    "e": 21.28,
+    "p": 0.984,
+    "check": false
+   },
+   {
+    "w": "wach'",
+    "s": 21.34,
+    "e": 21.54,
+    "p": 0.946,
+    "check": false
+   },
+   {
+    "w": "auf,",
+    "s": 21.54,
+    "e": 21.68,
+    "p": 0.836,
+    "check": false
+   },
+   {
+    "w": "Rotterdam,",
+    "s": 21.76,
+    "e": 22.1,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Studio-Session",
+    "s": 22.12,
+    "e": 22.78,
+    "p": 0.6,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 22.74,
+    "e": 22.94,
+    "p": 0.0,
+    "check": false
+   },
+   {
+    "w": "nhow",
+    "s": 22.918,
+    "e": 23.36,
+    "p": 0.01,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Bro-Bro, was für Montpellier? Miskin will ein Prada-Ting",
+  "start": 23.86,
+  "end": 26.72,
+  "words": [
+   {
+    "w": "Bro-Bro,",
+    "s": 23.86,
+    "e": 24.44,
+    "p": 0.684,
+    "check": false
+   },
+   {
+    "w": "was",
+    "s": 24.381,
+    "e": 24.58,
+    "p": 0.882,
+    "check": false
+   },
+   {
+    "w": "für",
+    "s": 24.567,
+    "e": 24.7,
+    "p": 0.666,
+    "check": false
+   },
+   {
+    "w": "Montpellier?",
+    "s": 24.7,
+    "e": 25.36,
+    "p": 0.673,
+    "check": false
+   },
+   {
+    "w": "Miskin",
+    "s": 25.821,
+    "e": 26.12,
+    "p": 0.405,
+    "check": true
+   },
+   {
+    "w": "will",
+    "s": 26.076,
+    "e": 26.28,
+    "p": 0.731,
+    "check": false
+   },
+   {
+    "w": "ein",
+    "s": 26.285,
+    "e": 26.4,
+    "p": 0.972,
+    "check": false
+   },
+   {
+    "w": "Prada-Ting",
+    "s": 26.4,
+    "e": 26.72,
+    "p": 0.796,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "VS-Bataillon, mein Team und mein Handy qualmt wie bei Hotline Bling",
+  "start": 27.771,
+  "end": 30.44,
+  "words": [
+   {
+    "w": "VS-Bataillon,",
+    "s": 27.771,
+    "e": 28.28,
+    "p": 0.777,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 28.282,
+    "e": 28.44,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "Team",
+    "s": 28.444,
+    "e": 28.66,
+    "p": 0.986,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 28.584,
+    "e": 28.78,
+    "p": 0.921,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 28.793,
+    "e": 28.92,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "Handy",
+    "s": 28.932,
+    "e": 29.18,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "qualmt",
+    "s": 29.257,
+    "e": 29.56,
+    "p": 0.733,
+    "check": false
+   },
+   {
+    "w": "wie",
+    "s": 29.56,
+    "e": 29.62,
+    "p": 0.869,
+    "check": false
+   },
+   {
+    "w": "bei",
+    "s": 29.652,
+    "e": 29.74,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "Hotline",
+    "s": 29.768,
+    "e": 30.12,
+    "p": 0.968,
+    "check": false
+   },
+   {
+    "w": "Bling",
+    "s": 30.07,
+    "e": 30.44,
+    "p": 0.803,
+    "check": false
+   }
+  ]
+ }
+]
