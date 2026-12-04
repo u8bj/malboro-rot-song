@@ -179,7 +179,6 @@ const Mystery: React.FC<{ t: number }> = ({ t }) => {
       </div>
     </div>
     <Title t={t} chip="OG ACCOUNT" chipAt={S.mystery + 0.3} a="MYSTERY" b="BOX" nameAt={wt("m1", 2) - 0.05} sub="m2" y={250} />
-    <div style={{ position: "absolute", left: 90, right: 90, top: 1700, textAlign: "center", opacity: eo(pr(t, wt("m2", 3), wt("m2", 3) + 0.5)) }}><Mono style={{ fontSize: 20, letterSpacing: "0.12em" }}>Skins shown are examples, not a guarantee.</Mono></div>
   </>);
 };
 // 7 · How it works – three steps, payment chips click in on the spoken names, 24/7 badge
