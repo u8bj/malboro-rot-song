@@ -24,6 +24,7 @@ import { Mos, MOS_S } from "../mos/Mos";
 import { Haaland, HAALAND_S } from "../haaland/Haaland";
 import { Batal, BATAL_S } from "../viral/batal/Batal";
 import { BatalEN, BATAL_EN_S } from "../viral/batal_en/BatalEN";
+import { BatalPremium, BATAL_PREMIUM_S } from "../viral/batal2/BatalPremium";
 import { AUDIO_S as FEUER_S } from "../feuer/timing";
 import { TEST_END_S, END_S } from "../niemals/timeline";
 
@@ -32,6 +33,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TestScene" component={TestScene} durationInFrames={TEST_DURATION} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="FullVideo" component={FullVideo} durationInFrames={FULL_DURATION} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="BatalEN" component={BatalEN} durationInFrames={Math.ceil(BATAL_EN_S * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="BatalPremium" component={BatalPremium} durationInFrames={Math.ceil(BATAL_PREMIUM_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Batal" component={Batal} durationInFrames={Math.ceil(BATAL_S * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Alim" component={Alim} durationInFrames={Math.ceil(ALIM_S * 60)} fps={60} width={1920} height={1080} />
     <Composition id="Sadiq" component={Sadiq} durationInFrames={Math.ceil(SADIQ_S * 60)} fps={60} width={1920} height={1080} />
