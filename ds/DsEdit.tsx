@@ -41,9 +41,6 @@ const at = (n: number, beat = 0) => bar(n) + beat * BEAT;
 // intro (lyrics on screen) – soft, slow
 C.push({ v: 2, from: 0.0, at: 0, end: 1.65, rate: 0.65, grade: "intro", zoom: [1.0, 1.1], focus: [0.6, 0.4] });
 C.push({ v: 1, from: 8.65, at: 1.65, end: 3.25, rate: 0.6, grade: "intro", zoom: [1.12, 1.0], focus: [0.5, 0.35] });
-C.push({ v: 2, from: 9.0, at: 3.25, end: 3.95, rate: 0.7, grade: "intro", zoom: [1.0, 1.06] });
-C.push({ v: 2, from: 13.25, at: 3.95, end: 5.5, rate: 0.85, grade: "intro", zoom: [1.0, 1.12], focus: [0.45, 0.4] });
-C.push({ v: 1, from: 9.95, at: 5.5, end: 7.76, rate: 0.6, grade: "intro", zoom: [1.05, 1.25], focus: [0.52, 0.4] });
 // the silence before the drop: slow push into Muichiro's eye, then the drum pickup hits (8.82 · 9.01 · 9.13 · 9.45)
 C.push({ ...EYE.mui, at: 7.76, end: 8.82, rate: 0.5, grade: "bw", zoom: [1.0, 2.2], focus: EYE.mui.eye });
 C.push({ ...EYE.giyu, at: 8.82, end: 9.01, grade: "red", zoom: [1.5, 1.7], focus: EYE.giyu.eye, flash: true });
@@ -78,15 +75,20 @@ const BASS = Array.from({ length: 18 }, (_, n) => bar(n)); // the kick on every 
 const IMPACT_T = [bar(0), bar(8), bar(14)];
 
 /* ───── rendering ───── */
-const gradeCss = (g: Grade, t: number) => ({
-  intro: "saturate(0.55) contrast(1.08) brightness(0.92)", bw: "grayscale(1) contrast(1.6) brightness(1.05)", fire: "saturate(1.5) contrast(1.25) brightness(1.05)",
-  red: "saturate(1.4) contrast(1.35) sepia(0.25) hue-rotate(-18deg)", dream: "saturate(1.15) contrast(0.98) brightness(1.08)", cold: "saturate(1.2) contrast(1.2) hue-rotate(8deg)",
-  warm: "saturate(1.25) contrast(1.05) sepia(0.15) brightness(1.04)", strobe: Math.floor(t * 15) % 2 ? "grayscale(1) contrast(1.8)" : "saturate(1.6) contrast(1.4)",
-  impact: "grayscale(1) contrast(6) brightness(1.2)",
-}[g]);
-const overlay = (g: Grade) => ({ intro: "linear-gradient(180deg, rgba(40,80,110,0.25), rgba(10,20,30,0.25))", bw: "transparent", fire: "linear-gradient(180deg, rgba(255,120,30,0.10), rgba(255,40,0,0.12))",
-  red: "radial-gradient(ellipse at 50% 50%, rgba(255,0,20,0.12), rgba(120,0,0,0.35))", dream: "linear-gradient(180deg, rgba(255,200,230,0.12), rgba(160,200,255,0.12))",
-  cold: "linear-gradient(180deg, rgba(0,120,160,0.16), rgba(0,30,60,0.2))", warm: "linear-gradient(180deg, rgba(255,170,90,0.14), rgba(255,90,60,0.1))", strobe: "transparent", impact: "transparent" }[g]);
+// film looks: base curve (CSS filter) + split-toning layers (soft-light / multiply / lighten) + bloom amount
+type Look = { f: string; ov: [string, string, number][]; bloom: number };
+const LOOK = (g: Grade, t: number): Look => (({
+  intro: { f: "saturate(0.75) contrast(1.05) brightness(0.96)", ov: [["linear-gradient(180deg,#1f5f86,#0c2236)", "soft-light", 0.6], ["#1a2633", "lighten", 0.12]], bloom: 0.28 },
+  bw: { f: "grayscale(1) contrast(1.55) brightness(1.04)", ov: [["linear-gradient(180deg,#5a5a5a,#000)", "soft-light", 0.35]], bloom: 0.3 },
+  fire: { f: "contrast(1.22) saturate(1.3) brightness(1.02)", ov: [["linear-gradient(160deg,#ff9a3d 0%,#ff6a1a 45%,#0a6f86 100%)", "soft-light", 0.55], ["radial-gradient(ellipse at 50% 120%, rgba(0,90,120,0.55), transparent 60%)", "multiply", 0.6]], bloom: 0.38 },
+  red: { f: "contrast(1.38) saturate(1.15) brightness(0.94) hue-rotate(-10deg)", ov: [["#b3001b", "soft-light", 0.6], ["radial-gradient(ellipse at 50% 50%, transparent 40%, #2a0008 100%)", "multiply", 0.85]], bloom: 0.32 },
+  cold: { f: "contrast(1.18) saturate(1.1)", ov: [["linear-gradient(180deg,#0b7b97,#06233a)", "soft-light", 0.6]], bloom: 0.25 },
+  dream: { f: "contrast(0.98) saturate(1.12) brightness(1.05)", ov: [["linear-gradient(180deg,#ffc7a3,#a7b9ff)", "soft-light", 0.55], ["#2a2430", "lighten", 0.1]], bloom: 0.55 },
+  warm: { f: "sepia(0.12) saturate(1.2) contrast(1.06)", ov: [["linear-gradient(170deg,#ffb35a,#ff6e4a 70%,#5a2a6a)", "soft-light", 0.55]], bloom: 0.45 },
+  strobe: { f: Math.floor(t * 15) % 2 ? "grayscale(1) contrast(1.8)" : "saturate(1.5) contrast(1.4)", ov: [], bloom: 0.2 },
+  impact: { f: "grayscale(1) contrast(6) brightness(1.2)", ov: [], bloom: 0 },
+}) as Record<Grade, Look>)[g];
+const gradeCss = (g: Grade, t: number) => LOOK(g, t).f;
 
 // a single source frame (we compute the exact source second ourselves → velocity, reverse, freeze are all possible)
 const Frame: React.FC<{ v: 1 | 2 | 3; sec: number; style?: React.CSSProperties }> = ({ v, sec, style }) => (
@@ -111,11 +113,12 @@ const Shot: React.FC<{ c: Clip; t: number }> = ({ c, t }) => {
     <AbsoluteFill style={{ overflow: "hidden", filter: `${imp ? gradeCss("impact", t) + " invert(1)" : gradeCss(c.grade, t)} saturate(${sat.toFixed(3)})${blur > 0.2 ? ` blur(${blur.toFixed(2)}px)` : ""}${velBlur > 0.5 ? ` blur(${velBlur.toFixed(2)}px)` : ""}` }}>
       <AbsoluteFill style={{ transform: `translate(${sx}px,${sy}px) rotate(${spin}deg) scale(${s * pump * (c.spin ? 1.4 : 1)})`, transformOrigin: `${ox}% ${oy}%` }}>
         <Frame v={c.v} sec={srcT} />
+        {!imp && LOOK(c.grade, t).bloom > 0 && <AbsoluteFill style={{ mixBlendMode: "screen", opacity: LOOK(c.grade, t).bloom, filter: "blur(26px) brightness(1.15) saturate(1.2)" }}><Frame v={c.v} sec={srcT} /></AbsoluteFill>}
         {c.ghost && [0.12, 0.24, 0.36].map((dl, i) => <AbsoluteFill key={i} style={{ opacity: 0.28 - i * 0.07, transform: `scale(${1 + 0.03 * (i + 1)})`, mixBlendMode: "screen" }}><Frame v={c.v} sec={Math.max(c.from, srcT - dl)} /></AbsoluteFill>)}
         {rgb > 0.03 && <AbsoluteFill style={{ transform: `translateX(${16 * rgb}px)`, mixBlendMode: "screen", opacity: 0.75 * rgb, filter: "url(#onlyRed)" }}><Frame v={c.v} sec={srcT} /></AbsoluteFill>}
         {rgb > 0.03 && <AbsoluteFill style={{ transform: `translateX(${-16 * rgb}px)`, mixBlendMode: "screen", opacity: 0.75 * rgb, filter: "url(#onlyCyan)" }}><Frame v={c.v} sec={srcT} /></AbsoluteFill>}
       </AbsoluteFill>
-      {!imp && <AbsoluteFill style={{ background: overlay(c.grade), mixBlendMode: "overlay" }} />}
+      {!imp && LOOK(c.grade, t).ov.map(([bg, mode, op], i) => <AbsoluteFill key={i} style={{ background: bg, mixBlendMode: mode as React.CSSProperties["mixBlendMode"], opacity: op }} />)}
     </AbsoluteFill>
   );
 };
@@ -123,18 +126,23 @@ const Shot: React.FC<{ c: Clip; t: number }> = ({ c, t }) => {
 type W = { w: string; s: number; e: number };
 const WORDS = (wordsJson as { words: W[] }[]).slice(0, 2).flatMap((seg) => seg.words).filter((w) => w.s < 7.5);
 const Lyrics: React.FC<{ t: number }> = ({ t }) => {
-  const line2 = t >= 3.15; const ws = WORDS.filter((w) => (line2 ? w.s >= 3.2 : w.s < 3.2)); const out = line2 ? eo(pr(t, 7.2, 7.7)) : eo(pr(t, 2.95, 3.2));
-  if (t > 7.8) return null;
+  const line2 = t >= 3.15; const ws = WORDS.filter((w) => (line2 ? w.s >= 3.2 : w.s < 3.2)); const out = line2 ? eo(pr(t, 7.15, 7.7)) : eo(pr(t, 2.95, 3.2));
+  if (t > 7.75) return null;
+  const sz = line2 ? 96 : 76;
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 820, display: "flex", justifyContent: "center", flexWrap: "wrap", columnGap: 22, padding: "0 160px", opacity: 1 - out, filter: out ? `blur(${out * 10}px)` : undefined }}>
-      {ws.map((w, i) => { const k = eo(pr(t, w.s - 0.12, w.s + 0.25)); return <span key={i} style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 76, color: "#fff", opacity: k, transform: `translateY(${(1 - k) * 18}px)`, filter: k < 1 ? `blur(${(1 - k) * 8}px)` : undefined, textShadow: "0 0 24px rgba(120,200,255,0.55), 0 4px 18px rgba(0,0,0,0.7)", display: "inline-block" }}>{w.w.trim().replace(/^-/, "")}</span>; })}
+    <div style={{ position: "absolute", left: 0, right: 0, top: line2 ? 450 : 820, display: "flex", justifyContent: "center", flexWrap: "wrap", columnGap: line2 ? 28 + out * 60 : 22, rowGap: 10, padding: "0 200px", opacity: 1 - out, filter: out ? `blur(${out * 14}px)` : undefined, transform: line2 ? `scale(${1 + 0.06 * eo(pr(t, 3.2, 7.7))})` : undefined }}>
+      {ws.map((w, i) => { const k = eo(pr(t, w.s - 0.12, w.s + 0.3)); return <span key={i} style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sz, color: "#fff", opacity: k, transform: `translateY(${(1 - k) * 18}px)`, filter: k < 1 ? `blur(${(1 - k) * 8}px)` : undefined,
+        textShadow: line2 ? "0 0 30px rgba(255,255,255,0.35)" : "0 0 24px rgba(120,200,255,0.55), 0 4px 18px rgba(0,0,0,0.7)", display: "inline-block" }}>{w.w.trim().replace(/^-/, "")}</span>; })}
     </div>
   );
 };
 
 export const DsEdit: React.FC = () => {
   const t = useT();
-  const bars = 1 - eio(pr(t, bar(0) - 0.05, bar(0) + 0.2));
+  const impactPulse = IMPACT_T.reduce((a, q) => a + hit(t, q, 0.35), 0);
+  const barH = (t < 7.76 ? 130 : 104) - 40 * Math.min(1, impactPulse); // cinematic 2.2:1 bars, they breathe on the impacts
+  const black = t >= 3.05 && t < 7.76 ? eo(pr(t, 3.05, 3.35)) : 0;    // line 2 on a black screen
+  const lid = eio(pr(t, 7.76, 8.36));                                   // eyelids open into the edit
   const flash = C.reduce((a, c) => a + (c.flash ? hit(t, c.at, 0.1) : 0), 0) * 0.6 + IMPACT_T.reduce((a, q) => a + hit(t, q, 0.3), 0);
   const fadeOut = eo(pr(t, DS_S - 1.8, DS_S));
   return (
@@ -146,11 +154,19 @@ export const DsEdit: React.FC = () => {
       </svg>
       {C.map((c, i) => <Sequence key={i} from={Math.round(c.at * FPS)} durationInFrames={Math.max(1, Math.round((c.end - c.at) * FPS))}><Shot c={c} t={t} /></Sequence>)}
       <AbsoluteFill style={{ background: "#fff", opacity: Math.min(0.85, flash), pointerEvents: "none" }} />
+      {black > 0 && <AbsoluteFill style={{ background: "#000", opacity: black }} />}
+      {t >= 7.76 && lid < 1 && <>
+        <div style={{ position: "absolute", left: -200, right: -200, top: 0, height: 540 * (1 - lid) + 40, background: "#000", borderRadius: "0 0 50% 50% / 0 0 100% 100%", boxShadow: "0 20px 60px 30px #000" }} />
+        <div style={{ position: "absolute", left: -200, right: -200, bottom: 0, height: 540 * (1 - lid) + 40, background: "#000", borderRadius: "50% 50% 0 0 / 100% 100% 0 0", boxShadow: "0 -20px 60px 30px #000" }} />
+      </>}
       <Lyrics t={t} />
-      {bars > 0 && <><div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 130 * bars, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 130 * bars, background: "#000" }} /></>}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: barH, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: barH, background: "#000" }} />
+      <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: 0.16, pointerEvents: "none" }}>
+        <svg width="100%" height="100%"><filter id={`gr${Math.floor(t * 30) % 8}`}><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={Math.floor(t * 30) % 8} /><feColorMatrix type="saturate" values="0" /></filter><rect width="100%" height="100%" filter={`url(#gr${Math.floor(t * 30) % 8})`} /></svg>
+      </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 75% at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none" }} />
       <AbsoluteFill style={{ background: "#000", opacity: fadeOut }} />
-      <div style={{ position: "absolute", left: 40, bottom: 30, fontFamily: SANS, fontSize: 28, fontWeight: 600, color: "rgba(255,255,255,0.5)", textShadow: "0 2px 10px rgba(0,0,0,0.7)", opacity: 1 - fadeOut }}>@visualx.mp4</div>
+      <div style={{ position: "absolute", left: 40, bottom: barH + 16, fontFamily: SANS, fontSize: 28, fontWeight: 600, color: "rgba(255,255,255,0.5)", textShadow: "0 2px 10px rgba(0,0,0,0.7)", opacity: 1 - fadeOut }}>@visualx.mp4</div>
     </AbsoluteFill>
   );
 };
