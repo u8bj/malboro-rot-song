@@ -23,6 +23,7 @@ import { Sadiq, SADIQ_S } from "../sadiq/Sadiq";
 import { Mos, MOS_S } from "../mos/Mos";
 import { Haaland, HAALAND_S } from "../haaland/Haaland";
 import { CapBlog, CAPBLOG_S } from "../capblog/CapBlog";
+import { DsEdit, DS_S } from "../ds/DsEdit";
 import { Batal, BATAL_S } from "../viral/batal/Batal";
 import { BatalEN, BATAL_EN_S } from "../viral/batal_en/BatalEN";
 import { BatalPremium, BATAL_PREMIUM_S } from "../viral/batal2/BatalPremium";
@@ -41,6 +42,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Mos" component={Mos} durationInFrames={Math.ceil(MOS_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Haaland" component={Haaland} durationInFrames={Math.ceil(HAALAND_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="CapBlog" component={CapBlog} durationInFrames={Math.ceil(CAPBLOG_S * 60)} fps={60} width={1080} height={1920} />
+    <Composition id="DsEdit" component={DsEdit} durationInFrames={Math.ceil(DS_S * 60)} fps={60} width={1920} height={1080} />
     <Composition id="Promo" component={Promo} durationInFrames={Math.ceil(PROMO_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Anruf" component={Anruf} durationInFrames={Math.ceil(AN_DURATION_S * 30)} fps={30} width={1080} height={1920} />
     <Still id="AnrufCover" component={AnrufCover} width={1080} height={1920} />
