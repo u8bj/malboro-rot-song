@@ -21,7 +21,7 @@ type Grade = "intro" | "bw" | "fire" | "red" | "dream" | "cold" | "warm" | "stro
 type Src = { v: 1 | 2 | 3; from: number; eye?: [number, number] };
 type Clip = Src & { at: number; end: number; rate?: number; grade: Grade; zoom?: [number, number]; focus?: [number, number]; eyeOut?: boolean;
   flash?: boolean; whipIn?: number; whipOut?: number; rgb?: boolean; shake?: number; impact?: boolean; vel?: boolean; reverse?: boolean; spin?: boolean; blurRamp?: [number, number]; satRamp?: [number, number]; ghost?: boolean };
-const FILES = { 1: "ds/v1.mp4", 2: "ds/v2.mp4", 3: "ds/v3.mp4" } as const;
+const FILES = { 1: "ds/hd/v1.mp4", 2: "ds/hd/v2.mp4", 3: "ds/hd/v3.mp4" } as const; // enhanced: denoise, deband, lanczos to 1080p, CAS sharpening
 
 /* ───── clip pools (the user's three videos, every scene) ───── */
 const ACTION: Src[] = [
