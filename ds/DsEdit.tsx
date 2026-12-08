@@ -3,6 +3,8 @@
 // half-time = slow motion, backspin/reverse = video running backwards, gate chops = black chops, vinyl stop = freeze,
 // filter sweeps = blur/brightness ramps, double-time = half-beat velocity cuts. 1920×1080 @ 60 fps.
 import "@fontsource/instrument-serif/400-italic.css";
+import "@fontsource/unbounded/900.css";
+import "@fontsource/jetbrains-mono/600.css";
 import React from "react";
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, staticFile } from "remotion";
 import wordsJson from "./lyrics/whisper_words.json";
@@ -18,7 +20,7 @@ const hit = (t: number, t0: number, d = 0.3) => (t >= t0 ? Math.exp(-(t - t0) * 
 type Grade = "intro" | "bw" | "fire" | "red" | "dream" | "cold" | "warm" | "strobe" | "impact";
 type Src = { v: 1 | 2 | 3; from: number; eye?: [number, number] };
 type Clip = Src & { at: number; end: number; rate?: number; grade: Grade; zoom?: [number, number]; focus?: [number, number]; eyeOut?: boolean;
-  flash?: boolean; rgb?: boolean; shake?: number; impact?: boolean; vel?: boolean; reverse?: boolean; spin?: boolean; blurRamp?: [number, number]; satRamp?: [number, number]; ghost?: boolean };
+  flash?: boolean; whipIn?: number; whipOut?: number; rgb?: boolean; shake?: number; impact?: boolean; vel?: boolean; reverse?: boolean; spin?: boolean; blurRamp?: [number, number]; satRamp?: [number, number]; ghost?: boolean };
 const FILES = { 1: "ds/v1.mp4", 2: "ds/v2.mp4", 3: "ds/v3.mp4" } as const;
 
 /* ───── clip pools (the user's three videos, every scene) ───── */
@@ -71,6 +73,8 @@ beats(14, 17, 1, nextA, (k) => ({ grade: k % 3 === 2 ? "red" : "fire", vel: k % 
 // last bar: slow, warm, fade
 C.push({ v: 2, from: 25.3, at: bar(17), end: DS_S, rate: 0.5, grade: "warm", zoom: [1.0, 1.15], focus: [0.5, 0.4] });
 
+// whip pans at the section changes (out of the action into the calm parts and back)
+for (const tb of [bar(3), bar(11)]) { const o = C.filter((c) => Math.abs(c.end - tb) < 0.01).pop(); const n = C.find((c) => Math.abs(c.at - tb) < 0.01); if (o) o.whipOut = -1; if (n) n.whipIn = 1; }
 const BASS = Array.from({ length: 18 }, (_, n) => bar(n)); // the kick on every bar downbeat
 const IMPACT_T = [bar(0), bar(8), bar(14)];
 
@@ -104,14 +108,15 @@ const Shot: React.FC<{ c: Clip; t: number }> = ({ c, t }) => {
   const sk = (c.shake ?? 0) * hit(t, c.at, 0.35) + kick * 14; const sx = Math.sin(t * 97) * sk, sy = Math.cos(t * 83) * sk;
   const rgb = c.rgb ? Math.max(hit(t, c.at, 0.35), 0.6 * kick) : 0;
   const imp = c.impact && rel < 0.08; const blur = c.blurRamp ? lerp(c.blurRamp[0], c.blurRamp[1], k) : 0; const sat = c.satRamp ? lerp(c.satRamp[0], c.satRamp[1], k) : 1;
+  const wIn = c.whipIn ? (1 - eo(pr(t, c.at, c.at + 0.14))) * c.whipIn : 0; const wOut = c.whipOut ? eio(pr(t, c.end - 0.12, c.end)) * c.whipOut : 0; const whip = wIn + wOut;
   const spin = c.spin ? -360 * eio(k) : 0; const velBlur = c.spin ? 10 * Math.sin(Math.PI * k) : 0;
   const rate = c.rate ?? 1; let srcT: number;
   if (c.reverse) srcT = c.from + Math.max(0, d - rel) * rate;
   else if (c.vel) { const split = d * 0.4; srcT = rel < split ? c.from + rel * 2.2 : c.from + split * 2.2 + (rel - split) * 0.4; }
   else srcT = c.from + rel * rate;
   return (
-    <AbsoluteFill style={{ overflow: "hidden", filter: `${imp ? gradeCss("impact", t) + " invert(1)" : gradeCss(c.grade, t)} saturate(${sat.toFixed(3)})${blur > 0.2 ? ` blur(${blur.toFixed(2)}px)` : ""}${velBlur > 0.5 ? ` blur(${velBlur.toFixed(2)}px)` : ""}` }}>
-      <AbsoluteFill style={{ transform: `translate(${sx}px,${sy}px) rotate(${spin}deg) scale(${s * pump * (c.spin ? 1.4 : 1)})`, transformOrigin: `${ox}% ${oy}%` }}>
+    <AbsoluteFill style={{ overflow: "hidden", filter: `${imp ? gradeCss("impact", t) + " invert(1)" : gradeCss(c.grade, t)} saturate(${sat.toFixed(3)})${blur > 0.2 ? ` blur(${blur.toFixed(2)}px)` : ""}${velBlur > 0.5 ? ` blur(${velBlur.toFixed(2)}px)` : ""}${Math.abs(whip) > 0.02 ? ` blur(${(Math.abs(whip) * 30).toFixed(1)}px)` : ""}` }}>
+      <AbsoluteFill style={{ transform: `translate(${sx + whip * 900}px,${sy}px) rotate(${spin}deg) scale(${s * pump * (c.spin ? 1.4 : 1)})`, transformOrigin: `${ox}% ${oy}%` }}>
         <Frame v={c.v} sec={srcT} />
         {!imp && LOOK(c.grade, t).bloom > 0 && <AbsoluteFill style={{ mixBlendMode: "screen", opacity: LOOK(c.grade, t).bloom, filter: "blur(26px) brightness(1.15) saturate(1.2)" }}><Frame v={c.v} sec={srcT} /></AbsoluteFill>}
         {c.ghost && [0.12, 0.24, 0.36].map((dl, i) => <AbsoluteFill key={i} style={{ opacity: 0.28 - i * 0.07, transform: `scale(${1 + 0.03 * (i + 1)})`, mixBlendMode: "screen" }}><Frame v={c.v} sec={Math.max(c.from, srcT - dl)} /></AbsoluteFill>)}
@@ -137,6 +142,62 @@ const Lyrics: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
+/* ───── anime speed lines on the impacts ───── */
+const SpeedLines: React.FC<{ t: number; t0: number }> = ({ t, t0 }) => { const k = pr(t, t0, t0 + 0.45); if (k <= 0 || k >= 1) return null;
+  return <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, opacity: (1 - k) * 0.9, mixBlendMode: "screen" }}>{Array.from({ length: 70 }, (_, i) => { const a = (i / 70) * Math.PI * 2 + (i % 3) * 0.02; const r0 = 330 + ((i * 97) % 160) + k * 120; const w = 0.012 + ((i * 31) % 10) / 600;
+    return <path key={i} d={`M${960 + Math.cos(a) * r0} ${540 + Math.sin(a) * r0} L${960 + Math.cos(a - w) * 1500} ${540 + Math.sin(a - w) * 1500} L${960 + Math.cos(a + w) * 1500} ${540 + Math.sin(a + w) * 1500} Z`} fill="#fff" />; })}</svg>; };
+
+/* ───── manga panels: freeze frames from the clips in three diagonal panels, halftone, then they shatter ───── */
+const PANEL_POLY = ["polygon(0 0, 40% 0, 28% 100%, 0 100%)", "polygon(41% 0, 72% 0, 60% 100%, 29% 100%)", "polygon(73% 0, 100% 0, 100% 100%, 61% 100%)"];
+const Panels: React.FC<{ t: number; t0: number; frames: Src[]; grade: Grade }> = ({ t, t0, frames, grade }) => {
+  const end = t0 + 2 * BEAT; if (t < t0 || t >= end + 0.05) return null; const brk = eio(pr(t, end - 0.16, end));
+  return (<AbsoluteFill style={{ background: "#000" }}>
+    {frames.map((f, i) => { const k = eo(pr(t, t0 + i * BEAT / 2, t0 + i * BEAT / 2 + 0.16)); const dir = i % 2 ? -1 : 1;
+      return <AbsoluteFill key={i} style={{ clipPath: PANEL_POLY[i], transform: `translateY(${(1 - k) * 1100 * dir + brk * (i - 1) * 300}px) rotate(${brk * (i - 1) * 6}deg) scale(${1 + brk * 0.2})`, filter: `${LOOK(grade, t).f} contrast(1.15)${brk > 0.05 ? ` blur(${brk * 18}px)` : ""}`, opacity: 1 - brk }}>
+        <AbsoluteFill style={{ transform: `scale(${1.15 + 0.05 * pr(t, t0, end)})` }}><Frame v={f.v} sec={f.from + 0.3} /></AbsoluteFill>
+        <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, rgba(0,0,0,0.38) 1.3px, transparent 1.8px)", backgroundSize: "9px 9px", mixBlendMode: "multiply" }} />
+        {LOOK(grade, t).ov.map(([bg, mode, op], j) => <AbsoluteFill key={j} style={{ background: bg, mixBlendMode: mode as React.CSSProperties["mixBlendMode"], opacity: op }} />)}
+      </AbsoluteFill>; })}
+    <svg width={1920} height={1080} style={{ position: "absolute", inset: 0, opacity: 1 - brk }}><path d="M768 0 L538 1080 M1382 0 L1152 1080" stroke="#fff" strokeWidth={14} /></svg>
+  </AbsoluteFill>);
+};
+
+/* ───── song snippets as kinetic type inside the edit (on the hooks) ───── */
+const UNB = '"Unbounded", sans-serif', MONO = '"JetBrains Mono", monospace';
+const FillWord: React.FC<{ t: number; t0: number; t1: number; out: number; text: string; color: string; x: number; y: number; size: number }> = ({ t, t0, t1, out, text, color, x, y, size }) => {
+  const a = eo(pr(t, t0 - 0.2, t0)); const fill = eio(pr(t, t0, t1)); const o = eio(pr(t, out - 0.2, out)); if (t < t0 - 0.2 || t > out) return null;
+  const st: React.CSSProperties = { position: "absolute", left: x, top: y, fontFamily: UNB, fontWeight: 900, fontSize: size, letterSpacing: "0.02em", whiteSpace: "nowrap", lineHeight: 1 };
+  return (<div style={{ opacity: a * (1 - o), transform: `translateX(${o * -200}px) skewX(${-8 + o * -20}deg)`, filter: o ? `blur(${o * 12}px)` : undefined }}>
+    <div style={{ ...st, color: "transparent", WebkitTextStroke: `3px ${color}` }}>{text}</div>
+    <div style={{ ...st, color, clipPath: `inset(0 ${100 - fill * 100}% 0 0)`, textShadow: `0 0 40px ${color}` }}>{text}</div>
+  </div>);
+};
+const Snippets: React.FC<{ t: number }> = ({ t }) => (<>
+  {/* 1 · first „Lieblingsmensch“ – outline fills with the word */}
+  <FillWord t={t} t0={10.74} t1={11.22} out={11.95} text="LIEBLINGSMENSCH" color="#ffb066" x={230} y={770} size={104} />
+  {/* 2 · „verträumt“ floating soft, „verrückt“ glitching red */}
+  {t > 17.2 && t < 18.67 && <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", opacity: 1 - eio(pr(t, 18.45, 18.67)) }}>
+    <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 150, color: "#ffe6f0", textShadow: "0 0 50px rgba(255,190,230,0.9)", opacity: eo(pr(t, 17.3, 17.7)), transform: `translateY(${Math.sin(t * 2) * 10 + (1 - eo(pr(t, 17.3, 17.7))) * 40}px)`, letterSpacing: `${0.02 + 0.03 * pr(t, 17.4, 19.2)}em` }}>verträumt</div>
+    {t > 18.05 && <div style={{ fontFamily: MONO, fontWeight: 600, fontSize: 70, color: "#ff2d44", letterSpacing: "0.35em", marginTop: 6, transform: `translateX(${hit(t, 18.08, 0.25) * (Math.sin(t * 90) * 40)}px)`, textShadow: `${6 * hit(t, 18.08, 0.3)}px 0 #00e5ff, ${-6 * hit(t, 18.08, 0.3)}px 0 #ff2d44` }}>VERRÜCKT</div>}
+  </div>}
+  {/* 3 · „Lieblingsmensch“ vertical, letters drop in one by one (anime title style) */}
+  {t > 21.5 && t < 23.0 && <div style={{ position: "absolute", right: 110, top: 125, display: "flex", flexDirection: "column", alignItems: "center", opacity: 1 - eio(pr(t, 22.75, 23.0)) }}>
+    {"LIEBLINGSMENSCH".split("").map((ch, i) => { const k = eo(pr(t, 21.64 + i * 0.03, 21.8 + i * 0.03)); return <div key={i} style={{ fontFamily: UNB, fontWeight: 900, fontSize: 56, lineHeight: 1.0, color: i % 5 === 0 ? "#fff" : "#ff3048", opacity: k, transform: `translateY(${(1 - k) * -60}px)`, textShadow: "0 0 20px rgba(255,48,72,0.8)" }}>{ch}</div>; })}
+  </div>}
+  {/* 4 · „RIESENKOMPLIMENT“ – staggered punch, teal stroke */}
+  {t > 26.0 && t < 27.6 && <div style={{ position: "absolute", left: 0, right: 0, top: 820, display: "flex", justifyContent: "center", opacity: 1 - eio(pr(t, 27.3, 27.6)) }}>
+    {"RIESENKOMPLIMENT".split("").map((ch, i) => { const t0 = 26.14 + i * 0.05; const k = cl(pr(t, t0, t0 + 0.12)); return <span key={i} style={{ fontFamily: UNB, fontWeight: 900, fontSize: 92, color: k > 0.5 ? "#e6fbff" : "transparent", WebkitTextStroke: "2px #5fe3ff", opacity: k, transform: `scale(${lerp(2.2, 1, eo(k))})`, display: "inline-block", textShadow: "0 0 30px rgba(95,227,255,0.7)" }}>{ch}</span>; })}
+  </div>}
+  {/* 5 · „bei dir kann ich ich sein“ – cinematic subtitle with a drawing underline */}
+  {t > 29.9 && t < 31.9 && <div style={{ position: "absolute", left: 0, right: 0, top: 780, textAlign: "center", opacity: eo(pr(t, 29.9, 30.2)) * (1 - eio(pr(t, 31.6, 31.9))) }}>
+    <div style={{ display: "inline-block", fontFamily: SERIF, fontStyle: "italic", fontSize: 96, color: "#fff4e6", textShadow: "0 0 30px rgba(0,0,0,0.85), 0 4px 24px rgba(0,0,0,0.8)" }}>bei dir kann ich ich sein
+      <div style={{ height: 3, marginTop: 8, background: "linear-gradient(90deg, transparent, #ffc27a, transparent)", transform: `scaleX(${eio(pr(t, 30.0, 31.4))})` }} /></div>
+  </div>}
+  {/* 6 · final „Lieblingsmensch“ – golden glow */}
+  {t > 36.1 && t < 37.5 && <div style={{ position: "absolute", left: 0, right: 0, top: 420, textAlign: "center", fontFamily: SERIF, fontStyle: "italic", fontSize: 170, color: "#ffe2a8", textShadow: "0 0 60px rgba(255,190,90,0.9), 0 0 120px rgba(255,140,60,0.6)",
+    opacity: eo(pr(t, 36.2, 36.5)) * (1 - eio(pr(t, 37.1, 37.5))), filter: `blur(${(1 - eo(pr(t, 36.2, 36.6))) * 10 + eio(pr(t, 37.1, 37.5)) * 14}px)`, letterSpacing: `${0.01 + 0.04 * pr(t, 36.2, 37.5)}em` }}>Lieblingsmensch</div>}
+</>);
+
 export const DsEdit: React.FC = () => {
   const t = useT();
   const impactPulse = IMPACT_T.reduce((a, q) => a + hit(t, q, 0.35), 0);
@@ -153,6 +214,10 @@ export const DsEdit: React.FC = () => {
         <filter id="onlyCyan"><feColorMatrix type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" /></filter>
       </svg>
       {C.map((c, i) => <Sequence key={i} from={Math.round(c.at * FPS)} durationInFrames={Math.max(1, Math.round((c.end - c.at) * FPS))}><Shot c={c} t={t} /></Sequence>)}
+      <Panels t={t} t0={bar(5)} frames={[{ v: 1, from: 11.0 }, { v: 3, from: 3.5 }, { v: 3, from: 10.35 }]} grade="fire" />
+      <Panels t={t} t0={bar(16)} frames={[{ v: 2, from: 13.3 }, { v: 1, from: 8.65 }, { v: 2, from: 19.2 }]} grade="warm" />
+      {IMPACT_T.map((q, i) => <SpeedLines key={i} t={t} t0={q} />)}
+      <Snippets t={t} />
       <AbsoluteFill style={{ background: "#fff", opacity: Math.min(0.85, flash), pointerEvents: "none" }} />
       {black > 0 && <AbsoluteFill style={{ background: "#000", opacity: black }} />}
       {t >= 7.76 && lid < 1 && <>
@@ -166,7 +231,6 @@ export const DsEdit: React.FC = () => {
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 75% at 50% 50%, transparent 55%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none" }} />
       <AbsoluteFill style={{ background: "#000", opacity: fadeOut }} />
-      <div style={{ position: "absolute", left: 40, bottom: barH + 16, fontFamily: SANS, fontSize: 28, fontWeight: 600, color: "rgba(255,255,255,0.5)", textShadow: "0 2px 10px rgba(0,0,0,0.7)", opacity: 1 - fadeOut }}>@visualx.mp4</div>
     </AbsoluteFill>
   );
 };
