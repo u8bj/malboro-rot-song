@@ -44,9 +44,9 @@ const Clock: React.FC<{ t: number; a: number; b: number }> = ({ t, a, b }) => { 
     <line x1={0} y1={8} x2={0} y2={-52} stroke="#e9e3da" strokeWidth={5} strokeLinecap="round" transform={`rotate(${spin / 12})`} /><line x1={0} y1={12} x2={0} y2={-74} stroke={PINK} strokeWidth={3} strokeLinecap="round" transform={`rotate(${spin})`} /><circle r={5} fill={PINK} /></svg>; };
 const Tally: React.FC<{ t: number; a: number; b: number }> = ({ t, a, b }) => { const k = win(t, a, b, 0.2, 0.3); if (k <= 0) return null; const n = Math.round(lerp(0, 18, eio(pr(t, a, a + 0.9))));
   return (<div style={{ opacity: k }}>
-    <div style={{ position: "absolute", left: 90, top: 150, fontFamily: UNB, fontWeight: 900, fontSize: 520, lineHeight: 0.8, color: "transparent", WebkitTextStroke: `5px ${PINK}`, textShadow: `0 0 60px rgba(255,61,139,0.4)` }}>{n}</div>
-    <div style={{ position: "absolute", left: 110, top: 600, fontFamily: MONO, fontSize: 52, letterSpacing: "0.5em", color: "#e9e3da" }}>MOIS</div>
-    <svg width={900} height={200} style={{ position: "absolute", left: 100, top: 700 }}>{Array.from({ length: 18 }, (_, i) => { const g = Math.floor(i / 5), j = i % 5; const d = pr(t, a + i * 0.05, a + 0.1 + i * 0.05);
+    <div style={{ position: "absolute", left: 90, top: 90, fontFamily: UNB, fontWeight: 900, fontSize: 440, lineHeight: 0.8, color: "transparent", WebkitTextStroke: `5px ${PINK}`, textShadow: `0 0 60px rgba(255,61,139,0.4)` }}>{n}</div>
+    <div style={{ position: "absolute", left: 110, top: 470, fontFamily: MONO, fontSize: 46, letterSpacing: "0.5em", color: "#e9e3da" }}>MOIS</div>
+    <svg width={900} height={200} style={{ position: "absolute", left: 100, top: 545, transform: "scale(0.8)", transformOrigin: "0 0" }}>{Array.from({ length: 18 }, (_, i) => { const g = Math.floor(i / 5), j = i % 5; const d = pr(t, a + i * 0.05, a + 0.1 + i * 0.05);
       return j === 4 ? <line key={i} x1={g * 150 + 0} y1={150} x2={g * 150 + 110} y2={30} stroke="#e9e3da" strokeWidth={6} strokeDasharray={170} strokeDashoffset={170 * (1 - d)} />
         : <line key={i} x1={g * 150 + 10 + j * 24} y1={20} x2={g * 150 + 10 + j * 24} y2={20 + 140 * d} stroke="#e9e3da" strokeWidth={6} strokeLinecap="round" />; })}</svg>
   </div>); };
