@@ -1,0 +1,960 @@
+[
+ {
+  "line": 0,
+  "text": "J'ai connu des galères (hein, hein)",
+  "start": 4.621,
+  "end": 7.407,
+  "words": [
+   {
+    "w": "J'ai",
+    "s": 4.621,
+    "e": 4.66,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "connu",
+    "s": 4.621,
+    "e": 4.98,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "des",
+    "s": 4.98,
+    "e": 5.1,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "galères",
+    "s": 5.132,
+    "e": 5.58,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "(hein,",
+    "s": 5.58,
+    "e": 6.577,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "hein)",
+    "s": 6.577,
+    "e": 7.407,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Enfermé en cellule, j'avais pas tout l'temps l'heure",
+  "start": 7.407,
+  "end": 9.18,
+  "words": [
+   {
+    "w": "Enfermé",
+    "s": 7.407,
+    "e": 7.76,
+    "p": 0.984,
+    "check": false
+   },
+   {
+    "w": "en",
+    "s": 7.76,
+    "e": 7.86,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "cellule,",
+    "s": 7.86,
+    "e": 8.22,
+    "p": 0.863,
+    "check": false
+   },
+   {
+    "w": "j'avais",
+    "s": 8.336,
+    "e": 8.46,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "pas",
+    "s": 8.46,
+    "e": 8.66,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "tout",
+    "s": 8.707,
+    "e": 8.78,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "l'temps",
+    "s": 8.824,
+    "e": 9.02,
+    "p": 0.768,
+    "check": false
+   },
+   {
+    "w": "l'heure",
+    "s": 9.172,
+    "e": 9.18,
+    "p": 0.974,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "18 mois sans visite, j'ai pas vu ma famille",
+  "start": 10.867,
+  "end": 12.8,
+  "words": [
+   {
+    "w": "18",
+    "s": 10.867,
+    "e": 11.22,
+    "p": 0.909,
+    "check": false
+   },
+   {
+    "w": "mois",
+    "s": 11.22,
+    "e": 11.44,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "sans",
+    "s": 11.471,
+    "e": 11.58,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "visite,",
+    "s": 11.633,
+    "e": 11.96,
+    "p": 0.956,
+    "check": false
+   },
+   {
+    "w": "j'ai",
+    "s": 12.028,
+    "e": 12.08,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "pas",
+    "s": 12.028,
+    "e": 12.2,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "vu",
+    "s": 12.214,
+    "e": 12.36,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "ma",
+    "s": 12.36,
+    "e": 12.46,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "famille",
+    "s": 12.469,
+    "e": 12.8,
+    "p": 0.995,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "J'suis parti en prison, j'me suis fermé des portes",
+  "start": 14.327,
+  "end": 16.42,
+  "words": [
+   {
+    "w": "J'suis",
+    "s": 14.327,
+    "e": 14.66,
+    "p": 0.86,
+    "check": false
+   },
+   {
+    "w": "parti",
+    "s": 14.66,
+    "e": 14.82,
+    "p": 0.943,
+    "check": false
+   },
+   {
+    "w": "en",
+    "s": 14.768,
+    "e": 15.04,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "prison,",
+    "s": 15.023,
+    "e": 15.38,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "j'me",
+    "s": 15.488,
+    "e": 15.62,
+    "p": 0.948,
+    "check": false
+   },
+   {
+    "w": "suis",
+    "s": 15.673,
+    "e": 15.68,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "fermé",
+    "s": 15.673,
+    "e": 16.04,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "des",
+    "s": 16.068,
+    "e": 16.16,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "portes",
+    "s": 16.184,
+    "e": 16.42,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Subvenir à mes besoins, j'fais tomber des chahuts",
+  "start": 16.42,
+  "end": 18.28,
+  "words": [
+   {
+    "w": "Subvenir",
+    "s": 16.42,
+    "e": 16.649,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "à",
+    "s": 16.649,
+    "e": 16.92,
+    "p": 0.872,
+    "check": false
+   },
+   {
+    "w": "mes",
+    "s": 16.92,
+    "e": 17.06,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "besoins,",
+    "s": 17.09,
+    "e": 17.4,
+    "p": 0.892,
+    "check": false
+   },
+   {
+    "w": "j'fais",
+    "s": 17.52,
+    "e": 17.58,
+    "p": 0.918,
+    "check": false
+   },
+   {
+    "w": "tomber",
+    "s": 17.624,
+    "e": 17.88,
+    "p": 0.965,
+    "check": false
+   },
+   {
+    "w": "des",
+    "s": 17.903,
+    "e": 18.0,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "chahuts",
+    "s": 18.019,
+    "e": 18.28,
+    "p": 0.912,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Deux ans après, j'vois une baby au parlu (une baby au parlu)",
+  "start": 18.483,
+  "end": 20.26,
+  "words": [
+   {
+    "w": "Deux",
+    "s": 18.483,
+    "e": 18.76,
+    "p": 0.841,
+    "check": false
+   },
+   {
+    "w": "ans",
+    "s": 18.715,
+    "e": 18.84,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "après,",
+    "s": 18.878,
+    "e": 19.08,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "j'vois",
+    "s": 19.22,
+    "e": 19.34,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "une",
+    "s": 19.34,
+    "e": 19.34,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "baby",
+    "s": 19.34,
+    "e": 19.34,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "au",
+    "s": 19.34,
+    "e": 19.34,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "parlu",
+    "s": 19.34,
+    "e": 19.34,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "(une",
+    "s": 19.34,
+    "e": 19.44,
+    "p": 0.923,
+    "check": false
+   },
+   {
+    "w": "baby",
+    "s": 19.44,
+    "e": 19.7,
+    "p": 0.956,
+    "check": false
+   },
+   {
+    "w": "au",
+    "s": 19.7,
+    "e": 19.88,
+    "p": 0.958,
+    "check": false
+   },
+   {
+    "w": "parlu)",
+    "s": 19.9,
+    "e": 20.26,
+    "p": 0.619,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Ils m'ont ramené un co', j'lui fais bloquer la porte (j'lui fais bloquer la porte, bloquer la porte)",
+  "start": 21.82,
+  "end": 23.78,
+  "words": [
+   {
+    "w": "Ils",
+    "s": 21.82,
+    "e": 22.1,
+    "p": 0.879,
+    "check": false
+   },
+   {
+    "w": "m'ont",
+    "s": 22.105,
+    "e": 22.24,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "ramené",
+    "s": 22.24,
+    "e": 22.56,
+    "p": 0.969,
+    "check": false
+   },
+   {
+    "w": "un",
+    "s": 22.56,
+    "e": 22.583,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "co',",
+    "s": 22.583,
+    "e": 22.629,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "j'lui",
+    "s": 22.629,
+    "e": 22.686,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "fais",
+    "s": 22.686,
+    "e": 22.731,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "bloquer",
+    "s": 22.731,
+    "e": 22.811,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "la",
+    "s": 22.811,
+    "e": 22.834,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "porte",
+    "s": 22.834,
+    "e": 22.891,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "(j'lui",
+    "s": 22.891,
+    "e": 22.96,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "fais",
+    "s": 22.96,
+    "e": 23.06,
+    "p": 0.724,
+    "check": false
+   },
+   {
+    "w": "bloquer",
+    "s": 23.06,
+    "e": 23.081,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "la",
+    "s": 23.081,
+    "e": 23.086,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "porte,",
+    "s": 23.086,
+    "e": 23.104,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "bloquer",
+    "s": 23.104,
+    "e": 23.42,
+    "p": 0.968,
+    "check": false
+   },
+   {
+    "w": "la",
+    "s": 23.452,
+    "e": 23.52,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "porte)",
+    "s": 23.568,
+    "e": 23.78,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Les ELAC qui menottent, ils m'ont mis au château",
+  "start": 25.44,
+  "end": 27.44,
+  "words": [
+   {
+    "w": "Les",
+    "s": 25.44,
+    "e": 25.72,
+    "p": 0.644,
+    "check": false
+   },
+   {
+    "w": "ELAC",
+    "s": 25.774,
+    "e": 26.06,
+    "p": 0.056,
+    "check": true
+   },
+   {
+    "w": "qui",
+    "s": 26.053,
+    "e": 26.16,
+    "p": 0.03,
+    "check": true
+   },
+   {
+    "w": "menottent,",
+    "s": 26.192,
+    "e": 26.58,
+    "p": 0.585,
+    "check": false
+   },
+   {
+    "w": "ils",
+    "s": 26.564,
+    "e": 26.68,
+    "p": 0.911,
+    "check": false
+   },
+   {
+    "w": "m'ont",
+    "s": 26.796,
+    "e": 26.82,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "mis",
+    "s": 26.796,
+    "e": 26.92,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "au",
+    "s": 26.958,
+    "e": 27.04,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "château",
+    "s": 27.028,
+    "e": 27.44,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Pas d'pénave, pas d'télo', j'écris sur une feuille",
+  "start": 27.423,
+  "end": 29.4,
+  "words": [
+   {
+    "w": "Pas",
+    "s": 27.423,
+    "e": 27.58,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "d'pénave,",
+    "s": 27.725,
+    "e": 27.9,
+    "p": 0.597,
+    "check": false
+   },
+   {
+    "w": "pas",
+    "s": 27.91,
+    "e": 28.06,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "d'télo',",
+    "s": 28.073,
+    "e": 28.44,
+    "p": 0.251,
+    "check": true
+   },
+   {
+    "w": "j'écris",
+    "s": 28.561,
+    "e": 28.82,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "sur",
+    "s": 28.839,
+    "e": 28.98,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "une",
+    "s": 29.025,
+    "e": 29.12,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "feuille",
+    "s": 29.12,
+    "e": 29.4,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "Corner, ils m'contrôlent, mais j'avais une fiche",
+  "start": 29.4,
+  "end": 31.24,
+  "words": [
+   {
+    "w": "Corner,",
+    "s": 29.4,
+    "e": 29.954,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "ils",
+    "s": 29.954,
+    "e": 30.12,
+    "p": 0.112,
+    "check": true
+   },
+   {
+    "w": "m'contrôlent,",
+    "s": 30.12,
+    "e": 30.44,
+    "p": 0.974,
+    "check": false
+   },
+   {
+    "w": "mais",
+    "s": 30.488,
+    "e": 30.52,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "j'avais",
+    "s": 30.72,
+    "e": 30.76,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "une",
+    "s": 30.72,
+    "e": 30.94,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "fiche",
+    "s": 30.883,
+    "e": 31.24,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "text": "Un jour au réveil, j'suis monté sur un plan",
+  "start": 31.26,
+  "end": 32.98,
+  "words": [
+   {
+    "w": "Un",
+    "s": 31.26,
+    "e": 31.44,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "jour",
+    "s": 31.44,
+    "e": 31.6,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "au",
+    "s": 31.6,
+    "e": 31.76,
+    "p": 0.7,
+    "check": false
+   },
+   {
+    "w": "réveil,",
+    "s": 31.76,
+    "e": 32.1,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "j'suis",
+    "s": 32.067,
+    "e": 32.24,
+    "p": 0.681,
+    "check": false
+   },
+   {
+    "w": "monté",
+    "s": 32.24,
+    "e": 32.52,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "sur",
+    "s": 32.508,
+    "e": 32.66,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "un",
+    "s": 32.694,
+    "e": 32.78,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "plan",
+    "s": 32.787,
+    "e": 32.98,
+    "p": 0.978,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "text": "J'avais qu'un bleu, j'ai acheté des outils (roh, roh)",
+  "start": 33.437,
+  "end": 35.88,
+  "words": [
+   {
+    "w": "J'avais",
+    "s": 33.437,
+    "e": 33.5,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "qu'un",
+    "s": 33.599,
+    "e": 33.74,
+    "p": 0.997,
+    "check": true
+   },
+   {
+    "w": "bleu,",
+    "s": 33.715,
+    "e": 33.98,
+    "p": 0.73,
+    "check": false
+   },
+   {
+    "w": "j'ai",
+    "s": 34.06,
+    "e": 34.08,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "acheté",
+    "s": 34.08,
+    "e": 34.38,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "des",
+    "s": 34.389,
+    "e": 34.48,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "outils",
+    "s": 34.528,
+    "e": 34.88,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "(roh,",
+    "s": 34.88,
+    "e": 35.436,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "roh)",
+    "s": 35.436,
+    "e": 35.88,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "text": "J'ai acheté des outils, j'me suis demandé si c'était utile",
+  "start": 35.88,
+  "end": 38.58,
+  "words": [
+   {
+    "w": "J'ai",
+    "s": 35.88,
+    "e": 35.96,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "acheté",
+    "s": 35.968,
+    "e": 36.24,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "des",
+    "s": 36.246,
+    "e": 36.34,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "outils,",
+    "s": 36.362,
+    "e": 36.74,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "j'me",
+    "s": 36.84,
+    "e": 37.12,
+    "p": 0.958,
+    "check": false
+   },
+   {
+    "w": "suis",
+    "s": 37.082,
+    "e": 37.26,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "demandé",
+    "s": 37.26,
+    "e": 37.58,
+    "p": 0.892,
+    "check": false
+   },
+   {
+    "w": "si",
+    "s": 37.593,
+    "e": 37.9,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "c'était",
+    "s": 37.98,
+    "e": 38.14,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "utile",
+    "s": 38.081,
+    "e": 38.58,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ }
+]

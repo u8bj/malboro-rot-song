@@ -1,0 +1,13 @@
+ 0   4.62-  7.41  CHECK: ['(hein,', 'hein)']
+ 1   7.41-  9.18  ok
+ 2  10.87- 12.80  ok
+ 3  14.33- 16.42  ok
+ 4  16.42- 18.28  CHECK: ['Subvenir']
+ 5  18.48- 20.26  CHECK: ['une', 'baby', 'au', 'parlu']
+ 6  21.82- 23.78  CHECK: ['un', "co',", "j'lui", 'fais', 'bloquer', 'la', 'porte', "(j'lui", 'bloquer', 'la', 'porte,']
+ 7  25.44- 27.44  CHECK: ['ELAC', 'qui']
+ 8  27.42- 29.40  CHECK: ["d'télo',"]
+ 9  29.40- 31.24  CHECK: ['Corner,', 'ils']
+10  31.26- 32.98  ok
+11  33.44- 35.88  CHECK: ["qu'un", '(roh,', 'roh)']
+12  35.88- 38.58  ok

@@ -10,3 +10,7 @@ previews/*.png
 deliverables/
 viral/ref/
 audio/ds/hd/
+audio/mv/src.mp4
+audio/mv/base.mp4
+audio/mv/mask.mp4
+audio/mv/fg.webm
