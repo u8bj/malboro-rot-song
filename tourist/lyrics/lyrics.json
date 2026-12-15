@@ -1,0 +1,1040 @@
+[
+ {
+  "line": 0,
+  "text": "Bin derselbe Junge, bring' dieselben Flows",
+  "start": 0.94,
+  "end": 2.76,
+  "words": [
+   {
+    "w": "Bin",
+    "s": 0.94,
+    "e": 1.04,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "derselbe",
+    "s": 1.115,
+    "e": 1.5,
+    "p": 0.974,
+    "check": false
+   },
+   {
+    "w": "Junge,",
+    "s": 1.44,
+    "e": 1.8,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "bring'",
+    "s": 1.834,
+    "e": 1.98,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "dieselben",
+    "s": 1.974,
+    "e": 2.4,
+    "p": 0.979,
+    "check": false
+   },
+   {
+    "w": "Flows",
+    "s": 2.461,
+    "e": 2.76,
+    "p": 0.982,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Doch der Unterschied ist, heute mach' ich Geld daraus",
+  "start": 2.833,
+  "end": 4.92,
+  "words": [
+   {
+    "w": "Doch",
+    "s": 2.833,
+    "e": 3.12,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 3.135,
+    "e": 3.26,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "Unterschied",
+    "s": 3.297,
+    "e": 3.64,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "ist,",
+    "s": 3.576,
+    "e": 3.92,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "heute",
+    "s": 3.878,
+    "e": 4.1,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "mach'",
+    "s": 4.1,
+    "e": 4.32,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 4.4,
+    "e": 4.48,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "Geld",
+    "s": 4.48,
+    "e": 4.64,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "daraus",
+    "s": 4.574,
+    "e": 4.92,
+    "p": 0.997,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Fragen, wie ist es, kein'n Wecker zu stell'n",
+  "start": 5.24,
+  "end": 6.96,
+  "words": [
+   {
+    "w": "Fragen,",
+    "s": 5.24,
+    "e": 5.58,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "wie",
+    "s": 5.62,
+    "e": 5.76,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "ist",
+    "s": 5.712,
+    "e": 5.92,
+    "p": 0.947,
+    "check": false
+   },
+   {
+    "w": "es,",
+    "s": 5.92,
+    "e": 6.06,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "kein'n",
+    "s": 6.084,
+    "e": 6.24,
+    "p": 0.326,
+    "check": true
+   },
+   {
+    "w": "Wecker",
+    "s": 6.34,
+    "e": 6.58,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 6.594,
+    "e": 6.72,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "stell'n",
+    "s": 6.757,
+    "e": 6.96,
+    "p": 0.0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Doch dafür hab' ich bewusst meine Kindheit verpennt",
+  "start": 7.08,
+  "end": 9.38,
+  "words": [
+   {
+    "w": "Doch",
+    "s": 7.08,
+    "e": 7.2,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "dafür",
+    "s": 7.221,
+    "e": 7.44,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "hab'",
+    "s": 7.477,
+    "e": 7.62,
+    "p": 0.974,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 7.64,
+    "e": 7.8,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "bewusst",
+    "s": 7.779,
+    "e": 8.1,
+    "p": 0.963,
+    "check": false
+   },
+   {
+    "w": "meine",
+    "s": 8.15,
+    "e": 8.4,
+    "p": 0.975,
+    "check": false
+   },
+   {
+    "w": "Kindheit",
+    "s": 8.359,
+    "e": 8.92,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "verpennt",
+    "s": 8.87,
+    "e": 9.38,
+    "p": 0.953,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Geh'n wir zurück 2013, wieder schlaf' ich nicht",
+  "start": 9.62,
+  "end": 11.88,
+  "words": [
+   {
+    "w": "Geh'n",
+    "s": 9.62,
+    "e": 9.96,
+    "p": 0.73,
+    "check": false
+   },
+   {
+    "w": "wir",
+    "s": 10.02,
+    "e": 10.06,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "zurück",
+    "s": 10.101,
+    "e": 10.28,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "2013,",
+    "s": 10.333,
+    "e": 10.76,
+    "p": 0.673,
+    "check": false
+   },
+   {
+    "w": "wieder",
+    "s": 11.06,
+    "e": 11.32,
+    "p": 0.952,
+    "check": false
+   },
+   {
+    "w": "schlaf'",
+    "s": 11.378,
+    "e": 11.58,
+    "p": 0.953,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 11.6,
+    "e": 11.72,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 11.726,
+    "e": 11.88,
+    "p": 0.982,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Muss Texte schreiben, zu der ersten Stunde schaff' ich nicht",
+  "start": 12.051,
+  "end": 14.18,
+  "words": [
+   {
+    "w": "Muss",
+    "s": 12.051,
+    "e": 12.24,
+    "p": 0.77,
+    "check": false
+   },
+   {
+    "w": "Texte",
+    "s": 12.26,
+    "e": 12.56,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "schreiben,",
+    "s": 12.56,
+    "e": 12.72,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 12.86,
+    "e": 12.92,
+    "p": 0.91,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 12.92,
+    "e": 13.1,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "ersten",
+    "s": 13.119,
+    "e": 13.32,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "Stunde",
+    "s": 13.259,
+    "e": 13.56,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "schaff'",
+    "s": 13.514,
+    "e": 13.86,
+    "p": 0.974,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 13.816,
+    "e": 14.0,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 14.002,
+    "e": 14.18,
+    "p": 0.918,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Hat sich gelohnt, denn heute schreibt mein kleiner Junge",
+  "start": 14.373,
+  "end": 16.28,
+  "words": [
+   {
+    "w": "Hat",
+    "s": 14.373,
+    "e": 14.52,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "sich",
+    "s": 14.536,
+    "e": 14.68,
+    "p": 0.955,
+    "check": false
+   },
+   {
+    "w": "gelohnt,",
+    "s": 14.68,
+    "e": 15.04,
+    "p": 0.98,
+    "check": false
+   },
+   {
+    "w": "denn",
+    "s": 15.06,
+    "e": 15.18,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "heute",
+    "s": 15.163,
+    "e": 15.34,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "schreibt",
+    "s": 15.34,
+    "e": 15.6,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 15.557,
+    "e": 15.72,
+    "p": 0.673,
+    "check": false
+   },
+   {
+    "w": "kleiner",
+    "s": 15.743,
+    "e": 15.9,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "Junge",
+    "s": 15.836,
+    "e": 16.28,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Dass er nach meinem Großvideo der Coolste aus der Klasse ist",
+  "start": 16.3,
+  "end": 18.9,
+  "words": [
+   {
+    "w": "Dass",
+    "s": 16.3,
+    "e": 16.46,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "er",
+    "s": 16.417,
+    "e": 16.54,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "nach",
+    "s": 16.579,
+    "e": 16.68,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "meinem",
+    "s": 16.695,
+    "e": 16.92,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "Großvideo",
+    "s": 16.881,
+    "e": 17.48,
+    "p": 0.772,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 17.485,
+    "e": 17.74,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "Coolste",
+    "s": 17.763,
+    "e": 18.08,
+    "p": 0.88,
+    "check": false
+   },
+   {
+    "w": "aus",
+    "s": 18.158,
+    "e": 18.22,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 18.274,
+    "e": 18.34,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "Klasse",
+    "s": 18.367,
+    "e": 18.64,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "ist",
+    "s": 18.64,
+    "e": 18.9,
+    "p": 0.976,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Denk' gern zurück an das, was früher war",
+  "start": 19.48,
+  "end": 21.06,
+  "words": [
+   {
+    "w": "Denk'",
+    "s": 19.48,
+    "e": 19.82,
+    "p": 0.986,
+    "check": false
+   },
+   {
+    "w": "gern",
+    "s": 19.82,
+    "e": 19.876,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "zurück",
+    "s": 19.876,
+    "e": 20.12,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "an",
+    "s": 20.062,
+    "e": 20.34,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "das,",
+    "s": 20.317,
+    "e": 20.48,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "was",
+    "s": 20.5,
+    "e": 20.62,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "früher",
+    "s": 20.619,
+    "e": 20.82,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "war",
+    "s": 20.82,
+    "e": 21.06,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "Doch heute leb' ich das, was ich mir wünschte noch als Kind",
+  "start": 21.16,
+  "end": 23.42,
+  "words": [
+   {
+    "w": "Doch",
+    "s": 21.16,
+    "e": 21.48,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "heute",
+    "s": 21.502,
+    "e": 21.68,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "leb'",
+    "s": 21.68,
+    "e": 21.92,
+    "p": 0.822,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 21.96,
+    "e": 22.06,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "das,",
+    "s": 22.059,
+    "e": 22.2,
+    "p": 0.975,
+    "check": false
+   },
+   {
+    "w": "was",
+    "s": 22.198,
+    "e": 22.4,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 22.384,
+    "e": 22.5,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 22.523,
+    "e": 22.62,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "wünschte",
+    "s": 22.62,
+    "e": 22.88,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "noch",
+    "s": 22.88,
+    "e": 23.04,
+    "p": 0.505,
+    "check": false
+   },
+   {
+    "w": "als",
+    "s": 23.034,
+    "e": 23.22,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "Kind",
+    "s": 23.22,
+    "e": 23.42,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "text": "Sie sagen, ich hätte mich verändert",
+  "start": 23.96,
+  "end": 25.42,
+  "words": [
+   {
+    "w": "Sie",
+    "s": 23.96,
+    "e": 24.3,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "sagen,",
+    "s": 24.311,
+    "e": 24.54,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 24.62,
+    "e": 24.7,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "hätte",
+    "s": 24.706,
+    "e": 24.86,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 24.86,
+    "e": 25.08,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "verändert",
+    "s": 25.147,
+    "e": 25.42,
+    "p": 0.956,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "text": "Doch das Einzige, was anders ist, dass sie zu mir anders sind",
+  "start": 25.519,
+  "end": 28.02,
+  "words": [
+   {
+    "w": "Doch",
+    "s": 25.519,
+    "e": 25.68,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "das",
+    "s": 25.658,
+    "e": 25.82,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "Einzige,",
+    "s": 25.797,
+    "e": 26.22,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "was",
+    "s": 26.169,
+    "e": 26.4,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "anders",
+    "s": 26.424,
+    "e": 26.64,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "ist,",
+    "s": 26.68,
+    "e": 26.88,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "dass",
+    "s": 26.865,
+    "e": 27.08,
+    "p": 0.926,
+    "check": false
+   },
+   {
+    "w": "sie",
+    "s": 27.028,
+    "e": 27.2,
+    "p": 0.737,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 27.237,
+    "e": 27.42,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 27.34,
+    "e": 27.54,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "anders",
+    "s": 27.469,
+    "e": 27.78,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "sind",
+    "s": 27.794,
+    "e": 28.02,
+    "p": 1.0,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "text": "Zeit ist vergangen, doch kann nicht vergessen",
+  "start": 28.02,
+  "end": 30.36,
+  "words": [
+   {
+    "w": "Zeit",
+    "s": 28.02,
+    "e": 29.0,
+    "p": 0.891,
+    "check": false
+   },
+   {
+    "w": "ist",
+    "s": 29.025,
+    "e": 29.16,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "vergangen,",
+    "s": 29.164,
+    "e": 29.54,
+    "p": 0.935,
+    "check": false
+   },
+   {
+    "w": "doch",
+    "s": 29.54,
+    "e": 29.7,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "kann",
+    "s": 29.675,
+    "e": 29.84,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 29.861,
+    "e": 29.96,
+    "p": 0.789,
+    "check": false
+   },
+   {
+    "w": "vergessen",
+    "s": 29.954,
+    "e": 30.36,
+    "p": 0.996,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 13,
+  "text": "Leicht gefangen, aber schwere Ketten",
+  "start": 30.96,
+  "end": 32.74,
+  "words": [
+   {
+    "w": "Leicht",
+    "s": 30.96,
+    "e": 31.48,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "gefangen,",
+    "s": 31.48,
+    "e": 31.82,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "aber",
+    "s": 31.86,
+    "e": 32.08,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "schwere",
+    "s": 32.136,
+    "e": 32.42,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Ketten",
+    "s": 32.42,
+    "e": 32.74,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 14,
+  "text": "Kann mir alles klären, überall Connection",
+  "start": 32.833,
+  "end": 35.06,
+  "words": [
+   {
+    "w": "Kann",
+    "s": 32.833,
+    "e": 33.38,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 33.39,
+    "e": 33.58,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "alles",
+    "s": 33.58,
+    "e": 33.82,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "klären,",
+    "s": 33.878,
+    "e": 34.2,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "überall",
+    "s": 34.2,
+    "e": 34.44,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "Connection",
+    "s": 34.458,
+    "e": 35.06,
+    "p": 0.966,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 15,
+  "text": "Doch alte Liebe rostet währenddessen",
+  "start": 35.34,
+  "end": 37.34,
+  "words": [
+   {
+    "w": "Doch",
+    "s": 35.34,
+    "e": 35.86,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "alte",
+    "s": 35.875,
+    "e": 36.04,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "Liebe",
+    "s": 36.04,
+    "e": 36.32,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "rostet",
+    "s": 36.32,
+    "e": 36.74,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "währenddessen",
+    "s": 36.734,
+    "e": 37.34,
+    "p": 0.995,
+    "check": false
+   }
+  ]
+ }
+]
