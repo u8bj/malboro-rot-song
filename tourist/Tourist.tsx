@@ -8,6 +8,9 @@ import React from "react";
 import { AbsoluteFill, Audio, random, staticFile } from "remotion";
 import lyricsJson from "./lyrics/lyrics.json";
 import analysis from "./lyrics/analysis.json";
+import { geoMercator, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import c50 from "world-atlas/countries-50m.json";
 import { SANS, cl, pr, eo, lerp, spring, useT } from "../viral/shared/StoryKit";
 
 type Wd = { w: string; s: number; e: number };
@@ -199,17 +202,76 @@ const S13: React.FC<{ t: number }> = ({ t }) => { const drop = WS(13, 3); const 
     </div>
     <Say t={t} i={13} y={330} acc={{ leicht: "#bfe8ff", schwere: GOLD, ketten: GOLD2 }} />
   </>); };
-// 14 · „überall Connection“: a dotted globe with arcs connecting everywhere
-const S14: React.FC<{ t: number }> = ({ t }) => { const rot = (t - LS(14)) * 40; const R = 380; const pts = Array.from({ length: 360 }, (_, i) => { const la = Math.acos(1 - 2 * (i + 0.5) / 360), lo = i * 2.39996; return [la, lo]; });
-  const proj = (la: number, lo: number) => { const l = lo + rot * Math.PI / 180; const x = Math.sin(la) * Math.cos(l), z = Math.sin(la) * Math.sin(l), y = Math.cos(la); return [CX + x * R, 1180 + y * R, z]; };
-  const links = Array.from({ length: 14 }, (_, i) => [Math.floor(random(`la${i}`) * 360), Math.floor(random(`lb${i}`) * 360)]); const k = eo(pr(t, WS(14, 4) - 0.1, WS(14, 5) + 0.5));
-  return (<><Now t={t} tint="120,180,255" />
-    <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
-      {pts.map(([la, lo], i) => { const [x, y, z] = proj(la, lo); return <circle key={i} cx={x} cy={y} r={z > 0 ? 3.4 : 2} fill={z > 0 ? "#9fd0ff" : "#3a5a80"} />; })}
-      {links.map(([a, b], i) => { const [x1, y1, z1] = proj(pts[a][0], pts[a][1]); const [x2, y2, z2] = proj(pts[b][0], pts[b][1]); if (z1 < 0 || z2 < 0) return null; const mx = (x1 + x2) / 2 + (CX - (x1 + x2) / 2) * -0.3, my = (y1 + y2) / 2 - 160;
-        return <path key={i} d={`M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}`} fill="none" stroke={GOLD} strokeWidth={3} strokeDasharray={900} strokeDashoffset={900 * (1 - cl(k * 1.4 - i * 0.04))} opacity={0.9} />; })}
-    </svg>
-    <Say t={t} i={14} y={330} acc={{ connection: "#9fd0ff", überall: GOLD }} />
+// 14 · „Kann mir alles klären, überall Connection“ (klären = besorgen/regeln): world map with borders, a network from the
+// home base to contacts all over the world – every contact has a typical first name of their country + dialling code.
+const COUNTRIES = feature(c50 as never, (c50 as unknown as { objects: { countries: never } }).objects.countries) as unknown as { features: { properties: { name: string } }[] };
+type Ct = { c: string; de: string; n: string; tel: string; ll: [number, number]; d: [number, number]; ph: 0 | 1 };
+const NET: Ct[] = [
+  { c: "Netherlands", de: "NIEDERLANDE", n: "DAAN", tel: "+31", ll: [5.3, 52.2], d: [-230, -120], ph: 0 },
+  { c: "Spain", de: "SPANIEN", n: "JAVI", tel: "+34", ll: [-3.7, 40.4], d: [-140, -110], ph: 0 },
+  { c: "Albania", de: "ALBANIEN", n: "ARBEN", tel: "+355", ll: [20.0, 41.1], d: [-70, 40], ph: 0 },
+  { c: "Morocco", de: "MAROKKO", n: "YOUSSEF", tel: "+212", ll: [-6.5, 32.0], d: [-70, 30], ph: 0 },
+  { c: "Turkey", de: "TÜRKEI", n: "EMRE", tel: "+90", ll: [34.5, 39.2], d: [-70, -130], ph: 0 },
+  { c: "Lebanon", de: "LIBANON", n: "KHALIL", tel: "+961", ll: [35.8, 33.9], d: [-290, 40], ph: 0 },
+  { c: "Iraq", de: "IRAK", n: "HAIDER", tel: "+964", ll: [43.7, 33.2], d: [-190, 80], ph: 0 },
+  { c: "Mexico", de: "MEXIKO", n: "ALEJANDRO", tel: "+52", ll: [-102, 23.6], d: [-40, -140], ph: 1 },
+  { c: "Colombia", de: "KOLUMBIEN", n: "MATEO", tel: "+57", ll: [-74, 4.6], d: [30, 10], ph: 1 },
+  { c: "Brazil", de: "BRASILIEN", n: "THIAGO", tel: "+55", ll: [-51, -10], d: [40, 40], ph: 1 },
+  { c: "United Arab Emirates", de: "DUBAI · VAE", n: "RASHID", tel: "+971", ll: [54.4, 24.4], d: [-250, 40], ph: 1 },
+];
+const HQ: [number, number] = [10.4, 51.2];
+const S14: React.FC<{ t: number }> = ({ t }) => {
+  const t0 = LS(14), zo = WS(14, 4);
+  const z0 = eio(pr(t, t0 - 0.2, t0 + 0.45)), z1 = eio(pr(t, zo - 0.2, zo + 0.35));
+  const s = 4200 * Math.pow(1030 / 4200, z0) * Math.pow(355 / 1030, z1);
+  const cen: [number, number] = [lerp(lerp(10.4, 19, z0), -25, z1), lerp(lerp(51.2, 40, z0), 20, z1)];
+  const proj = geoMercator().center(cen).scale(s).translate([CX, 1180]); const gp = geoPath(proj);
+  const times = NET.map((q, i) => (q.ph === 0 ? t0 + 0.2 + i * 0.17 : zo + 0.15 + (i - 7) * 0.2));
+  const arrive = (i: number) => times[i] + 0.28;
+  const hq = proj(HQ) as [number, number];
+  const on = NET.filter((_, i) => t >= arrive(i)).length;
+  const glitch = Math.max(0, ...NET.map((_, i) => hit(t, arrive(i), 0.12)));
+  const grat: string[] = []; for (let lo = -180; lo <= 180; lo += 10) grat.push(gp({ type: "LineString", coordinates: Array.from({ length: 33 }, (_, k) => [lo, -80 + k * 5]) } as never) ?? "");
+  for (let la = -80; la <= 80; la += 10) grat.push(gp({ type: "LineString", coordinates: Array.from({ length: 73 }, (_, k) => [-180 + k * 5, la]) } as never) ?? "");
+  return (<><AbsoluteFill style={{ background: "radial-gradient(90% 60% at 50% 60%, #0b1420, #020306)" }} />
+    <AbsoluteFill style={{ transform: `translateX(${glitch * (random(`g${Math.floor(t * 60)}`) - 0.5) * 24}px)` }}>
+      <svg width={W} height={H} style={{ position: "absolute", inset: 0 }}>
+        <defs><filter id="glow"><feGaussianBlur stdDeviation="6" /></filter></defs>
+        {grat.map((d, i) => <path key={i} d={d} fill="none" stroke="rgba(120,170,255,0.07)" strokeWidth={1} />)}
+        {COUNTRIES.features.map((f, i) => { const k = NET.findIndex((q) => q.c === f.properties.name); const lit = k >= 0 ? eo(pr(t, arrive(k), arrive(k) + 0.25)) : 0; const home = f.properties.name === "Germany";
+          return <path key={i} d={gp(f as never) ?? ""} fill={home ? "rgba(255,255,255,0.22)" : lit > 0 ? `rgba(242,193,78,${0.12 + 0.45 * lit})` : "rgba(255,255,255,0.045)"} stroke={home ? "#fff" : lit > 0 ? GOLD2 : "rgba(160,190,230,0.35)"} strokeWidth={home || lit > 0 ? 1.8 : 0.8} />; })}
+        {NET.map((q, i) => { if (t < times[i]) return null; const [x, y] = proj(q.ll) as [number, number]; const dx = x - hq[0], dy = y - hq[1]; const len = Math.hypot(dx, dy);
+          const mx = (hq[0] + x) / 2 + (dy / (len || 1)) * len * 0.25 * (dx < 0 ? -1 : 1), my = (hq[1] + y) / 2 - len * 0.32; const d = `M${hq[0]} ${hq[1]} Q${mx} ${my} ${x} ${y}`; const k = eio(pr(t, times[i], arrive(i)));
+          const u = ((t - times[i]) * 0.9 + i * 0.17) % 1; const qp = (v: number) => [(1 - v) * (1 - v) * hq[0] + 2 * (1 - v) * v * mx + v * v * x, (1 - v) * (1 - v) * hq[1] + 2 * (1 - v) * v * my + v * v * y];
+          const [px, py] = qp(t < arrive(i) ? k : u); const ping = pr(t, arrive(i), arrive(i) + 0.6);
+          return <g key={i}>
+            <path d={d} fill="none" stroke={GOLD} strokeWidth={6} opacity={0.35} filter="url(#glow)" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - k} />
+            <path d={d} fill="none" stroke={GOLD2} strokeWidth={2.4} pathLength={1} strokeDasharray="1" strokeDashoffset={1 - k} />
+            <circle cx={px} cy={py} r={7} fill="#fff" filter="url(#glow)" /><circle cx={px} cy={py} r={4} fill="#fff" />
+            {ping > 0 && ping < 1 && <circle cx={x} cy={y} r={10 + ping * 70} fill="none" stroke={GOLD2} strokeWidth={3} opacity={1 - ping} />}
+            {t >= arrive(i) && <circle cx={x} cy={y} r={6} fill={GOLD2} />}
+          </g>; })}
+        <circle cx={hq[0]} cy={hq[1]} r={10 + Math.sin(t * 10) * 2} fill="#fff" /><circle cx={hq[0]} cy={hq[1]} r={22 + ((t * 60) % 40)} fill="none" stroke="#fff" strokeWidth={2} opacity={1 - ((t * 60) % 40) / 40} />
+      </svg>
+      {/* radar sweep around the home base */}
+      <div style={{ position: "absolute", left: hq[0] - 500, top: hq[1] - 500, width: 1000, height: 1000, borderRadius: "50%", background: `conic-gradient(from ${t * 260}deg, rgba(242,193,78,0.16), transparent 18%)`, mixBlendMode: "screen" }} />
+      <div style={{ position: "absolute", left: hq[0] + 14, top: hq[1] - 34, fontFamily: MONO, fontSize: 22, color: "#fff", letterSpacing: "0.1em" }}>HQ · DE</div>
+      {NET.map((q, i) => { const a = arrive(i); if (t < a) return null; const [x, y] = proj(q.ll) as [number, number]; const k = spring(t, a, 0.4);
+        const small = q.ph === 0 ? z1 : 0; const sc = lerp(1, 0.5, small); const typed = q.n.slice(0, Math.ceil(q.n.length * cl((t - a) / 0.25)));
+        return <div key={i} style={{ position: "absolute", left: x + q.d[0] * sc, top: y + q.d[1] * sc, transformOrigin: "0 0", transform: `scale(${sc * cl(k)})`, opacity: cl(k * 2),
+          padding: "10px 16px 12px", borderRadius: 16, background: "rgba(10,12,16,0.82)", border: `1.5px solid ${GOLD}aa`, boxShadow: `0 0 24px ${GOLD}33`, whiteSpace: "nowrap" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 10, fontFamily: MONO, fontSize: 17, color: "rgba(255,255,255,0.6)", letterSpacing: "0.12em" }}><span style={{ width: 10, height: 10, borderRadius: 5, background: "#34c759", boxShadow: "0 0 8px #34c759" }} />{q.de} · {q.tel}</div>
+          <div style={{ fontFamily: UNB, fontWeight: 900, fontSize: 32, color: "#fff", marginTop: 4, letterSpacing: "0.02em" }}>{typed}<span style={{ color: GOLD, opacity: typed.length < q.n.length ? 1 : 0 }}>▌</span></div>
+        </div>; })}
+    </AbsoluteFill>
+    {/* HUD */}
+    <div style={{ position: "absolute", left: 80, right: 80, top: 1560, display: "flex", justifyContent: "space-between", fontFamily: MONO, fontSize: 26, color: "rgba(255,255,255,0.75)", letterSpacing: "0.12em" }}>
+      <span>VERBINDUNGEN <span style={{ color: GOLD2, fontSize: 40 }}>{String(on).padStart(2, "0")}</span>/{NET.length}</span>
+      <span style={{ color: on === NET.length ? "#34c759" : "rgba(255,255,255,0.5)" }}>{on === NET.length ? "● NETZWERK STEHT" : "◌ VERBINDE …"}</span>
+    </div>
+    <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 4px)", pointerEvents: "none" }} />
+    <AbsoluteFill style={{ background: "#fff", opacity: glitch * 0.08 }} />
+    <Say t={t} i={14} y={330} acc={{ klären: GOLD, connection: GOLD2, überall: GOLD }} />
   </>); };
 // 15 · old love rusts: a chrome heart turns to rust, flakes fall
 const S15: React.FC<{ t: number }> = ({ t }) => { const rust = eio(pr(t, WS(15, 3) - 0.2, NX(15) > 90 ? WS(15, 4) + 0.8 : NX(15)));
@@ -232,7 +294,7 @@ const SC: Sc[] = [
   { C: S0, yr: 0.5 }, { C: S1, yr: 1 }, { C: S2, yr: 1 }, { C: S3, yr: 0, light: false }, { C: S4, yr: 0 }, { C: S5, yr: 0, light: true }, { C: S6, yr: 1 }, { C: S7, yr: 1 },
   { C: S8, yr: 0, light: true }, { C: S9, yr: 0.5, light: true }, { C: S10, yr: 1 }, { C: S11, yr: 1 }, { C: S12, yr: 0.5 }, { C: S13, yr: 1 }, { C: S14, yr: 1 }, { C: S15, yr: 1 },
 ];
-const cut = (i: number) => (i === 0 ? -1 : LS(i) - 0.15);
+const cut = (i: number) => (i === 0 ? -1 : i === 15 ? WS(15, 1) - 0.35 : LS(i) - 0.15);
 const Scrubber: React.FC<{ t: number; p: number; light: boolean }> = ({ t, p, light }) => { const c = light ? INK : "#fff";
   return (<div style={{ position: "absolute", left: 80, right: 80, top: 110, height: 70, fontFamily: MONO, fontSize: 26, color: c }}>
     <div style={{ position: "absolute", left: 0, top: 0 }}>2013</div><div style={{ position: "absolute", right: 0, top: 0 }}>2026</div>
@@ -248,14 +310,17 @@ export const Tourist: React.FC = () => {
   const p = SC.reduce((a, s, i) => (i === 0 ? s.yr : lerp(a, s.yr, eio(pr(t, cut(i) - 0.1, cut(i) + 0.45)))), SC[0].yr);
   const punch = KICKS.reduce((a, k) => a + (t >= k && t < k + 0.25 ? Math.exp(-(t - k) * 14) : 0), 0);
   const fade = eo(pr(t, TOURIST_S - 1.0, TOURIST_S));
+  const ch = Math.max(0, ...SC.map((_, i) => (i === 0 ? 0 : hit(t, cut(i), 0.28))));
   return (
     <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
       <Audio src={staticFile("tourist.mp3")} />
-      <AbsoluteFill style={{ transform: `scale(${1 + 0.012 * punch})` }}>
+      <AbsoluteFill style={{ transform: `scale(${1 + 0.012 * punch + 0.03 * ch}) translate(${(random(`sx${Math.floor(t * 60)}`) - 0.5) * 14 * ch}px, ${(random(`sy${Math.floor(t * 60)}`) - 0.5) * 14 * ch}px)` }}>
         {SC.map((s, i) => { const a = cut(i), b = i + 1 < SC.length ? cut(i + 1) : 99; if (t < a - 0.2 || t >= b + 0.2) return null;
           const inK = i === 0 ? 1 : eo(pr(t, a - 0.2, a + 0.2)); const out = i + 1 < SC.length ? eio(pr(t, b - 0.15, b + 0.2)) : 0;
           return <AbsoluteFill key={i} style={{ opacity: inK * (1 - out), transform: `scale(${lerp(1.06, 1, inK) * lerp(1, 0.97, out)})`, filter: (1 - inK) + out > 0.02 ? `blur(${((1 - inK) + out) * 14}px)` : undefined }}><s.C t={t} /></AbsoluteFill>; })}
       </AbsoluteFill>
+      {ch > 0.01 && <AbsoluteFill style={{ background: `radial-gradient(70% 50% at ${30 + 40 * random(`lk${cur}`)}% 45%, rgba(255,236,190,${0.55 * ch}), rgba(242,150,60,${0.25 * ch}) 45%, transparent 75%)`, mixBlendMode: "screen", pointerEvents: "none" }} />}
+      {ch > 0.01 && <AbsoluteFill style={{ background: `linear-gradient(${100 + 40 * random(`la${cur}`)}deg, transparent 40%, rgba(255,255,255,${0.35 * ch}) 50%, transparent 60%)`, transform: `translateX(${(1 - ch) * 900 - 450}px)`, mixBlendMode: "screen", pointerEvents: "none" }} />}
       <Scrubber t={t} p={p} light={!!SC[cur].light} />
       <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: 0.12, pointerEvents: "none" }}><svg width="100%" height="100%"><filter id={`tg${Math.floor(t * 30) % 8}`}><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={Math.floor(t * 30) % 8} /><feColorMatrix type="saturate" values="0" /></filter><rect width="100%" height="100%" filter={`url(#tg${Math.floor(t * 30) % 8})`} /></svg></AbsoluteFill>
       <AbsoluteFill style={{ background: "#000", opacity: fade }} />
