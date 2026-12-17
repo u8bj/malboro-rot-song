@@ -56,7 +56,8 @@ const Grades: React.FC = () => (<svg width={0} height={0} style={{ position: "ab
 
 /* ───── generic giant word ───── */
 const Big: React.FC<{ t: number; a: number; b: number; text: string; y: number; size: number; color?: string; mode?: "outline" | "fill" | "serif" | "chrome"; x?: number }> = ({ t, a, b, text, y, size, color = "#fff", mode = "outline", x }) => {
-  const k = win(t, a, b, 0.12, 0.2); if (k <= 0) return null; const fill = eio(pr(t, a, a + 0.3)); const sc = lerp(1.25, 1, eo(pr(t, a - 0.1, a + 0.25))) * (1 + 0.04 * pr(t, a, b));
+  size = Math.min(size, 900 / (text.length * (mode === "serif" ? 0.46 : 0.82)));
+  const k = win(t, a, b, 0.12, 0.2); if (k <= 0) return null; const fill = eio(pr(t, a, a + 0.3)); const sc = lerp(1.1, 1, eo(pr(t, a - 0.1, a + 0.25))) * (1 + 0.04 * pr(t, a, b));
   const st: React.CSSProperties = { position: "absolute", left: x ?? 0, right: x === undefined ? 0 : undefined, top: y, textAlign: x === undefined ? "center" : "left", fontFamily: mode === "serif" ? SERIF : UNB, fontStyle: mode === "serif" ? "italic" : "normal", fontWeight: mode === "serif" ? 400 : 900, fontSize: size, lineHeight: 0.9, whiteSpace: "nowrap", letterSpacing: mode === "serif" ? "-0.01em" : "-0.04em" };
   return (<div style={{ opacity: k, transform: `scale(${sc})`, transformOrigin: `50% ${y + size / 2}px`, filter: k < 1 ? `blur(${(1 - k) * 10}px)` : undefined }}>
     {(mode === "outline" || mode === "fill") && <div style={{ ...st, color: "transparent", WebkitTextStroke: `4px ${color}` }}>{text}</div>}
@@ -122,7 +123,7 @@ const Name: React.FC<{ t: number; a: number }> = ({ t, a }) => { const k = eo(pr
   return <>
     <div style={{ position: "absolute", left: 0, right: 0, top: 360, textAlign: "center", fontFamily: UNB, fontWeight: 900, fontSize: 760, lineHeight: 1, color: "transparent", WebkitTextStroke: `6px ${RED}`, opacity: 0.55 * k, transform: `scale(${lerp(1.4, 1, k)})` }}>11</div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 250, textAlign: "center", fontFamily: MONO, fontSize: 40, letterSpacing: "0.6em", color: "#fff", opacity: k }}>{n1.split("").map((c, i) => <span key={i} style={{ opacity: cl(pr(t, a + i * 0.03, a + 0.1 + i * 0.03) * 2) }}>{c}</span>)}</div>
-    <div style={{ position: "absolute", left: -40, right: -40, top: 300, textAlign: "center", fontFamily: UNB, fontWeight: 900, fontSize: 150, letterSpacing: "-0.04em", color: "#fff", textShadow: `0 0 40px ${RED}, 0 10px 0 ${RED}`, transform: `translateX(${(1 - k) * -300}px) skewX(${(1 - k) * -20}deg)`, opacity: k }}>{n2}</div>
+    <div style={{ position: "absolute", left: -40, right: -40, top: 300, textAlign: "center", fontFamily: UNB, fontWeight: 900, fontSize: 108, letterSpacing: "-0.04em", color: "#fff", textShadow: `0 0 40px ${RED}, 0 8px 0 ${RED}`, transform: `translateX(${(1 - k) * -300}px) skewX(${(1 - k) * -20}deg)`, opacity: k }}>{n2}</div>
   </>; };
 
 /* ═════ motifs IN FRONT of the crew ═════ */
@@ -138,7 +139,7 @@ const Lock: React.FC<{ t: number; a: number; b: number }> = ({ t, a, b }) => { c
       <div style={{ position: "absolute", left: 0, top: sz + 8, fontFamily: MONO, fontSize: 22, color: RED, whiteSpace: "nowrap", opacity: s >= 1 ? 1 : 0 }}>LOCKED · {String(i + 1).padStart(2, "0")}</div></div>; })}</>; };
 const Car: React.FC<{ t: number; a: number; b: number; park: number }> = ({ t, a, b, park }) => { const k = win(t, a, b, 0.02, 0.3); if (k <= 0) return null;
   const pass = pr(t, a, a + 0.55); const parked = eio(pr(t, park - 0.1, park + 0.35)); const passing = t < park - 0.1;
-  const x = passing ? lerp(1300, -1500, eio(pass)) : lerp(1300, 90, parked); const y = passing ? 1040 : 1020; const sc = passing ? 2.1 : 1.6; const blur = passing ? Math.abs(Math.sin(pass * Math.PI)) * 26 : (1 - parked) * 20;
+  const x = passing ? lerp(1300, -1500, eio(pass)) : lerp(1300, 90, parked); const y = passing ? 900 : 820; const sc = passing ? 2.1 : 1.6; const blur = passing ? Math.abs(Math.sin(pass * Math.PI)) * 26 : (1 - parked) * 20;
   const shine = pr(t, park + 0.2, park + 0.9);
   return <div style={{ position: "absolute", left: x, top: y, width: 576 * sc, height: 347 * sc, opacity: k }}>
     {(passing || parked < 1) && Array.from({ length: 5 }, (_, i) => <div key={i} style={{ position: "absolute", left: 300 + i * 80, top: 120 * sc + i * 70, width: 900, height: 6, background: "linear-gradient(90deg, transparent, rgba(220,235,255,0.7))", filter: "blur(2px)", opacity: blur / 26 }} />)}
