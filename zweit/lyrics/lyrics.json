@@ -1,0 +1,831 @@
+[
+ {
+  "line": 0,
+  "text": "Fremde machen Fitna und wir sind nicht mehr im Einklang",
+  "start": 0.0,
+  "end": 2.72,
+  "words": [
+   {
+    "w": "Fremde",
+    "s": 0.0,
+    "e": 0.62,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "machen",
+    "s": 0.65,
+    "e": 0.74,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "Fitna",
+    "s": 0.74,
+    "e": 1.2,
+    "p": 0.588,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 1.254,
+    "e": 1.3,
+    "p": 0.732,
+    "check": false
+   },
+   {
+    "w": "wir",
+    "s": 1.254,
+    "e": 1.48,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "sind",
+    "s": 1.486,
+    "e": 1.62,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 1.649,
+    "e": 1.76,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "mehr",
+    "s": 1.788,
+    "e": 1.96,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 1.904,
+    "e": 2.1,
+    "p": 0.435,
+    "check": true
+   },
+   {
+    "w": "Einklang",
+    "s": 2.1,
+    "e": 2.72,
+    "p": 0.999,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Ich denk zurück an die Zeit, wo wir zu zweit war'n",
+  "start": 2.72,
+  "end": 5.0,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 2.72,
+    "e": 2.9,
+    "p": 0.945,
+    "check": false
+   },
+   {
+    "w": "denk",
+    "s": 2.926,
+    "e": 3.08,
+    "p": 0.98,
+    "check": false
+   },
+   {
+    "w": "zurück",
+    "s": 3.111,
+    "e": 3.38,
+    "p": 0.845,
+    "check": false
+   },
+   {
+    "w": "an",
+    "s": 3.367,
+    "e": 3.68,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 3.669,
+    "e": 3.8,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "Zeit,",
+    "s": 3.855,
+    "e": 4.02,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "wo",
+    "s": 4.017,
+    "e": 4.16,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "wir",
+    "s": 4.156,
+    "e": 4.28,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 4.28,
+    "e": 4.44,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "zweit",
+    "s": 4.435,
+    "e": 4.84,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "war'n",
+    "s": 4.899,
+    "e": 5.0,
+    "p": 0.0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Uns beide gab's immer nur im Doppelpack (We always have a choice)",
+  "start": 5.24,
+  "end": 7.6,
+  "words": [
+   {
+    "w": "Uns",
+    "s": 5.24,
+    "e": 5.52,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "beide",
+    "s": 5.52,
+    "e": 5.78,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "gab's",
+    "s": 5.712,
+    "e": 6.26,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "immer",
+    "s": 6.26,
+    "e": 6.4,
+    "p": 0.978,
+    "check": false
+   },
+   {
+    "w": "nur",
+    "s": 6.4,
+    "e": 6.62,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 6.618,
+    "e": 6.76,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "Doppelpack",
+    "s": 6.76,
+    "e": 7.34,
+    "p": 0.972,
+    "check": false
+   },
+   {
+    "w": "(We",
+    "s": 7.34,
+    "e": 7.377,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "always",
+    "s": 7.377,
+    "e": 7.451,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "have",
+    "s": 7.451,
+    "e": 7.501,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "a",
+    "s": 7.501,
+    "e": 7.513,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "choice)",
+    "s": 7.513,
+    "e": 7.6,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Trapmoney, ich hab' noch nie ein'n Job gemacht",
+  "start": 7.6,
+  "end": 9.68,
+  "words": [
+   {
+    "w": "Trapmoney,",
+    "s": 7.6,
+    "e": 8.2,
+    "p": 0.54,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 8.36,
+    "e": 8.56,
+    "p": 0.977,
+    "check": false
+   },
+   {
+    "w": "hab'",
+    "s": 8.56,
+    "e": 8.7,
+    "p": 0.984,
+    "check": false
+   },
+   {
+    "w": "noch",
+    "s": 8.76,
+    "e": 8.84,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "nie",
+    "s": 8.84,
+    "e": 9.0,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "ein'n",
+    "s": 9.0,
+    "e": 9.14,
+    "p": 0.071,
+    "check": true
+   },
+   {
+    "w": "Job",
+    "s": 9.242,
+    "e": 9.28,
+    "p": 0.979,
+    "check": false
+   },
+   {
+    "w": "gemacht",
+    "s": 9.242,
+    "e": 9.68,
+    "p": 0.992,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Ich hoff', dass du mich irgendwann verstehst (We always have a choice)",
+  "start": 9.68,
+  "end": 12.02,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 9.68,
+    "e": 10.24,
+    "p": 0.968,
+    "check": false
+   },
+   {
+    "w": "hoff',",
+    "s": 10.286,
+    "e": 10.5,
+    "p": 0.914,
+    "check": false
+   },
+   {
+    "w": "dass",
+    "s": 10.426,
+    "e": 10.62,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 10.612,
+    "e": 10.7,
+    "p": 0.958,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 10.7,
+    "e": 10.88,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "irgendwann",
+    "s": 10.88,
+    "e": 11.22,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "verstehst",
+    "s": 11.22,
+    "e": 12.02,
+    "p": 0.947,
+    "check": false
+   },
+   {
+    "w": "(We",
+    "s": 12.02,
+    "e": 12.02,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "always",
+    "s": 12.02,
+    "e": 12.02,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "have",
+    "s": 12.02,
+    "e": 12.02,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "a",
+    "s": 12.02,
+    "e": 12.02,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "choice)",
+    "s": 12.02,
+    "e": 12.02,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Keine Zeit, mich mal zu fragen, wie's dir geht, ah",
+  "start": 12.02,
+  "end": 14.28,
+  "words": [
+   {
+    "w": "Keine",
+    "s": 12.02,
+    "e": 12.58,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "Zeit,",
+    "s": 12.58,
+    "e": 12.82,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 12.794,
+    "e": 12.94,
+    "p": 0.927,
+    "check": false
+   },
+   {
+    "w": "mal",
+    "s": 13.003,
+    "e": 13.08,
+    "p": 0.955,
+    "check": false
+   },
+   {
+    "w": "zu",
+    "s": 13.003,
+    "e": 13.2,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "fragen,",
+    "s": 13.2,
+    "e": 13.44,
+    "p": 0.976,
+    "check": false
+   },
+   {
+    "w": "wie's",
+    "s": 13.56,
+    "e": 13.68,
+    "p": 0.959,
+    "check": false
+   },
+   {
+    "w": "dir",
+    "s": 13.677,
+    "e": 13.8,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "geht,",
+    "s": 13.8,
+    "e": 14.06,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "ah",
+    "s": 14.118,
+    "e": 14.28,
+    "p": 0.794,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Meine Welt dreht sich um Euro, Dollar, E's (We always have a choice)",
+  "start": 14.28,
+  "end": 16.48,
+  "words": [
+   {
+    "w": "Meine",
+    "s": 14.28,
+    "e": 14.76,
+    "p": 0.698,
+    "check": false
+   },
+   {
+    "w": "Welt",
+    "s": 14.76,
+    "e": 15.16,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "dreht",
+    "s": 15.139,
+    "e": 15.4,
+    "p": 0.561,
+    "check": false
+   },
+   {
+    "w": "sich",
+    "s": 15.4,
+    "e": 15.46,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "um",
+    "s": 15.46,
+    "e": 15.62,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "Euro,",
+    "s": 15.62,
+    "e": 15.86,
+    "p": 0.88,
+    "check": false
+   },
+   {
+    "w": "Dollar,",
+    "s": 15.88,
+    "e": 16.12,
+    "p": 0.975,
+    "check": false
+   },
+   {
+    "w": "E's",
+    "s": 16.18,
+    "e": 16.48,
+    "p": 0.414,
+    "check": true
+   },
+   {
+    "w": "(We",
+    "s": 16.48,
+    "e": 16.48,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "always",
+    "s": 16.48,
+    "e": 16.48,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "have",
+    "s": 16.48,
+    "e": 16.48,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "a",
+    "s": 16.48,
+    "e": 16.48,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "choice)",
+    "s": 16.48,
+    "e": 16.48,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Und dein Brief unter mein' Bett hab' ich bis heute nicht geseh'n, ah",
+  "start": 16.48,
+  "end": 19.0,
+  "words": [
+   {
+    "w": "Und",
+    "s": 16.48,
+    "e": 16.64,
+    "p": 0.953,
+    "check": false
+   },
+   {
+    "w": "dein",
+    "s": 16.64,
+    "e": 16.78,
+    "p": 0.604,
+    "check": false
+   },
+   {
+    "w": "Brief",
+    "s": 16.788,
+    "e": 16.96,
+    "p": 0.86,
+    "check": false
+   },
+   {
+    "w": "unter",
+    "s": 16.904,
+    "e": 17.16,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "mein'",
+    "s": 17.229,
+    "e": 17.34,
+    "p": 0.683,
+    "check": false
+   },
+   {
+    "w": "Bett",
+    "s": 17.36,
+    "e": 17.5,
+    "p": 0.011,
+    "check": true
+   },
+   {
+    "w": "hab'",
+    "s": 17.485,
+    "e": 17.7,
+    "p": 0.937,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 17.786,
+    "e": 17.78,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "bis",
+    "s": 17.786,
+    "e": 17.9,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "heute",
+    "s": 17.949,
+    "e": 18.12,
+    "p": 0.98,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 18.12,
+    "e": 18.36,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "geseh'n,",
+    "s": 18.367,
+    "e": 18.74,
+    "p": 0.435,
+    "check": true
+   },
+   {
+    "w": "ah",
+    "s": 18.9,
+    "e": 19.0,
+    "p": 0.988,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Ich hoff', dass du mich irgendwann verstehst",
+  "start": 19.0,
+  "end": 21.42,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 19.0,
+    "e": 19.64,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "hoff',",
+    "s": 19.667,
+    "e": 19.9,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "dass",
+    "s": 19.853,
+    "e": 20.04,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 20.016,
+    "e": 20.12,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 20.12,
+    "e": 20.28,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "irgendwann",
+    "s": 20.28,
+    "e": 20.62,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "verstehst",
+    "s": 20.62,
+    "e": 21.42,
+    "p": 0.985,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "Lauf' durch unsre Gegend und ich merke, dass du fehlst, ah",
+  "start": 21.42,
+  "end": 25.3,
+  "words": [
+   {
+    "w": "Lauf'",
+    "s": 21.42,
+    "e": 21.7,
+    "p": 0.41,
+    "check": true
+   },
+   {
+    "w": "durch",
+    "s": 21.7,
+    "e": 21.82,
+    "p": 0.306,
+    "check": true
+   },
+   {
+    "w": "unsre",
+    "s": 21.82,
+    "e": 22.12,
+    "p": 0.159,
+    "check": true
+   },
+   {
+    "w": "Gegend",
+    "s": 22.198,
+    "e": 22.44,
+    "p": 0.974,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 22.44,
+    "e": 22.56,
+    "p": 0.929,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 22.523,
+    "e": 22.7,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "merke,",
+    "s": 22.686,
+    "e": 23.02,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "dass",
+    "s": 23.057,
+    "e": 23.16,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 23.15,
+    "e": 23.28,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "fehlst,",
+    "s": 23.359,
+    "e": 23.7,
+    "p": 0.887,
+    "check": false
+   },
+   {
+    "w": "ah",
+    "s": 23.75,
+    "e": 25.3,
+    "p": 0.0,
+    "check": false
+   }
+  ]
+ }
+]
