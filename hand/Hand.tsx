@@ -13,6 +13,7 @@ import { feature } from "topojson-client";
 import c50 from "world-atlas/countries-50m.json";
 import lyricsJson from "./lyrics/lyrics.json";
 import analysis from "./lyrics/analysis.json";
+import eyes from "./eyes.json";
 import { SANS, cl, pr, eo, lerp, useT } from "../viral/shared/StoryKit";
 
 type Wd = { w: string; s: number; e: number };
@@ -91,7 +92,34 @@ const Demon: React.FC<{ t: number }> = ({ t }) => { const a = WS(2, 9) - 0.15; c
   return (<div style={{ opacity: k }}>
     <AbsoluteFill style={{ background: "radial-gradient(80% 50% at 50% 25%, rgba(120,0,0,0.6), transparent 75%)" }} />
     {Array.from({ length: 10 }, (_, i) => { const p = ((t - a) * 0.3 + random(`sm${i}`)) % 1; return <div key={i} style={{ position: "absolute", left: random(`smx${i}`) * 1000 - 200, top: 700 - p * 400, width: 500, height: 300, borderRadius: "50%", background: "radial-gradient(circle, rgba(40,0,0,0.55), transparent 70%)", filter: "blur(20px)" }} />; })}
-    {[-1, 1].map((s) => <div key={s} style={{ position: "absolute", left: CX + s * 150 - 90, top: 420, width: 180, height: 70 * op + 2, borderRadius: "50% 50% 50% 50% / 100% 100% 30% 30%", background: "radial-gradient(circle at 50% 60%, #fff 0%, #ffcc00 15%, #ff1a00 45%, #6a0000 80%)", boxShadow: "0 0 60px #ff1a00, 0 0 140px #ff0000", transform: `rotate(${s * 14}deg)` }} />)}</div>); };
+  </div>); };
+// „…noch der Demon“ – REAL demon eyes on the tracked irises (iris positions tracked per video frame, see eyes.json): first a red glimmer
+// under the lids of both, then on „Demon“ (masked one in close-up) the irises turn to glowing amber-red with vertical slit pupils.
+type EyeData = { t0: number; fps: number; m: number[][]; r: (number[] | null)[] };
+const EY = eyes as EyeData;
+const eyeAt = (arr: (number[] | null)[], t: number) => { const f = (t - EY.t0) * EY.fps; const i = Math.floor(f); if (i < 0 || i + 1 >= arr.length) return null; const a = arr[i], b = arr[i + 1]; if (!a || !b) return null; const k = f - i; return a.map((v, j) => lerp(v, b[j], k)); };
+const DemonIris: React.FC<{ x: number; y: number; ri: number; ang: number; k: number; slit: number; t: number; seed: number }> = ({ x, y, ri, ang, k, slit, t, seed }) => {
+  const R = ri * 1.0; const flick = 0.85 + 0.15 * Math.sin(t * 37 + seed * 2);
+  return (<>
+    <div style={{ position: "absolute", left: x - ri * 6, top: y - ri * 6, width: ri * 12, height: ri * 12, borderRadius: "50%", background: `radial-gradient(circle, rgba(255,60,20,${0.55 * k * flick}), rgba(255,0,0,${0.18 * k}) 30%, transparent 62%)`, mixBlendMode: "screen" }} />
+    <div style={{ position: "absolute", left: x - ri * 2.4, top: y - ri * 1.2, width: ri * 4.8, height: ri * 2.4, transform: `rotate(${ang}deg)`, clipPath: "ellipse(50% 46% at 50% 54%)", opacity: k }}>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 50%, transparent 35%, rgba(170,0,0,0.45) 100%)", mixBlendMode: "multiply" }} />
+      <div style={{ position: "absolute", left: ri * 2.4 - R, top: ri * 1.2 - R, width: R * 2, height: R * 2, borderRadius: "50%", overflow: "hidden",
+        background: "radial-gradient(circle, #ffe08a 0%, #ffa21a 18%, #e84a00 45%, #8a0a00 72%, #1a0000 93%)", boxShadow: `inset 0 0 ${R * 0.35}px #140000, 0 0 ${ri * 1.2}px rgba(255,80,0,${0.8 * flick})`, filter: `blur(${Math.max(0.4, ri * 0.04)}px)` }}>
+        <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "repeating-conic-gradient(rgba(80,0,0,0.35) 0deg 3deg, transparent 3deg 9deg)", mixBlendMode: "multiply" }} />
+        <div style={{ position: "absolute", left: R - R * lerp(0.42, 0.15, slit), top: R - R * lerp(0.42, 0.88, slit), width: R * 2 * lerp(0.42, 0.15, slit), height: R * 2 * lerp(0.42, 0.88, slit), borderRadius: "50%", background: "radial-gradient(ellipse, #000 55%, #300 85%, rgba(60,0,0,0) 100%)", boxShadow: "0 0 3px #000" }} />
+        <div style={{ position: "absolute", left: R * 0.5, top: R * 0.42, width: R * 0.32, height: R * 0.26, borderRadius: "50%", background: "rgba(255,255,255,0.9)", filter: `blur(${R * 0.04}px)` }} /></div></div></>); };
+const DemonEyes: React.FC<{ t: number }> = ({ t }) => {
+  const dm = WS(2, 9); if (t < 8.4 || t > LS(3) + 0.1) return null;
+  const pre = eo(pr(t, 8.5, 9.0)) * 0.35; const full = eo(pr(t, dm - 0.1, dm + 0.12)); const out = 1 - eio(pr(t, LS(3) - 0.15, LS(3) + 0.05)); const slit = eio(pr(t, dm - 0.05, dm + 0.3));
+  const m = eyeAt(EY.m, t), r = eyeAt(EY.r, t); const flash = hit(t, dm, 0.35);
+  return (<>
+    {r && [0, 2].map((j) => <div key={j} style={{ position: "absolute", left: r[j] - 26, top: r[j + 1] - 8, width: 52, height: 16, borderRadius: "50%", background: "radial-gradient(ellipse, rgba(255,90,40,0.95), rgba(255,0,0,0.35) 50%, transparent 75%)", mixBlendMode: "screen", opacity: Math.min(1, pre * 2.8) * out }} />)}
+    {m && (() => { const ang = (Math.atan2(m[3] - m[1], m[2] - m[0]) * 180) / Math.PI; const ri = m[4];
+      if (full <= 0.01) return [0, 2].map((j) => <div key={j} style={{ position: "absolute", left: m[j] - ri * 3, top: m[j + 1] - ri * 3, width: ri * 6, height: ri * 6, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,70,30,0.95), rgba(255,0,0,0.3) 35%, transparent 65%)", mixBlendMode: "screen", opacity: pre * out }} />);
+      return <>{[0, 2].map((j) => <DemonIris key={j} x={m[j]} y={m[j + 1]} ri={ri} ang={ang * 0.4} k={Math.max(full, pre) * out} slit={slit} t={t} seed={j} />)}
+        {flash > 0.02 && [0, 2].map((j) => <div key={`f${j}`} style={{ position: "absolute", left: m[j] - ri * 14, top: m[j + 1] - ri * 1.2, width: ri * 28, height: ri * 2.4, borderRadius: "50%", background: "radial-gradient(ellipse, rgba(255,200,160,0.9), rgba(255,40,0,0.4) 40%, transparent 70%)", mixBlendMode: "screen", opacity: flash * out }} />)}</>; })()}
+  </>); };
 // „Zu viele, die versucht haben, mir Leid anzutun“ – crosshairs lock onto them … „doch ich hab' mich bewiesen“ – a gold wave wipes them away
 const Targets: React.FC<{ t: number }> = ({ t }) => { const a = WS(3, 1) - 0.1, bw = WS(3, 12); const k = win(t, a, bw + 0.15, 0.05, 0.25); if (k <= 0) return null;
   return (<>{Array.from({ length: 12 }, (_, i) => { const at = a + i * 0.09; const p = eo(pr(t, at, at + 0.3)); if (p <= 0) return null; const x = 120 + random(`tx${i}`) * 840, y = 300 + random(`ty${i}`) * 1100; const lock = t > WS(3, 6);
@@ -281,7 +309,7 @@ export const Hand: React.FC = () => {
         <Lafayette t={t} /><Collab t={t} /><Griezmann t={t} /><Glovebox t={t} /><Route t={t} /><Pablo t={t} />
         <Vid t={t} src="hand/fg.webm" transparent style={{ ...vid, filter: `${vf} drop-shadow(0 0 24px rgba(0,0,0,0.5))` }} />
         {/* IN FRONT */}
-        <Beach t={t} /><Dap1 t={t} /><Dap2 t={t} />
+        <DemonEyes t={t} /><Beach t={t} /><Dap1 t={t} /><Dap2 t={t} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "#fff", opacity: strobe * 0.25, mixBlendMode: "overlay" }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 70% at 50% 45%, transparent 50%, rgba(0,0,0,0.6) 100%)" }} />
