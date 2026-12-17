@@ -30,6 +30,10 @@ const hit = (t: number, t0: number, d = 0.3) => (t >= t0 ? Math.exp(-(t - t0) * 
 const win = (t: number, a: number, b: number, fi = 0.15, fo = 0.2) => Math.min(pr(t, a - fi, a), 1 - pr(t, b, b + fo));
 const key = (w: string) => w.replace(/[^\p{L}\d]/gu, "").toLowerCase();
 const DROP = LS(4) - 0.02;
+// „bevor Fäuste fliegen“: the right one (Haaland936) raises his fist → the camera punches into it
+const FIST_A = 5.6, FIST_B = 6.35;
+const fistPos = (t: number): [number, number] => { const k1 = eo(pr(t, 5.5, 5.72)), k2 = eo(pr(t, 5.72, 5.95)); return [lerp(lerp(630, 630, k1), 615, k2), lerp(lerp(1170, 1065, k1), 1005, k2)]; };
+const fistZoom = (t: number) => eo(pr(t, FIST_A, FIST_A + 0.1)) * (1 - eio(pr(t, FIST_B - 0.22, FIST_B)));
 const HS1 = { t: 22.58, x: 580, y: 835 }, HS2 = { t: 35.47, x: 647, y: 1144 };
 const kicksIn = (a: number, b: number) => KICKS.filter((k) => k >= a && k < b);
 
@@ -73,13 +77,11 @@ const Scale: React.FC<{ t: number }> = ({ t }) => { const k = win(t, 0, LS(1) - 
     <div style={{ position: "absolute", left: 34, bottom: 18, fontFamily: MONO, fontSize: 22, letterSpacing: "0.3em", color: "#6a7480" }}>TARE · ON</div>
     <div style={{ position: "absolute", right: 34, bottom: 18, fontFamily: MONO, fontSize: 22, letterSpacing: "0.3em", color: g > 3.4 ? "#7dff9a" : "#6a7480" }}>{g > 3.4 ? "STABLE ●" : "· · ·"}</div></div>; };
 // „wir waren nicht gleich … bevor Fäuste fliegen“ – a huge ≠ slams in, then two comic impact bursts for the fists
-const Fists: React.FC<{ t: number }> = ({ t }) => { const ne = win(t, WS(1, 4) - 0.1, WS(1, 8), 0.08, 0.2); const f1 = WS(1, 9), f2 = WS(1, 10);
+const Fists: React.FC<{ t: number }> = ({ t }) => { const ne = win(t, WS(1, 4) - 0.1, WS(1, 8), 0.08, 0.2); const f1 = WS(1, 9); const z = fistZoom(t); const fp = fistPos(t);
   return (<>{ne > 0 && <div style={{ position: "absolute", left: 0, right: 0, top: 220, textAlign: "center", fontFamily: UNB, fontWeight: 900, fontSize: 420, color: "transparent", WebkitTextStroke: `6px ${RED}`, opacity: ne * 0.9, transform: `scale(${lerp(1.4, 1, eo(pr(t, WS(1, 4) - 0.1, WS(1, 4) + 0.15)))}) rotate(-6deg)`, filter: `drop-shadow(0 0 30px ${RED})` }}>≠</div>}
     <Big t={t} a={f1 - 0.05} b={LS(2) - 0.3} text="FÄUSTE" y={330} size={220} color={RED} />
-    {[[f1, 270, 700], [f2, 810, 620]].map(([at, x, y], i) => { const p = pr(t, at - 0.05, at + 0.35); if (p <= 0 || p >= 1) return null; const s = lerp(0.3, 1.3, eo(p));
-      return <svg key={i} width={520} height={520} viewBox="-100 -100 200 200" style={{ position: "absolute", left: x - 260, top: y - 260, transform: `scale(${s}) rotate(${i * 20}deg)`, opacity: 1 - pr(p, 0.6, 1) }}>
-        <polygon points={Array.from({ length: 24 }, (_, k) => { const r = k % 2 ? 40 : 95 - random(`fs${i}${k}`) * 25; const a = (k / 24) * Math.PI * 2; return `${Math.cos(a) * r},${Math.sin(a) * r}`; }).join(" ")} fill="#ffe14a" stroke={RED} strokeWidth={6} />
-        <text y={14} textAnchor="middle" fontFamily={UNB} fontSize={34} fill={RED}>{i ? "BAM" : "POW"}</text></svg>; })}</>); };
+    {z > 0 && <div style={{ position: "absolute", left: fp[0] - 260, top: fp[1] - 260, width: 520, height: 520, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,30,40,0.75), rgba(255,30,40,0.2) 45%, transparent 70%)", opacity: z, filter: "blur(10px)" }} />}
+    </>); };
 // „Gestern verfolgt mich Blaulicht“ – blue/red police strobes sweep in · „heute verfolgt mich noch der Demon“ – red eyes open in the sky, smoke
 const Police: React.FC<{ t: number }> = ({ t }) => { const k = win(t, WS(2, 3) - 0.2, WS(2, 9) - 0.1, 0.1, 0.2); if (k <= 0) return null; const ph = Math.floor(t * 9) % 2;
   return (<><AbsoluteFill style={{ background: `radial-gradient(70% 45% at 0% 20%, rgba(40,90,255,${(ph ? 0.85 : 0.2) * k}), transparent 70%)`, mixBlendMode: "screen" }} />
@@ -255,15 +257,16 @@ const Vid: React.FC<{ src: string; transparent?: boolean; style: React.CSSProper
 export const Hand: React.FC = () => {
   const t = useT();
   const after = t >= DROP; const kick = KICKS.reduce((a, q) => a + (t >= q && t < q + 0.3 ? Math.exp(-(t - q) * 12) : 0), 0);
-  const imp = hit(t, HS1.t, 0.3) + hit(t, HS2.t, 0.35) + hit(t, WS(1, 9), 0.2) + hit(t, WS(1, 10), 0.2) + hit(t, WS(5, 2), 0.25) + hit(t, WS(9, 5), 0.2) + hit(t, DROP, 0.4) * 1.5;
+  const imp = hit(t, HS1.t, 0.3) + hit(t, HS2.t, 0.35) + hit(t, FIST_A + 0.08, 0.25) * 0.8 + hit(t, WS(5, 2), 0.25) + hit(t, WS(9, 5), 0.2) + hit(t, DROP, 0.4) * 1.5;
   const shake = (after ? 5 : 2) * Math.min(1.5, kick) + 22 * imp;
   const fz = FRZ.find((z) => t >= z.a - 0.02 && t < z.b + 0.25); const zk = fz ? eo(pr(t, fz.a - 0.02, fz.a + 0.08)) * (1 - eio(pr(t, fz.b, fz.b + 0.25))) : 0;
-  const s = 1.02 + (after ? 0.025 : 0.01) * Math.min(1, kick) + 0.2 * zk;
-  const ox = fz ? fz.x : CX, oy = fz ? fz.y : 960;
+  const fzm = fistZoom(t); const fpos = fistPos(t);
+  const s = 1.02 + (after ? 0.025 : 0.01) * Math.min(1, kick) + 0.2 * zk + 0.85 * fzm;
+  const ox = fz ? fz.x : fzm > 0 ? fpos[0] : CX, oy = fz ? fz.y : fzm > 0 ? fpos[1] : 960;
   const tf = `translate(${Math.sin(t * 91) * shake}px, ${Math.cos(t * 77) * shake}px) scale(${s})`;
-  const vf = grade(t);
+  const vf = `${grade(t)}${fzm > 0 ? ` grayscale(${fzm}) contrast(${1 + 0.45 * fzm}) brightness(${1 - 0.12 * fzm})` : ""}`;
   const vid: React.CSSProperties = { position: "absolute", inset: 0, width: "100%", height: "100%", filter: vf };
-  const flash = Math.max(hit(t, DROP, 0.25), hit(t, HS1.t, 0.12) * 0.9, hit(t, LS(16) - 0.05, 0.15) * 0.5);
+  const flash = Math.max(hit(t, DROP, 0.25), hit(t, FIST_A + 0.06, 0.1) * 0.35, hit(t, HS1.t, 0.12) * 0.9, hit(t, LS(16) - 0.05, 0.15) * 0.5);
   const inv = t >= HS2.t && t < HS2.t + 0.07;
   const strobe = after && t < HAND_S - 1 ? Math.min(0.35, kick * 0.25) : 0;
   return (
