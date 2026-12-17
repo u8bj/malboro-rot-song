@@ -1,0 +1,472 @@
+[
+ {
+  "line": 0,
+  "text": "Mit dem Kopf durch die Wand, gehen rein in die Bank",
+  "start": 0.07,
+  "end": 2.04,
+  "words": [
+   {
+    "w": "Mit",
+    "s": 0.07,
+    "e": 0.1,
+    "p": 0.507,
+    "check": false
+   },
+   {
+    "w": "dem",
+    "s": 0.07,
+    "e": 0.18,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "Kopf",
+    "s": 0.18,
+    "e": 0.38,
+    "p": 0.938,
+    "check": false
+   },
+   {
+    "w": "durch",
+    "s": 0.302,
+    "e": 0.54,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 0.534,
+    "e": 0.68,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "Wand,",
+    "s": 0.65,
+    "e": 0.96,
+    "p": 0.971,
+    "check": false
+   },
+   {
+    "w": "gehen",
+    "s": 1.02,
+    "e": 1.18,
+    "p": 0.286,
+    "check": true
+   },
+   {
+    "w": "rein",
+    "s": 1.115,
+    "e": 1.44,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 1.393,
+    "e": 1.66,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 1.649,
+    "e": 1.78,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "Bank",
+    "s": 1.788,
+    "e": 2.04,
+    "p": 0.995,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Mit den Jungs, sitz' im Nissan",
+  "start": 1.997,
+  "end": 3.22,
+  "words": [
+   {
+    "w": "Mit",
+    "s": 1.997,
+    "e": 2.2,
+    "p": 0.228,
+    "check": true
+   },
+   {
+    "w": "den",
+    "s": 2.206,
+    "e": 2.36,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "Jungs,",
+    "s": 2.345,
+    "e": 2.64,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "sitz'",
+    "s": 2.694,
+    "e": 2.86,
+    "p": 0.544,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 2.879,
+    "e": 2.94,
+    "p": 0.771,
+    "check": false
+   },
+   {
+    "w": "Nissan",
+    "s": 2.879,
+    "e": 3.22,
+    "p": 0.622,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Gestern fast tot, heb' die Gin-Flasche hoch",
+  "start": 4.6,
+  "end": 6.32,
+  "words": [
+   {
+    "w": "Gestern",
+    "s": 4.6,
+    "e": 4.88,
+    "p": 0.891,
+    "check": false
+   },
+   {
+    "w": "fast",
+    "s": 4.853,
+    "e": 5.04,
+    "p": 0.953,
+    "check": false
+   },
+   {
+    "w": "tot,",
+    "s": 5.039,
+    "e": 5.3,
+    "p": 0.979,
+    "check": false
+   },
+   {
+    "w": "heb'",
+    "s": 5.457,
+    "e": 5.5,
+    "p": 0.045,
+    "check": true
+   },
+   {
+    "w": "die",
+    "s": 5.619,
+    "e": 5.62,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "Gin-Flasche",
+    "s": 5.759,
+    "e": 6.12,
+    "p": 0.601,
+    "check": false
+   },
+   {
+    "w": "hoch",
+    "s": 6.153,
+    "e": 6.32,
+    "p": 0.996,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Alles echt, ohne Filter",
+  "start": 6.32,
+  "end": 7.54,
+  "words": [
+   {
+    "w": "Alles",
+    "s": 6.32,
+    "e": 6.7,
+    "p": 0.846,
+    "check": false
+   },
+   {
+    "w": "echt,",
+    "s": 6.7,
+    "e": 6.98,
+    "p": 0.947,
+    "check": false
+   },
+   {
+    "w": "ohne",
+    "s": 7.02,
+    "e": 7.2,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "Filter",
+    "s": 7.245,
+    "e": 7.54,
+    "p": 0.939,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Kein Plan, was du willst, wer du bist",
+  "start": 8.6,
+  "end": 10.28,
+  "words": [
+   {
+    "w": "Kein",
+    "s": 8.6,
+    "e": 8.84,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "Plan,",
+    "s": 8.84,
+    "e": 9.06,
+    "p": 0.973,
+    "check": false
+   },
+   {
+    "w": "was",
+    "s": 9.16,
+    "e": 9.3,
+    "p": 0.993,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 9.288,
+    "e": 9.42,
+    "p": 0.981,
+    "check": false
+   },
+   {
+    "w": "willst,",
+    "s": 9.427,
+    "e": 9.64,
+    "p": 0.961,
+    "check": false
+   },
+   {
+    "w": "wer",
+    "s": 9.74,
+    "e": 9.82,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "du",
+    "s": 9.822,
+    "e": 9.98,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "bist",
+    "s": 9.98,
+    "e": 10.28,
+    "p": 1.0,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Geh, hol mir an der Tanke Mirinda",
+  "start": 10.28,
+  "end": 11.92,
+  "words": [
+   {
+    "w": "Geh,",
+    "s": 10.28,
+    "e": 10.54,
+    "p": 0.963,
+    "check": false
+   },
+   {
+    "w": "hol",
+    "s": 10.519,
+    "e": 10.7,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 10.7,
+    "e": 10.78,
+    "p": 0.234,
+    "check": true
+   },
+   {
+    "w": "an",
+    "s": 10.78,
+    "e": 10.92,
+    "p": 0.82,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 10.937,
+    "e": 11.06,
+    "p": 0.911,
+    "check": false
+   },
+   {
+    "w": "Tanke",
+    "s": 11.076,
+    "e": 11.44,
+    "p": 0.604,
+    "check": false
+   },
+   {
+    "w": "Mirinda",
+    "s": 11.447,
+    "e": 11.92,
+    "p": 0.509,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Wenn ich morgen nix hab', bleib' ich der, der ich bin",
+  "start": 12.85,
+  "end": 15.08,
+  "words": [
+   {
+    "w": "Wenn",
+    "s": 12.85,
+    "e": 13.06,
+    "p": 0.982,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 13.096,
+    "e": 13.26,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "morgen",
+    "s": 13.282,
+    "e": 13.54,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "nix",
+    "s": 13.537,
+    "e": 13.84,
+    "p": 0.708,
+    "check": false
+   },
+   {
+    "w": "hab',",
+    "s": 13.769,
+    "e": 14.08,
+    "p": 0.912,
+    "check": false
+   },
+   {
+    "w": "bleib'",
+    "s": 14.08,
+    "e": 14.32,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 14.396,
+    "e": 14.38,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "der,",
+    "s": 14.396,
+    "e": 14.54,
+    "p": 0.926,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 14.6,
+    "e": 14.78,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 14.768,
+    "e": 14.9,
+    "p": 0.973,
+    "check": false
+   },
+   {
+    "w": "bin",
+    "s": 14.884,
+    "e": 15.08,
+    "p": 0.998,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Und mach' tausende Bilder",
+  "start": 15.07,
+  "end": 16.28,
+  "words": [
+   {
+    "w": "Und",
+    "s": 15.07,
+    "e": 15.26,
+    "p": 0.801,
+    "check": false
+   },
+   {
+    "w": "mach'",
+    "s": 15.279,
+    "e": 15.44,
+    "p": 0.994,
+    "check": false
+   },
+   {
+    "w": "tausende",
+    "s": 15.441,
+    "e": 15.96,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "Bilder",
+    "s": 15.999,
+    "e": 16.28,
+    "p": 0.994,
+    "check": false
+   }
+  ]
+ }
+]
