@@ -1,0 +1,6 @@
+ 0   1.28-  4.67  CHECK: ['Ich', 'Jeps,', 'Akh', '(Brr)']
+ 1   4.67-  7.48  CHECK: ['Meine', 'unsre', 'Skunk', '(Buh)']
+ 2   7.48- 10.10  CHECK: ['Sanqa,', 'Cho', 'hat', 'Silah', 'the', 'Coup']
+ 3  10.10- 12.96  CHECK: ['Lan,', 'dine', 'mok,']
+ 4  13.00- 16.16  CHECK: ['von', 'hier', 'Drive-by']
+ 5  16.16- 19.00  CHECK: ['Macher', 'Cho,', "schieß'", 'scharf', 'Ebnoutalib']

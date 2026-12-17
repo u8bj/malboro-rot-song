@@ -1,0 +1,568 @@
+[
+ {
+  "line": 0,
+  "text": "Ich hab' die Bude voll mit Jeps, connect, mein Akh fast überall (Brr)",
+  "start": 1.28,
+  "end": 4.667,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 1.28,
+    "e": 1.64,
+    "p": 0.444,
+    "check": true
+   },
+   {
+    "w": "hab'",
+    "s": 1.649,
+    "e": 2.0,
+    "p": 0.767,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 1.997,
+    "e": 2.14,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "Bude",
+    "s": 2.183,
+    "e": 2.48,
+    "p": 0.952,
+    "check": false
+   },
+   {
+    "w": "voll",
+    "s": 2.531,
+    "e": 2.66,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 2.67,
+    "e": 2.88,
+    "p": 0.976,
+    "check": false
+   },
+   {
+    "w": "Jeps,",
+    "s": 2.833,
+    "e": 3.12,
+    "p": 0.316,
+    "check": true
+   },
+   {
+    "w": "connect,",
+    "s": 3.158,
+    "e": 3.32,
+    "p": 0.894,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 3.529,
+    "e": 3.58,
+    "p": 0.751,
+    "check": false
+   },
+   {
+    "w": "Akh",
+    "s": 3.529,
+    "e": 3.82,
+    "p": 0.032,
+    "check": true
+   },
+   {
+    "w": "fast",
+    "s": 3.82,
+    "e": 3.88,
+    "p": 0.748,
+    "check": false
+   },
+   {
+    "w": "überall",
+    "s": 3.947,
+    "e": 4.26,
+    "p": 0.923,
+    "check": false
+   },
+   {
+    "w": "(Brr)",
+    "s": 4.26,
+    "e": 4.667,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Meine Jungs aktiv mit Laserpointer, unsre Strada riecht nach Skunk (Buh)",
+  "start": 4.667,
+  "end": 7.477,
+  "words": [
+   {
+    "w": "Meine",
+    "s": 4.667,
+    "e": 4.64,
+    "p": 0.0,
+    "check": true
+   },
+   {
+    "w": "Jungs",
+    "s": 4.667,
+    "e": 4.86,
+    "p": 0.928,
+    "check": false
+   },
+   {
+    "w": "aktiv",
+    "s": 4.923,
+    "e": 5.08,
+    "p": 0.943,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 5.108,
+    "e": 5.32,
+    "p": 0.919,
+    "check": false
+   },
+   {
+    "w": "Laserpointer,",
+    "s": 5.317,
+    "e": 6.0,
+    "p": 0.896,
+    "check": false
+   },
+   {
+    "w": "unsre",
+    "s": 6.037,
+    "e": 6.32,
+    "p": 0.363,
+    "check": true
+   },
+   {
+    "w": "Strada",
+    "s": 6.316,
+    "e": 6.74,
+    "p": 0.687,
+    "check": false
+   },
+   {
+    "w": "riecht",
+    "s": 6.687,
+    "e": 6.94,
+    "p": 0.709,
+    "check": false
+   },
+   {
+    "w": "nach",
+    "s": 6.94,
+    "e": 7.08,
+    "p": 0.929,
+    "check": false
+   },
+   {
+    "w": "Skunk",
+    "s": 7.059,
+    "e": 7.52,
+    "p": 0.329,
+    "check": true
+   },
+   {
+    "w": "(Buh)",
+    "s": 7.52,
+    "e": 7.477,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Ich bin auf Sanqa, nicht im Club, mein Cho hat Silah in the Coup",
+  "start": 7.477,
+  "end": 10.1,
+  "words": [
+   {
+    "w": "Ich",
+    "s": 7.477,
+    "e": 7.62,
+    "p": 0.613,
+    "check": false
+   },
+   {
+    "w": "bin",
+    "s": 7.663,
+    "e": 7.62,
+    "p": 0.987,
+    "check": false
+   },
+   {
+    "w": "auf",
+    "s": 7.663,
+    "e": 7.8,
+    "p": 0.644,
+    "check": false
+   },
+   {
+    "w": "Sanqa,",
+    "s": 7.8,
+    "e": 8.14,
+    "p": 0.021,
+    "check": true
+   },
+   {
+    "w": "nicht",
+    "s": 8.173,
+    "e": 8.36,
+    "p": 0.833,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 8.406,
+    "e": 8.48,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "Club,",
+    "s": 8.406,
+    "e": 8.7,
+    "p": 0.895,
+    "check": false
+   },
+   {
+    "w": "mein",
+    "s": 8.847,
+    "e": 8.86,
+    "p": 0.85,
+    "check": false
+   },
+   {
+    "w": "Cho",
+    "s": 8.847,
+    "e": 8.98,
+    "p": 0.002,
+    "check": true
+   },
+   {
+    "w": "hat",
+    "s": 8.98,
+    "e": 9.18,
+    "p": 0.001,
+    "check": true
+   },
+   {
+    "w": "Silah",
+    "s": 9.102,
+    "e": 9.54,
+    "p": 0.235,
+    "check": true
+   },
+   {
+    "w": "in",
+    "s": 9.54,
+    "e": 9.66,
+    "p": 0.874,
+    "check": false
+   },
+   {
+    "w": "the",
+    "s": 9.636,
+    "e": 9.8,
+    "p": 0.027,
+    "check": true
+   },
+   {
+    "w": "Coup",
+    "s": 9.822,
+    "e": 10.1,
+    "p": 0.373,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Lan, dine mok, denn ich fick' jeden, der schief guckt",
+  "start": 10.1,
+  "end": 12.96,
+  "words": [
+   {
+    "w": "Lan,",
+    "s": 10.1,
+    "e": 10.76,
+    "p": 0.0,
+    "check": true
+   },
+   {
+    "w": "dine",
+    "s": 10.86,
+    "e": 11.16,
+    "p": 0.039,
+    "check": true
+   },
+   {
+    "w": "mok,",
+    "s": 11.146,
+    "e": 11.44,
+    "p": 0.167,
+    "check": true
+   },
+   {
+    "w": "denn",
+    "s": 11.5,
+    "e": 11.62,
+    "p": 0.673,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 11.61,
+    "e": 11.78,
+    "p": 0.942,
+    "check": false
+   },
+   {
+    "w": "fick'",
+    "s": 11.749,
+    "e": 11.94,
+    "p": 0.758,
+    "check": false
+   },
+   {
+    "w": "jeden,",
+    "s": 11.912,
+    "e": 12.2,
+    "p": 0.968,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 12.26,
+    "e": 12.42,
+    "p": 0.983,
+    "check": false
+   },
+   {
+    "w": "schief",
+    "s": 12.399,
+    "e": 12.64,
+    "p": 0.679,
+    "check": false
+   },
+   {
+    "w": "guckt",
+    "s": 12.64,
+    "e": 12.96,
+    "p": 0.799,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Komm von Coup, tu' so als wär hier gar nix, Drive-by aus dem Benz Metallic",
+  "start": 13.003,
+  "end": 16.16,
+  "words": [
+   {
+    "w": "Komm",
+    "s": 13.003,
+    "e": 13.14,
+    "p": 0.523,
+    "check": false
+   },
+   {
+    "w": "von",
+    "s": 13.119,
+    "e": 13.3,
+    "p": 0.348,
+    "check": true
+   },
+   {
+    "w": "Coup,",
+    "s": 13.351,
+    "e": 13.58,
+    "p": 0.51,
+    "check": false
+   },
+   {
+    "w": "tu'",
+    "s": 13.64,
+    "e": 13.72,
+    "p": 0.632,
+    "check": false
+   },
+   {
+    "w": "so",
+    "s": 13.723,
+    "e": 13.86,
+    "p": 0.973,
+    "check": false
+   },
+   {
+    "w": "als",
+    "s": 13.86,
+    "e": 14.0,
+    "p": 0.699,
+    "check": false
+   },
+   {
+    "w": "wär",
+    "s": 14.002,
+    "e": 14.2,
+    "p": 0.772,
+    "check": false
+   },
+   {
+    "w": "hier",
+    "s": 14.234,
+    "e": 14.36,
+    "p": 0.265,
+    "check": true
+   },
+   {
+    "w": "gar",
+    "s": 14.36,
+    "e": 14.58,
+    "p": 0.893,
+    "check": false
+   },
+   {
+    "w": "nix,",
+    "s": 14.512,
+    "e": 14.78,
+    "p": 0.723,
+    "check": false
+   },
+   {
+    "w": "Drive-by",
+    "s": 14.745,
+    "e": 14.96,
+    "p": 0.017,
+    "check": true
+   },
+   {
+    "w": "aus",
+    "s": 15.139,
+    "e": 15.28,
+    "p": 0.495,
+    "check": false
+   },
+   {
+    "w": "dem",
+    "s": 15.232,
+    "e": 15.44,
+    "p": 0.75,
+    "check": false
+   },
+   {
+    "w": "Benz",
+    "s": 15.418,
+    "e": 15.72,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "Metallic",
+    "s": 15.79,
+    "e": 16.16,
+    "p": 0.648,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Macher in der Booth, Cho, ich schieß' scharf wie Younes Ebnoutalib",
+  "start": 16.16,
+  "end": 19.0,
+  "words": [
+   {
+    "w": "Macher",
+    "s": 16.16,
+    "e": 16.4,
+    "p": 0.194,
+    "check": true
+   },
+   {
+    "w": "in",
+    "s": 16.417,
+    "e": 16.64,
+    "p": 0.942,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 16.625,
+    "e": 16.78,
+    "p": 0.838,
+    "check": false
+   },
+   {
+    "w": "Booth,",
+    "s": 16.788,
+    "e": 17.1,
+    "p": 0.517,
+    "check": false
+   },
+   {
+    "w": "Cho,",
+    "s": 17.1,
+    "e": 17.2,
+    "p": 0.0,
+    "check": true
+   },
+   {
+    "w": "ich",
+    "s": 17.322,
+    "e": 17.34,
+    "p": 0.622,
+    "check": false
+   },
+   {
+    "w": "schieß'",
+    "s": 17.322,
+    "e": 17.66,
+    "p": 0.081,
+    "check": true
+   },
+   {
+    "w": "scharf",
+    "s": 17.74,
+    "e": 17.86,
+    "p": 0.265,
+    "check": true
+   },
+   {
+    "w": "wie",
+    "s": 17.833,
+    "e": 17.92,
+    "p": 0.919,
+    "check": false
+   },
+   {
+    "w": "Younes",
+    "s": 17.949,
+    "e": 18.2,
+    "p": 0.775,
+    "check": false
+   },
+   {
+    "w": "Ebnoutalib",
+    "s": 18.228,
+    "e": 19.0,
+    "p": 0.414,
+    "check": true
+   }
+  ]
+ }
+]
