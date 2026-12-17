@@ -1,0 +1,980 @@
+[
+ {
+  "line": 0,
+  "text": "Saka packt Jay ab und muss wiegen",
+  "start": 0.07,
+  "end": 2.3,
+  "words": [
+   {
+    "w": "Saka",
+    "s": 0.07,
+    "e": 0.58,
+    "p": 0.405,
+    "check": true
+   },
+   {
+    "w": "packt",
+    "s": 0.534,
+    "e": 0.94,
+    "p": 0.843,
+    "check": false
+   },
+   {
+    "w": "Jay",
+    "s": 0.94,
+    "e": 1.06,
+    "p": 0.274,
+    "check": true
+   },
+   {
+    "w": "ab",
+    "s": 1.022,
+    "e": 1.32,
+    "p": 0.943,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 1.3,
+    "e": 1.54,
+    "p": 0.959,
+    "check": false
+   },
+   {
+    "w": "muss",
+    "s": 1.556,
+    "e": 1.8,
+    "p": 0.99,
+    "check": false
+   },
+   {
+    "w": "wiegen",
+    "s": 1.8,
+    "e": 2.3,
+    "p": 0.928,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 1,
+  "text": "Pisser, wir waren nicht gleich, deshalb red gescheit, bevor Fäuste fliegen (ah)",
+  "start": 2.3,
+  "end": 6.38,
+  "words": [
+   {
+    "w": "Pisser,",
+    "s": 2.3,
+    "e": 2.944,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "wir",
+    "s": 2.944,
+    "e": 3.22,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "waren",
+    "s": 3.22,
+    "e": 3.5,
+    "p": 0.941,
+    "check": false
+   },
+   {
+    "w": "nicht",
+    "s": 3.553,
+    "e": 3.74,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "gleich,",
+    "s": 3.808,
+    "e": 4.08,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "deshalb",
+    "s": 4.16,
+    "e": 4.34,
+    "p": 0.972,
+    "check": false
+   },
+   {
+    "w": "red",
+    "s": 4.389,
+    "e": 4.6,
+    "p": 0.086,
+    "check": true
+   },
+   {
+    "w": "gescheit,",
+    "s": 4.62,
+    "e": 5.1,
+    "p": 0.895,
+    "check": false
+   },
+   {
+    "w": "bevor",
+    "s": 5.039,
+    "e": 5.38,
+    "p": 0.574,
+    "check": false
+   },
+   {
+    "w": "Fäuste",
+    "s": 5.38,
+    "e": 5.68,
+    "p": 0.939,
+    "check": false
+   },
+   {
+    "w": "fliegen",
+    "s": 5.68,
+    "e": 6.38,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "(ah)",
+    "s": 6.38,
+    "e": 6.38,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "text": "Gestern verfolgt mich Blaulicht, heute verfolgt mich noch der Demon",
+  "start": 6.9,
+  "end": 10.24,
+  "words": [
+   {
+    "w": "Gestern",
+    "s": 6.9,
+    "e": 7.18,
+    "p": 0.357,
+    "check": false
+   },
+   {
+    "w": "verfolgt",
+    "s": 7.221,
+    "e": 7.64,
+    "p": 0.98,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 7.64,
+    "e": 7.8,
+    "p": 0.992,
+    "check": false
+   },
+   {
+    "w": "Blaulicht,",
+    "s": 7.802,
+    "e": 8.42,
+    "p": 0.951,
+    "check": false
+   },
+   {
+    "w": "heute",
+    "s": 8.429,
+    "e": 8.58,
+    "p": 0.663,
+    "check": false
+   },
+   {
+    "w": "verfolgt",
+    "s": 8.545,
+    "e": 9.16,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 9.16,
+    "e": 9.34,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "noch",
+    "s": 9.288,
+    "e": 9.56,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "der",
+    "s": 9.56,
+    "e": 9.815,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "Demon",
+    "s": 9.815,
+    "e": 10.24,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "text": "Zu viele, die versucht haben, mir Leid anzutun, doch ich hab' mich bewiesen, ah (ah)",
+  "start": 10.66,
+  "end": 14.986,
+  "words": [
+   {
+    "w": "Zu",
+    "s": 10.66,
+    "e": 11.0,
+    "p": 0.966,
+    "check": false
+   },
+   {
+    "w": "viele,",
+    "s": 11.029,
+    "e": 11.3,
+    "p": 0.969,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 11.38,
+    "e": 11.48,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "versucht",
+    "s": 11.54,
+    "e": 11.82,
+    "p": 0.951,
+    "check": false
+   },
+   {
+    "w": "haben,",
+    "s": 11.82,
+    "e": 12.12,
+    "p": 0.989,
+    "check": false
+   },
+   {
+    "w": "mir",
+    "s": 12.22,
+    "e": 12.36,
+    "p": 0.985,
+    "check": false
+   },
+   {
+    "w": "Leid",
+    "s": 12.399,
+    "e": 12.66,
+    "p": 0.801,
+    "check": false
+   },
+   {
+    "w": "anzutun,",
+    "s": 12.725,
+    "e": 13.08,
+    "p": 0.988,
+    "check": false
+   },
+   {
+    "w": "doch",
+    "s": 13.026,
+    "e": 13.2,
+    "p": 0.915,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 13.212,
+    "e": 13.4,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "hab'",
+    "s": 13.375,
+    "e": 13.56,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "mich",
+    "s": 13.62,
+    "e": 13.7,
+    "p": 0.995,
+    "check": false
+   },
+   {
+    "w": "bewiesen,",
+    "s": 13.7,
+    "e": 14.28,
+    "p": 0.998,
+    "check": false
+   },
+   {
+    "w": "ah",
+    "s": 14.28,
+    "e": 14.515,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "(ah)",
+    "s": 14.515,
+    "e": 14.986,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "text": "Pa-da-pa-pa, pa-da-pa-pa",
+  "start": 14.986,
+  "end": 17.694,
+  "words": [
+   {
+    "w": "Pa-da-pa-pa,",
+    "s": 14.986,
+    "e": 16.399,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "pa-da-pa-pa",
+    "s": 16.399,
+    "e": 17.694,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "text": "Sorg' für Krach und die Glock meine bébé",
+  "start": 17.694,
+  "end": 19.88,
+  "words": [
+   {
+    "w": "Sorg'",
+    "s": 17.694,
+    "e": 18.28,
+    "p": 0.078,
+    "check": true
+   },
+   {
+    "w": "für",
+    "s": 18.32,
+    "e": 18.38,
+    "p": 0.454,
+    "check": false
+   },
+   {
+    "w": "Krach",
+    "s": 18.413,
+    "e": 18.68,
+    "p": 0.971,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 18.68,
+    "e": 18.8,
+    "p": 0.963,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 18.808,
+    "e": 18.94,
+    "p": 0.963,
+    "check": false
+   },
+   {
+    "w": "Glock",
+    "s": 18.924,
+    "e": 19.12,
+    "p": 0.854,
+    "check": false
+   },
+   {
+    "w": "meine",
+    "s": 19.064,
+    "e": 19.24,
+    "p": 0.021,
+    "check": true
+   },
+   {
+    "w": "bébé",
+    "s": 19.273,
+    "e": 19.88,
+    "p": 0.488,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "text": "Pa-pa-da-pa-pa, pa-da-pa-pa",
+  "start": 19.88,
+  "end": 21.96,
+  "words": [
+   {
+    "w": "Pa-pa-da-pa-pa,",
+    "s": 19.88,
+    "e": 21.08,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "pa-da-pa-pa",
+    "s": 21.08,
+    "e": 21.96,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "text": "Vergifte mit Haaland die City",
+  "start": 21.96,
+  "end": 23.72,
+  "words": [
+   {
+    "w": "Vergifte",
+    "s": 21.96,
+    "e": 22.74,
+    "p": 0.558,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 22.779,
+    "e": 22.86,
+    "p": 0.193,
+    "check": true
+   },
+   {
+    "w": "Haaland",
+    "s": 22.918,
+    "e": 23.24,
+    "p": 0.178,
+    "check": true
+   },
+   {
+    "w": "die",
+    "s": 23.29,
+    "e": 23.42,
+    "p": 0.337,
+    "check": true
+   },
+   {
+    "w": "City",
+    "s": 23.429,
+    "e": 23.72,
+    "p": 0.749,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "text": "Pa-da-pa-pa, pa-da-pa-pa",
+  "start": 23.72,
+  "end": 25.92,
+  "words": [
+   {
+    "w": "Pa-da-pa-pa,",
+    "s": 23.72,
+    "e": 24.868,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "pa-da-pa-pa",
+    "s": 24.868,
+    "e": 25.92,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "text": "Sorg' für Krach und die Glock meine bébé",
+  "start": 25.92,
+  "end": 27.86,
+  "words": [
+   {
+    "w": "Sorg'",
+    "s": 25.92,
+    "e": 26.26,
+    "p": 0.997,
+    "check": false
+   },
+   {
+    "w": "für",
+    "s": 26.3,
+    "e": 26.4,
+    "p": 0.996,
+    "check": false
+   },
+   {
+    "w": "Krach",
+    "s": 26.424,
+    "e": 26.68,
+    "p": 0.999,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 26.68,
+    "e": 26.78,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "die",
+    "s": 26.796,
+    "e": 26.9,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "Glock",
+    "s": 26.935,
+    "e": 27.14,
+    "p": 1.0,
+    "check": false
+   },
+   {
+    "w": "meine",
+    "s": 27.074,
+    "e": 27.24,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "bébé",
+    "s": 27.283,
+    "e": 27.86,
+    "p": 0.978,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "text": "Pa-pa-da-pa-pa, pa-da-pa-pa",
+  "start": 27.86,
+  "end": 30.3,
+  "words": [
+   {
+    "w": "Pa-pa-da-pa-pa,",
+    "s": 27.86,
+    "e": 29.268,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "pa-da-pa-pa",
+    "s": 29.268,
+    "e": 30.3,
+    "p": 0,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "text": "Vergifte mit Haaland die City",
+  "start": 30.3,
+  "end": 31.64,
+  "words": [
+   {
+    "w": "Vergifte",
+    "s": 30.3,
+    "e": 30.78,
+    "p": 0.754,
+    "check": false
+   },
+   {
+    "w": "mit",
+    "s": 30.79,
+    "e": 30.88,
+    "p": 0.935,
+    "check": false
+   },
+   {
+    "w": "Haaland",
+    "s": 30.929,
+    "e": 31.26,
+    "p": 0.228,
+    "check": true
+   },
+   {
+    "w": "die",
+    "s": 31.3,
+    "e": 31.4,
+    "p": 0.219,
+    "check": true
+   },
+   {
+    "w": "City",
+    "s": 31.417,
+    "e": 31.64,
+    "p": 0.714,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "text": "Heute sind wir satt, Baouwe",
+  "start": 32.4,
+  "end": 33.86,
+  "words": [
+   {
+    "w": "Heute",
+    "s": 32.4,
+    "e": 32.92,
+    "p": 0.598,
+    "check": false
+   },
+   {
+    "w": "sind",
+    "s": 32.996,
+    "e": 33.26,
+    "p": 0.953,
+    "check": false
+   },
+   {
+    "w": "wir",
+    "s": 33.321,
+    "e": 33.42,
+    "p": 0.976,
+    "check": false
+   },
+   {
+    "w": "satt,",
+    "s": 33.437,
+    "e": 33.64,
+    "p": 0.895,
+    "check": false
+   },
+   {
+    "w": "Baouwe",
+    "s": 33.64,
+    "e": 33.86,
+    "p": 0.529,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 13,
+  "text": "Auf einen Na3na mit Safraoui",
+  "start": 34.2,
+  "end": 35.86,
+  "words": [
+   {
+    "w": "Auf",
+    "s": 34.2,
+    "e": 34.72,
+    "p": 0.618,
+    "check": false
+   },
+   {
+    "w": "einen",
+    "s": 34.783,
+    "e": 34.98,
+    "p": 0.738,
+    "check": false
+   },
+   {
+    "w": "Na3na",
+    "s": 34.98,
+    "e": 35.132,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "mit",
+    "s": 35.132,
+    "e": 35.44,
+    "p": 0.97,
+    "check": false
+   },
+   {
+    "w": "Safraoui",
+    "s": 35.48,
+    "e": 35.86,
+    "p": 0.679,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 14,
+  "text": "Lass' im Lafayette paar Tauis, Ba-baouwe",
+  "start": 36.32,
+  "end": 38.6,
+  "words": [
+   {
+    "w": "Lass'",
+    "s": 36.32,
+    "e": 36.8,
+    "p": 0.914,
+    "check": false
+   },
+   {
+    "w": "im",
+    "s": 36.8,
+    "e": 36.92,
+    "p": 0.306,
+    "check": true
+   },
+   {
+    "w": "Lafayette",
+    "s": 36.92,
+    "e": 37.2,
+    "p": 0.474,
+    "check": true
+   },
+   {
+    "w": "paar",
+    "s": 37.42,
+    "e": 37.64,
+    "p": 0.596,
+    "check": false
+   },
+   {
+    "w": "Tauis,",
+    "s": 37.64,
+    "e": 38.1,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "Ba-baouwe",
+    "s": 38.1,
+    "e": 38.6,
+    "p": 0.29,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 15,
+  "text": "Haaland X HoodBlaq, Antoine Griezmann",
+  "start": 39.311,
+  "end": 41.36,
+  "words": [
+   {
+    "w": "Haaland",
+    "s": 39.311,
+    "e": 39.72,
+    "p": 0.984,
+    "check": false
+   },
+   {
+    "w": "X",
+    "s": 39.72,
+    "e": 39.791,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "HoodBlaq,",
+    "s": 39.791,
+    "e": 40.426,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "Antoine",
+    "s": 40.426,
+    "e": 40.84,
+    "p": 0.615,
+    "check": false
+   },
+   {
+    "w": "Griezmann",
+    "s": 40.797,
+    "e": 41.36,
+    "p": 0.872,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 16,
+  "text": "Und in mei'm Handschuhfach Automatik scharf",
+  "start": 41.36,
+  "end": 43.42,
+  "words": [
+   {
+    "w": "Und",
+    "s": 41.36,
+    "e": 41.6,
+    "p": 0.694,
+    "check": false
+   },
+   {
+    "w": "in",
+    "s": 41.54,
+    "e": 41.74,
+    "p": 0.869,
+    "check": false
+   },
+   {
+    "w": "mei'm",
+    "s": 41.726,
+    "e": 41.94,
+    "p": 0.455,
+    "check": false
+   },
+   {
+    "w": "Handschuhfach",
+    "s": 41.912,
+    "e": 42.42,
+    "p": 0.468,
+    "check": false
+   },
+   {
+    "w": "Automatik",
+    "s": 42.423,
+    "e": 43.14,
+    "p": 0.742,
+    "check": false
+   },
+   {
+    "w": "scharf",
+    "s": 43.073,
+    "e": 43.42,
+    "p": 0.377,
+    "check": true
+   }
+  ]
+ },
+ {
+  "line": 17,
+  "text": "In Richtung Frankreich, Marseille, und ich nehm' meine Pablo am Kiesstrand",
+  "start": 43.42,
+  "end": 46.38,
+  "words": [
+   {
+    "w": "In",
+    "s": 43.42,
+    "e": 43.58,
+    "p": 0.318,
+    "check": true
+   },
+   {
+    "w": "Richtung",
+    "s": 43.537,
+    "e": 43.78,
+    "p": 0.895,
+    "check": false
+   },
+   {
+    "w": "Frankreich,",
+    "s": 43.793,
+    "e": 44.26,
+    "p": 0.991,
+    "check": false
+   },
+   {
+    "w": "Marseille,",
+    "s": 44.211,
+    "e": 44.68,
+    "p": 0.986,
+    "check": false
+   },
+   {
+    "w": "und",
+    "s": 44.675,
+    "e": 44.82,
+    "p": 0.855,
+    "check": false
+   },
+   {
+    "w": "ich",
+    "s": 44.791,
+    "e": 44.94,
+    "p": 0.924,
+    "check": false
+   },
+   {
+    "w": "nehm'",
+    "s": 44.907,
+    "e": 45.16,
+    "p": 0.353,
+    "check": true
+   },
+   {
+    "w": "meine",
+    "s": 45.14,
+    "e": 45.34,
+    "p": 0.406,
+    "check": true
+   },
+   {
+    "w": "Pablo",
+    "s": 45.418,
+    "e": 45.7,
+    "p": 0.938,
+    "check": false
+   },
+   {
+    "w": "am",
+    "s": 45.743,
+    "e": 45.9,
+    "p": 0.921,
+    "check": false
+   },
+   {
+    "w": "Kiesstrand",
+    "s": 45.9,
+    "e": 46.38,
+    "p": 0.719,
+    "check": false
+   }
+  ]
+ },
+ {
+  "line": 18,
+  "text": "(Pa-da-pa-pa, pa-da-pa-pa)",
+  "start": 46.38,
+  "end": 47.18,
+  "words": [
+   {
+    "w": "(Pa-da-pa-pa,",
+    "s": 46.38,
+    "e": 46.796,
+    "p": 0,
+    "check": true
+   },
+   {
+    "w": "pa-da-pa-pa)",
+    "s": 46.796,
+    "e": 47.18,
+    "p": 0,
+    "check": true
+   }
+  ]
+ }
+]

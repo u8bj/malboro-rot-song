@@ -30,6 +30,7 @@ import { Ebno, EBNO_S } from "../ebno/Ebno";
 import { Zweit, ZWEIT_S } from "../zweit/Zweit";
 import { Tyfn, TYFN_S } from "../tyfn/Tyfn";
 import { Seele, SEELE_S } from "../seele/Seele";
+import { Hand, HAND_S } from "../hand/Hand";
 import { Batal, BATAL_S } from "../viral/batal/Batal";
 import { BatalEN, BATAL_EN_S } from "../viral/batal_en/BatalEN";
 import { BatalPremium, BATAL_PREMIUM_S } from "../viral/batal2/BatalPremium";
@@ -55,6 +56,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Zweit" component={Zweit} durationInFrames={Math.round(ZWEIT_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Tyfn" component={Tyfn} durationInFrames={Math.round(TYFN_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Seele" component={Seele} durationInFrames={Math.round(SEELE_S * 60)} fps={60} width={1080} height={1920} />
+    <Composition id="Hand" component={Hand} durationInFrames={Math.round(HAND_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Promo" component={Promo} durationInFrames={Math.ceil(PROMO_S * 60)} fps={60} width={1080} height={1920} />
     <Composition id="Anruf" component={Anruf} durationInFrames={Math.ceil(AN_DURATION_S * 30)} fps={30} width={1080} height={1920} />
     <Still id="AnrufCover" component={AnrufCover} width={1080} height={1920} />
